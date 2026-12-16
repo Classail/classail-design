@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>X-02 Duyệt một quiz</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="./aquora.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;family=Bricolage+Grotesque:opsz,wght@12..96,500..800&amp;display=swap">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div style="font-family: 'Be Vietnam Pro', system-ui, sans-serif; color: var(--ink); background: var(--bg); min-height: 100vh; display: flex; align-items: stretch">
+
+  <div class="side-slot"><dc-import name="Sidebar" kind="platform" active="Quản trị nền tảng" hint-size="256px,100%"></dc-import></div>
+  <main style="flex: 1 1 auto; min-width: 0; box-sizing: border-box; padding: 32px 40px 48px; display: flex; flex-direction: column; gap: 24px; max-width: 1200px">
+    <div style="display: flex; flex-wrap: wrap; align-items: flex-start; gap: 16px">
+      <div style="display: flex; flex-direction: column; gap: 6px; flex: 1 1 420px; min-width: 0"><h1 class="page">Ôn tập C++ cơ bản</h1><p class="lead">Chủ quiz: Lê Quốc Bảo</p></div>
+      <div style="display: flex; align-items: center; gap: 12px; padding-top: 2px"><button class="btn outline" aria-label="Thông báo, 2 mới" style="position: relative; width: 40px; height: 40px; padding: 0; border-radius: 999px"><svg class="ic" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" style="width: 18px; height: 18px"><path d="M10.268 21a2 2 0 0 0 3.464 0"></path><path d="M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326"></path></svg><span style="position: absolute; top: -4px; right: -4px; min-width: 18px; height: 18px; border-radius: 999px; background: #C2410C; color: #FFFFFF; font-size: 12px; font-weight: 600; display: flex; align-items: center; justify-content: center">2</span></button><button class="btn secondary"><svg class="ic" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" style="width: 16px; height: 16px"><path d="m15 18-6-6 6-6"></path></svg>Về hàng chờ</button></div>
+    </div>
+
+      <div class="notice n-warn"><svg class="ic" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" style="width: 18px; height: 18px; margin-top: 2px"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"></path><path d="M12 9v4"></path><path d="M12 17h.01"></path></svg><span><b style="font-weight: 600">AI không kiểm được nội dung</b><br>Khi: Bật Công khai. Lý do của AI: dịch vụ kiểm duyệt không phản hồi, cần người duyệt.</span></div>
+      <div style="display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 16px; align-items: start">
+        <div style="display: flex; flex-direction: column; gap: 16px">
+          <div class="card cardpad"><h2>Nội dung</h2><p style="font-size: 15px; line-height: 23px">Ôn lại kiểu dữ liệu, toán tử, vòng lặp và hàm trong C++ trước kỳ thi giữa kỳ.</p>
+            <span class="flabel">Câu hỏi (12)</span>
+            <div class="row" style="grid-template-columns: 56px minmax(0,1fr); padding: 10px 0"><span class="hint">Câu 1</span><span>Kết quả của biểu thức 7 / 2 với hai số nguyên là gì?</span></div><div class="row" style="grid-template-columns: 56px minmax(0,1fr); padding: 10px 0"><span class="hint">Câu 2</span><span>Từ khoá nào khai báo hằng trong C++?</span></div><div class="row" style="grid-template-columns: 56px minmax(0,1fr); padding: 10px 0"><span class="hint">Câu 3</span><span>Vòng lặp nào luôn chạy ít nhất một lần?</span></div><div class="row" style="grid-template-columns: 56px minmax(0,1fr); padding: 10px 0"><span class="hint">Câu 4</span><span>Truyền tham chiếu khai báo bằng ký hiệu nào?</span></div>
+            <span class="hint">… 8 câu nữa</span></div>
+        </div>
+        <div style="display: flex; flex-direction: column; gap: 16px">
+          <div class="card cardpad"><div style="display: flex; align-items: center; gap: 10px"><h2 style="flex-grow: 1">Quyết định</h2><span class="chip sand">Chờ duyệt</span></div>
+            <button class="btn primary" style="width: 100%"><svg class="ic" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" style="width: 16px; height: 16px"><path d="M20 6 9 17l-5-5"></path></svg>Duyệt cho công khai</button><button class="btn flat-danger" style="width: 100%">Từ chối</button><button class="btn ghost sm"><svg class="ic" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" style="width: 14px; height: 14px"><path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0"></path><circle cx="12" cy="12" r="3"></circle></svg>Ẩn khỏi trang công khai</button></div>
+          <div class="card cardpad"><h2>Báo cáo vi phạm</h2><p class="hint">Chưa có báo cáo.</p></div>
+          <div class="card cardpad"><h2>Lịch sử kiểm duyệt</h2>
+            <div style="display: flex; flex-direction: column; gap: 2px; padding-bottom: 10px; border-bottom: 1px solid var(--rule)"><span style="font-weight: 500">Đang chờ · Bật Công khai · 09:12</span><span class="hint">Hệ thống, hôm nay 09:12</span></div>
+            <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-weight: 500">Đã rút · Bật Công khai · 20/11</span><span class="hint">Lê Quốc Bảo, 20/11/2026 14:03</span></div></div>
+        </div>
+      </div>
+  </main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":815}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

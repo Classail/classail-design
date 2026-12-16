@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>S-03 Không mở được bài · máy tính</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="./aquora.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;family=Bricolage+Grotesque:opsz,wght@12..96,500..800&amp;display=swap">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div style="position: relative; font-family: 'Be Vietnam Pro', system-ui, sans-serif; color: var(--ink); background: var(--bg); min-height: 100vh; display: flex; align-items: stretch">
+
+  <div class="side-slot"><dc-import name="Sidebar" kind="learner" active="Trang chính" hint-size="256px,100%"></dc-import></div>
+  <div style="flex: 1 1 auto; display: flex; justify-content: center; padding: 0 40px">
+    <main style="width: 760px; max-width: 100%; display: flex; flex-direction: column">
+      <header style="display: flex; align-items: center; gap: 12px; height: 64px; border-bottom: 1px solid var(--border)"><h3 style="flex-grow: 1; font-size: 17px">Bảng băm và xử lý va chạm</h3></header>
+      <div style="padding: 24px 0 28px; display: flex; flex-direction: column; gap: 18px; flex-grow: 1"><div class="card" style="padding: 48px 32px; display: flex; flex-direction: column; align-items: center; gap: 12px; text-align: center">
+      <svg class="ill big" viewBox="0 0 200 200" width="120" height="120" aria-hidden="true" style="display: block; flex-shrink: 0; margin: 0 auto"><path class="ln" d="M64 8 V46 M136 8 V46"></path><rect class="fy" x="34" y="52" width="148" height="24" rx="10"></rect><rect class="ln lnw" x="26" y="44" width="148" height="24" rx="10"></rect><path class="ln" d="M42 44 V68 M158 44 V68"></path><rect class="fi" x="92" y="50" width="26" height="12" rx="4"></rect><path class="lt" d="M60 84 L52 100 M100 86 V104 M140 84 L148 100"></path><path class="lt" d="M120 80 L128 90 L120 95 L129 106"></path><path class="lt ds" d="M76 92 L70 106 M126 112 L132 124"></path><rect class="wood" x="44" y="160" width="124" height="11" rx="3"></rect><rect class="ln" x="36" y="152" width="124" height="11" rx="3"></rect><path class="ln" d="M46 163 V194 M150 163 V194"></path><path class="lt" d="M54 180 H142"></path></svg>
+      <h2>Không mở được bài</h2><p class="lead" style="max-width: 44ch">Kiểm tra kết nối mạng rồi bấm Thử lại.</p>
+      <div style="display: flex; gap: 12px; padding: 6px 0"><button class="btn secondary">Thử lại</button></div></div></div>
+    </main>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":800}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

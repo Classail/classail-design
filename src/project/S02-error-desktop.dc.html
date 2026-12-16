@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>S-02 Vào lớp · mã sai · máy tính</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="./aquora.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;family=Bricolage+Grotesque:opsz,wght@12..96,500..800&amp;display=swap">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div style="position: relative; font-family: 'Be Vietnam Pro', system-ui, sans-serif; color: var(--ink); background: var(--bg); min-height: 100vh; display: flex; align-items: stretch">
+
+  <div class="side-slot"><dc-import name="Sidebar" kind="learner" active="Trang chính" hint-size="256px,100%"></dc-import></div>
+  <div style="flex: 1 1 auto; display: flex; justify-content: center; padding: 0 40px">
+    <main style="width: 760px; max-width: 100%; display: flex; flex-direction: column">
+      <header style="display: flex; align-items: center; gap: 12px; height: 64px; border-bottom: 1px solid var(--border)"><h3 style="flex-grow: 1; font-size: 17px">Vào lớp</h3></header>
+      <div style="padding: 24px 0 28px; display: flex; flex-direction: column; gap: 18px; flex-grow: 1"><h3 class="hd" style="font-size: 22px; font-weight: 700">Vào lớp bằng mã</h3><div class="field"><label for="f-s02-error-desktop-1">Mã lớp</label><input id="f-s02-error-desktop-1" class="input num" value="K7P2QZ" placeholder="6 ký tự, ví dụ K7P2QX" style="border-color: #B3261E; letter-spacing: .14em; font-weight: 600"><span class="err">Mã không hợp lệ hoặc lớp đã lưu trữ. Kiểm tra lại với giáo viên.</span></div><div class="notice n-info"><svg class="ic" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" style="width: 18px; height: 18px; margin-top: 2px"><circle cx="12" cy="8" r="5"></circle><path d="M20 21a8 8 0 0 0-16 0"></path></svg><span><b style="font-weight: 600">Bạn đã đăng nhập là Trần Minh Anh</b><br>Lớp sẽ được thêm vào tài khoản anh.tm@hcmus.edu.vn.</span></div></div><div style="display: flex; justify-content: flex-end; gap: 12px; padding: 16px 0 24px; border-top: 1px solid var(--rule)"><button class="btn primary" style="width: 100%">Vào lớp</button></div>
+    </main>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":800}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

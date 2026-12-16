@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>N-01 Thông báo · rỗng</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="./aquora.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;family=Bricolage+Grotesque:opsz,wght@12..96,500..800&amp;display=swap">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div class="mobile" style="position: relative; width: 360px; font-family: 'Be Vietnam Pro', system-ui, sans-serif; color: var(--ink); background: var(--bg); min-height: 100vh; display: flex; flex-direction: column">
+  <div class="mhead-slot"><dc-import name="MobileHeader" heading="Thông báo" role="none" right="none" menu="{{ true }}" hint-size="360px,52px"></dc-import></div>
+  <div style="flex-grow: 1; padding: 16px; display: flex; flex-direction: column; gap: 16px"><div class="card" style="padding: 44px 32px; display: flex; flex-direction: column; align-items: center; gap: 12px; text-align: center">
+      <svg class="ill" viewBox="0 0 100 100" width="136" height="136" aria-hidden="true" style="display: block; flex-shrink: 0; margin: 0 auto">
+        <path class="ln" d="M30 96 V40"></path>
+        <path class="fp" d="M38 46 L78 26 C86 36 86 60 78 70 L38 54 Z"></path>
+        <path class="ln lnw" d="M32 40 L72 20 C80 30 80 54 72 64 L32 48 Z"></path>
+        <rect class="fi" x="24" y="38" width="10" height="12" rx="2"></rect>
+        <path class="lt" d="M84 30 C90 38 90 48 84 56 M92 22 C100 34 100 52 92 64"></path>
+      </svg><h2>Chưa có thông báo</h2><p class="lead" style="max-width: 46ch">Bài mới được giao, kết quả và lời mời vào tổ chức sẽ hiện ở đây.</p>
+      <div style="display: flex; gap: 12px; padding: 6px 0 4px"></div></div></div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":360,"height":780}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

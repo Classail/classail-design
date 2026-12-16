@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Người chơi · Đã gửi, chờ câu sau</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="./aquora.css">
+<link rel="stylesheet" href="./aquora-stage.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;family=Bricolage+Grotesque:opsz,wght@12..96,500..800&amp;display=swap">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div class="stg mobile"><div class="mhead-slot"><dc-import name="MobileHeader" heading="Ôn tập CSC10004 · tuần 9" role="none" right="run" stage="{{ true }}" hint-size="360px,56px"></dc-import></div>
+  <main style="flex-grow: 1; display: flex; flex-direction: column; padding: 16px"><div style="width: 100%; max-width: 100%; margin: 0 auto; display: flex; flex-direction: column; gap: 18px; flex-grow: 1; justify-content: center;"><div style="display: flex; flex-direction: column; align-items: center; gap: 14px; text-align: center; padding: 40px 8px"><svg class="ill" viewBox="0 0 100 100" width="136" height="136" aria-hidden="true" style="display: block; flex-shrink: 0; margin: 0 auto">
+        <path class="fc" d="M34 30 H78 L72 96 H40 Z"></path>
+        <path class="ln lnw" d="M28 24 H72 L66 90 H34 Z"></path>
+        <path class="lt" d="M31 40 H69"></path>
+        <path class="lt" d="M38 48 h11 v11 h-11 Z M52 56 h11 v11 h-11 Z M41 68 h10 v10 h-10 Z"></path>
+        <path class="ln" d="M58 24 L68 4"></path>
+      </svg><span class="hd" style="font-size: 26px; font-weight: 700">Đã ghi nhận đáp án</span><p class="muted" style="font-size: 16px; line-height: 24px; max-width: 36ch">Đang chờ câu tiếp theo…</p></div></div></main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":360,"height":780}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

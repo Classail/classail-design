@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>A-01 Đăng ký tổ chức · thiếu thông tin</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="./aquora.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;family=Bricolage+Grotesque:opsz,wght@12..96,500..800&amp;display=swap">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div style="font-family: 'Be Vietnam Pro', system-ui, sans-serif; color: var(--ink); background: var(--bg); min-height: 100vh; display: flex; flex-direction: column">
+  <header style="display: flex; align-items: center; gap: 14px; height: 68px; padding: 0 32px; background: var(--bg); border-bottom: 1px solid var(--border)">
+    <span style="display: flex; align-items: center; gap: 10px"><span class="lockup" style="font-size: 21px"><svg class="logo" viewBox="0 0 64 64" aria-hidden="true"><rect class="logo-tile" x="0" y="0" width="64" height="64" rx="15"></rect><rect class="logo-edge" x="0.75" y="0.75" width="62.5" height="62.5" rx="14.25"></rect><g transform="translate(0 -2.5)"><polygon class="logo-sail" points="32,11 32,33 20,33"></polygon><polygon class="logo-sail-shade" points="32,11 44,33 32,33"></polygon><polygon class="logo-hull" points="9,37 32,37 32,48 17,48"></polygon><polygon class="logo-hull-shade" points="32,37 55,37 47,48 32,48"></polygon><path class="logo-wave" d="M14 55 a3 3 0 0 0 6 0 a3 3 0 0 1 6 0 a3 3 0 0 0 6 0 a3 3 0 0 1 6 0 a3 3 0 0 0 6 0 a3 3 0 0 1 6 0"></path></g></svg><span class="wordmark">Aquora</span></span></span>
+    <div style="flex-grow: 1"></div>
+    <a href="#" class="btn secondary sm">Giáo viên</a><span class="avatar">TH</span>
+  </header>
+  <div style="flex-grow: 1; display: flex; justify-content: center; align-items: flex-start; padding: 40px 32px">
+    <div style="width: 640px; max-width: 100%; display: flex; flex-direction: column; gap: 20px"><div style="display: flex; flex-direction: column; gap: 6px"><h1 class="page">Đăng ký tổ chức</h1></div><div class="card" style="padding: 16px 20px; display: flex; align-items: center; gap: 12px"><span style="flex-grow: 1"><span class="hint">Gói đã chọn</span><br><b style="font-weight: 600">Enterprise · 2.400.000 đ / năm</b></span><button class="btn ghost sm">Đổi gói</button></div><div class="card cardpad"><div class="field"><label for="f-a01-error-1">Tên trường / tổ chức</label><input id="f-a01-error-1" class="input" type="text" style="border-color: #B3261E"><span class="err">Nhập tên trường hoặc tổ chức.</span></div><div class="field"><label for="f-a01-error-2">Tên miền email (tuỳ chọn)</label><input id="f-a01-error-2" class="input" type="text" value="hcmus.edu.vn"><span class="hint">Thành viên có email thuộc tên miền này được gợi ý vào tổ chức.</span></div><div class="field"><label for="f-a01-error-3">Người đại diện</label><input id="f-a01-error-3" class="input" type="text" value="Nguyễn Văn Khoa · khoa.nv@hcmus.edu.vn" readonly style="background: #F6F0E7; color: var(--text-muted)"><span class="hint">Tài khoản đang đăng nhập trở thành quản trị tổ chức.</span></div><div style="display: flex; justify-content: flex-end; gap: 12px; padding: 6px 0"><button class="btn secondary">Huỷ</button><button class="btn primary">Tạo tổ chức</button></div></div></div>
+  </div>
+  <footer style="display: flex; justify-content: center; gap: 20px; padding: 18px; font-size: 13px; color: var(--text-muted); border-top: 1px solid var(--rule)"><a href="#" style="color: inherit">Điều khoản sử dụng</a><a href="#" style="color: inherit">Chính sách quyền riêng tư</a><a href="#" style="color: inherit">Trợ giúp</a></footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":800}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

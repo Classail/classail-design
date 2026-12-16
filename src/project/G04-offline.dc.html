@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>G-04 Chờ câu tiếp · mất kết nối</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="./aquora.css">
+<link rel="stylesheet" href="./aquora-stage.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;family=Bricolage+Grotesque:opsz,wght@12..96,500..800&amp;display=swap">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div class="stg mobile"><div class="mhead-slot"><dc-import name="MobileHeader" heading="Cây AVL và cây đỏ-đen" role="none" right="run" stage="{{ true }}" hint-size="360px,56px"></dc-import></div><div class="notice n-warn" style="border-radius: 0; padding: 10px 16px"><svg class="ic" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" style="width: 18px; height: 18px; margin-top: 2px"><path d="M12 20h.01"></path><path d="M8.5 16.429a5 5 0 0 1 7 0"></path><path d="M5 12.859a10 10 0 0 1 5.17-2.69"></path><path d="M19 12.859a10 10 0 0 0-2.007-1.523"></path><path d="M2 8.82a15 15 0 0 1 4.177-2.643"></path><path d="M22 8.82a15 15 0 0 0-11.288-3.764"></path><path d="m2 2 20 20"></path></svg><span style="flex-grow: 1">Mất kết nối trực tiếp. Đang kết nối lại; cập nhật dự phòng mỗi 10 giây.</span><button class="btn ghost sm" style="height: 44px">Thử kết nối lại</button></div>
+  <main style="flex-grow: 1; display: flex; flex-direction: column; padding: 16px"><div style="width: 100%; max-width: 100%; margin: 0 auto; display: flex; flex-direction: column; gap: 18px; flex-grow: 1; justify-content: center;"><div style="display: flex; flex-direction: column; align-items: center; gap: 14px; text-align: center; padding: 40px 8px"><span class="spin" aria-hidden="true"></span><span class="hd" style="font-size: 26px; font-weight: 700">Đang chờ câu hỏi tiếp theo…</span><p class="muted" style="font-size: 16px; line-height: 24px; max-width: 36ch">Câu tiếp theo hiện ngay khi giáo viên chuyển câu.</p></div></div></main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":360,"height":780}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

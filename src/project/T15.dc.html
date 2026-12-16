@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>T-15 Người học trong lớp</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="./aquora.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;family=Bricolage+Grotesque:opsz,wght@12..96,500..800&amp;display=swap">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div style="font-family: 'Be Vietnam Pro', system-ui, sans-serif; color: var(--ink); background: var(--bg); min-height: 100vh; display: flex; align-items: stretch">
+
+  <div class="side-slot"><dc-import name="Sidebar" kind="teacher" active="CSC10004 · Nhóm 2" hint-size="256px,100%"></dc-import></div>
+  <main style="flex: 1 1 auto; min-width: 0; box-sizing: border-box; padding: 32px 40px 48px; display: flex; flex-direction: column; gap: 24px; max-width: 1200px">
+    <div style="display: flex; flex-wrap: wrap; align-items: flex-start; gap: 16px">
+      <div style="display: flex; flex-direction: column; gap: 6px; flex: 1 1 420px; min-width: 0"><h1 class="page">Lê Hoàng Nam</h1><p class="lead">CSC10004 · Nhóm 2, vào lớp 04/11/2026</p></div>
+      <div style="display: flex; align-items: center; gap: 12px; padding-top: 2px"><button class="btn outline" aria-label="Thông báo, 2 mới" style="position: relative; width: 40px; height: 40px; padding: 0; border-radius: 999px"><svg class="ic" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" style="width: 18px; height: 18px"><path d="M10.268 21a2 2 0 0 0 3.464 0"></path><path d="M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326"></path></svg><span style="position: absolute; top: -4px; right: -4px; min-width: 18px; height: 18px; border-radius: 999px; background: #C2410C; color: #FFFFFF; font-size: 12px; font-weight: 600; display: flex; align-items: center; justify-content: center">2</span></button><button class="btn secondary"><svg class="ic" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" style="width: 16px; height: 16px"><path d="m15 18-6-6 6-6"></path></svg>Về lớp</button></div>
+    </div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px"><div class="card stat"><span style="font-size: 14px; color: var(--text-muted)">Bài được giao</span><b>4</b><span style="font-size: 13px; color: var(--text-muted)">trong lớp này</span></div><div class="card stat"><span style="font-size: 14px; color: var(--text-muted)">Đã nộp hoặc bị chốt</span><b>3</b><span style="font-size: 13px; color: var(--text-muted)">trên 4 bài</span></div><div class="card stat"><span style="font-size: 14px; color: var(--text-muted)">Độ chính xác trung bình</span><b>72%</b><span style="font-size: 13px; color: var(--text-muted)">các bài có điểm</span></div></div><div class="card cardpad"><h2>Bài được giao (4)</h2><div style="overflow-x: auto"><table><thead><tr><th scope="col">Bài</th><th scope="col">Trạng thái bài</th><th scope="col">Lượt làm</th><th scope="col">Kết quả</th></tr></thead><tbody><tr><td><span style="font-weight: 500">Cây AVL và cây đỏ-đen</span><br><span class="hint">Giao 27/11/2026</span></td><td><span class="chip line">Đã đóng</span></td><td><span class="chip ok">Đã nộp</span></td><td><span class="num">8,5 điểm, 85%</span></td></tr><tr><td><span style="font-weight: 500">Bảng băm và xử lý va chạm</span><br><span class="hint">Giao 24/11/2026</span></td><td><span class="chip shallow">Đang mở</span></td><td><span class="chip foam">Đang làm</span></td><td><span class="num">Chờ đóng bài</span></td></tr><tr><td><span style="font-weight: 500">Ôn tập giữa kỳ</span><br><span class="hint">Giao 17/11/2026</span></td><td><span class="chip line">Đã đóng</span></td><td><span class="chip sand">Bị chốt khi đóng</span></td><td><span class="num">6,0 điểm, 60%</span></td></tr><tr><td><span style="font-weight: 500">Khảo sát đầu kỳ</span><br><span class="hint">Giao 10/11/2026</span></td><td><span class="chip line">Đã đóng</span></td><td><span class="chip ok">Đã nộp</span></td><td><span class="num">Không có điểm</span></td></tr></tbody></table></div></div>
+  </main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":700}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

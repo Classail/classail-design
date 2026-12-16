@@ -1,0 +1,3429 @@
+{
+ "title": "Aquora Design v2",
+ "pages": [
+  {
+   "id": "chung",
+   "name": "Web · Chung"
+  },
+  {
+   "id": "giao-vien",
+   "name": "Web · Giáo viên"
+  },
+  {
+   "id": "khach-live",
+   "name": "Web · Phòng Live"
+  },
+  {
+   "id": "nguoi-hoc",
+   "name": "Web · Người học"
+  },
+  {
+   "id": "quan-tri-to-chuc",
+   "name": "Web · Quản trị tổ chức"
+  },
+  {
+   "id": "quan-tri-nen-tang",
+   "name": "Web · Quản trị nền tảng"
+  },
+  {
+   "id": "dang-cau-hoi",
+   "name": "Web · Dạng câu hỏi"
+  },
+  {
+   "id": "chung-mobile",
+   "name": "Mobile · Chung"
+  },
+  {
+   "id": "khach-live-mobile",
+   "name": "Mobile · Phòng Live"
+  },
+  {
+   "id": "nguoi-hoc-mobile",
+   "name": "Mobile · Người học"
+  },
+  {
+   "id": "quan-tri-to-chuc-mobile",
+   "name": "Mobile · Quản trị tổ chức"
+  }
+ ],
+ "boards": {
+  "A01-error.dc.html": {
+   "expand": "fill",
+   "h": 800,
+   "page": "quan-tri-to-chuc",
+   "title": "A-01 Đăng ký tổ chức / thiếu thông tin",
+   "w": 1280,
+   "x": 0,
+   "y": 2600
+  },
+  "A01.dc.html": {
+   "expand": "fill",
+   "h": 800,
+   "is_interactive": true,
+   "page": "quan-tri-to-chuc",
+   "title": "A-01 Đăng ký tổ chức",
+   "w": 1280,
+   "x": 0,
+   "y": 0
+  },
+  "A02-empty.dc.html": {
+   "expand": "fill",
+   "h": 800,
+   "page": "quan-tri-to-chuc",
+   "title": "A-02 Thành viên tổ chức / rỗng",
+   "w": 1280,
+   "x": 2720,
+   "y": 0
+  },
+  "A02-error.dc.html": {
+   "expand": "fill",
+   "h": 800,
+   "page": "quan-tri-to-chuc",
+   "title": "A-02 Thành viên tổ chức / lỗi",
+   "w": 1280,
+   "x": 2720,
+   "y": 2600
+  },
+  "A02-loading.dc.html": {
+   "expand": "fill",
+   "h": 800,
+   "page": "quan-tri-to-chuc",
+   "title": "A-02 Thành viên tổ chức / đang tải",
+   "w": 1280,
+   "x": 1360,
+   "y": 2600
+  },
+  "A02-menu.dc.html": {
+   "expand": "fill",
+   "h": 880,
+   "is_interactive": true,
+   "page": "quan-tri-to-chuc",
+   "title": "A-02 Thành viên tổ chức / menu hành động",
+   "w": 1280,
+   "x": 0,
+   "y": 1300
+  },
+  "A02-remove.dc.html": {
+   "expand": "fill",
+   "h": 880,
+   "is_interactive": true,
+   "page": "quan-tri-to-chuc",
+   "title": "A-02 Thành viên tổ chức / xác nhận loại",
+   "w": 1280,
+   "x": 2720,
+   "y": 1300
+  },
+  "A02-role.dc.html": {
+   "expand": "fill",
+   "h": 880,
+   "is_interactive": true,
+   "page": "quan-tri-to-chuc",
+   "title": "A-02 Thành viên tổ chức / đổi vai trò",
+   "w": 1280,
+   "x": 1360,
+   "y": 1300
+  },
+  "A02.dc.html": {
+   "expand": "fill",
+   "h": 880,
+   "is_interactive": true,
+   "page": "quan-tri-to-chuc",
+   "title": "A-02 Thành viên tổ chức",
+   "w": 1280,
+   "x": 1360,
+   "y": 0
+  },
+  "A03-error.dc.html": {
+   "expand": "fill",
+   "h": 880,
+   "page": "quan-tri-to-chuc",
+   "title": "A-03 Mời thành viên / email sai định dạng",
+   "w": 1280,
+   "x": 4080,
+   "y": 2600
+  },
+  "A03.dc.html": {
+   "expand": "fill",
+   "h": 880,
+   "is_interactive": true,
+   "page": "quan-tri-to-chuc",
+   "title": "A-03 Mời thành viên",
+   "w": 1280,
+   "x": 4080,
+   "y": 0
+  },
+  "C01-error.dc.html": {
+   "h": 1256,
+   "page": "chung-mobile",
+   "title": "C-01 Trang vào / lỗi",
+   "w": 360,
+   "x": 440,
+   "y": 0
+  },
+  "C01-web-error.dc.html": {
+   "expand": "fill",
+   "h": 1260,
+   "page": "chung",
+   "title": "C-01 Trang vào (web) / lỗi",
+   "w": 1280,
+   "x": 1360,
+   "y": 1800
+  },
+  "C01-web.dc.html": {
+   "expand": "fill",
+   "h": 1260,
+   "is_interactive": true,
+   "page": "chung",
+   "title": "C-01 Trang vào (web)",
+   "w": 1280,
+   "x": 0,
+   "y": 1800
+  },
+  "C01.dc.html": {
+   "h": 1239,
+   "is_interactive": true,
+   "page": "chung-mobile",
+   "title": "C-01 Trang vào",
+   "w": 360,
+   "x": 0,
+   "y": 0
+  },
+  "C02-error.dc.html": {
+   "h": 1025,
+   "page": "chung-mobile",
+   "title": "C-02 Đăng ký / email đã tồn tại",
+   "w": 360,
+   "x": 0,
+   "y": 4873
+  },
+  "C02.dc.html": {
+   "h": 1146,
+   "is_interactive": true,
+   "page": "chung-mobile",
+   "title": "C-02 Đăng ký",
+   "w": 360,
+   "x": 880,
+   "y": 0
+  },
+  "C03-error.dc.html": {
+   "h": 780,
+   "page": "chung-mobile",
+   "title": "C-03 Xác minh email / gửi không được",
+   "w": 360,
+   "x": 440,
+   "y": 4873
+  },
+  "C03.dc.html": {
+   "h": 780,
+   "page": "chung-mobile",
+   "title": "C-03 Xác minh email",
+   "w": 360,
+   "x": 1320,
+   "y": 0
+  },
+  "C04-error.dc.html": {
+   "h": 824,
+   "page": "chung-mobile",
+   "title": "C-04 Đăng nhập / lỗi",
+   "w": 360,
+   "x": 2200,
+   "y": 0
+  },
+  "C04.dc.html": {
+   "h": 964,
+   "is_interactive": true,
+   "page": "chung-mobile",
+   "title": "C-04 Đăng nhập",
+   "w": 360,
+   "x": 1760,
+   "y": 0
+  },
+  "C05-error.dc.html": {
+   "h": 780,
+   "page": "chung-mobile",
+   "title": "C-05 Quên mật khẩu / email sai định dạng",
+   "w": 360,
+   "x": 880,
+   "y": 4873
+  },
+  "C05.dc.html": {
+   "h": 780,
+   "page": "chung-mobile",
+   "title": "C-05 Quên mật khẩu",
+   "w": 360,
+   "x": 2640,
+   "y": 0
+  },
+  "C06-404.dc.html": {
+   "h": 780,
+   "page": "chung-mobile",
+   "title": "C-06 Không tìm thấy",
+   "w": 360,
+   "x": 3520,
+   "y": 0
+  },
+  "C06.dc.html": {
+   "h": 780,
+   "is_interactive": true,
+   "page": "chung-mobile",
+   "title": "C-06 Không có quyền",
+   "w": 360,
+   "x": 3080,
+   "y": 0
+  },
+  "C07-error.dc.html": {
+   "expand": "fill",
+   "h": 1298,
+   "page": "chung",
+   "title": "C-07 Tài khoản / không lưu được",
+   "w": 1280,
+   "x": 2720,
+   "y": 5118
+  },
+  "C07-learner-desktop.dc.html": {
+   "expand": "fill",
+   "h": 1160,
+   "is_interactive": true,
+   "page": "chung",
+   "title": "C-07 Tài khoản · desktop người học",
+   "w": 1280,
+   "x": 1360,
+   "y": 5118
+  },
+  "C07-loading.dc.html": {
+   "expand": "fill",
+   "h": 800,
+   "page": "chung",
+   "title": "C-07 Tài khoản / đang tải",
+   "w": 1280,
+   "x": 4080,
+   "y": 3480
+  },
+  "C07-mobile.dc.html": {
+   "h": 1678,
+   "is_interactive": true,
+   "page": "chung-mobile",
+   "title": "C-07 Tài khoản · mobile",
+   "w": 360,
+   "x": 0,
+   "y": 1620
+  },
+  "C07-org.dc.html": {
+   "expand": "fill",
+   "h": 1218,
+   "is_interactive": true,
+   "page": "chung",
+   "title": "C-07 Tài khoản / chuyển tổ chức",
+   "w": 1280,
+   "x": 1360,
+   "y": 3480
+  },
+  "C07.dc.html": {
+   "expand": "fill",
+   "h": 1218,
+   "is_interactive": true,
+   "page": "chung",
+   "title": "C-07 Tài khoản",
+   "w": 1280,
+   "x": 0,
+   "y": 3480
+  },
+  "C08.dc.html": {
+   "h": 737,
+   "page": "chung",
+   "title": "C-08 Đặt lại mật khẩu",
+   "w": 1440,
+   "x": 0,
+   "y": 7936
+  },
+  "E01.dc.html": {
+   "h": 640,
+   "is_interactive": true,
+   "page": "chung",
+   "title": "E-01 Email mời vào tổ chức (TH1)",
+   "w": 640,
+   "x": 0,
+   "y": 6836
+  },
+  "E02.dc.html": {
+   "h": 640,
+   "is_interactive": true,
+   "page": "chung",
+   "title": "E-02 Email kích hoạt tài khoản (TH2)",
+   "w": 640,
+   "x": 720,
+   "y": 6836
+  },
+  "E03.dc.html": {
+   "h": 640,
+   "is_interactive": true,
+   "page": "chung",
+   "title": "E-03 Email xác minh địa chỉ",
+   "w": 640,
+   "x": 1440,
+   "y": 6836
+  },
+  "E04.dc.html": {
+   "h": 640,
+   "is_interactive": true,
+   "page": "chung",
+   "title": "E-04 Email đặt lại mật khẩu",
+   "w": 640,
+   "x": 2160,
+   "y": 6836
+  },
+  "G01-desktop.dc.html": {
+   "expand": "fill",
+   "h": 1000,
+   "is_interactive": true,
+   "page": "khach-live",
+   "title": "G-01 Vào phòng · máy tính",
+   "w": 1280,
+   "x": 0,
+   "y": 4080
+  },
+  "G01-error-desktop.dc.html": {
+   "expand": "fill",
+   "h": 1080,
+   "page": "khach-live",
+   "title": "G-01 Vào phòng · sai mã PIN · máy tính",
+   "w": 1280,
+   "x": 1360,
+   "y": 4080
+  },
+  "G01-error.dc.html": {
+   "h": 1260,
+   "page": "khach-live-mobile",
+   "title": "G-01 Vào phòng · sai mã PIN",
+   "w": 360,
+   "x": 440,
+   "y": 0
+  },
+  "G01.dc.html": {
+   "h": 1180,
+   "is_interactive": true,
+   "page": "khach-live-mobile",
+   "title": "G-01 Vào phòng",
+   "w": 360,
+   "x": 0,
+   "y": 0
+  },
+  "G02-auto-desktop.dc.html": {
+   "expand": "fill",
+   "h": 800,
+   "page": "khach-live",
+   "title": "G-02 Sảnh chờ · tự động chuyển câu · máy tính",
+   "w": 1280,
+   "x": 4080,
+   "y": 4080
+  },
+  "G02-auto.dc.html": {
+   "h": 780,
+   "page": "khach-live-mobile",
+   "title": "G-02 Sảnh chờ · tự động chuyển câu",
+   "w": 360,
+   "x": 1320,
+   "y": 0
+  },
+  "G02-desktop.dc.html": {
+   "expand": "fill",
+   "h": 800,
+   "is_interactive": true,
+   "page": "khach-live",
+   "title": "G-02 Sảnh chờ · máy tính",
+   "w": 1280,
+   "x": 2720,
+   "y": 4080
+  },
+  "G02-kicked-desktop.dc.html": {
+   "expand": "fill",
+   "h": 800,
+   "is_interactive": true,
+   "page": "khach-live",
+   "title": "G-02 Bị mời ra khỏi phòng · máy tính",
+   "w": 1280,
+   "x": 5440,
+   "y": 4080
+  },
+  "G02-kicked.dc.html": {
+   "h": 780,
+   "is_interactive": true,
+   "page": "khach-live-mobile",
+   "title": "G-02 Bị mời ra khỏi phòng",
+   "w": 360,
+   "x": 1760,
+   "y": 0
+  },
+  "G02-offline-desktop.dc.html": {
+   "expand": "fill",
+   "h": 800,
+   "page": "khach-live",
+   "title": "G-02 Sảnh chờ · mất kết nối · máy tính",
+   "w": 1280,
+   "x": 6800,
+   "y": 4080
+  },
+  "G02-offline.dc.html": {
+   "h": 780,
+   "page": "khach-live-mobile",
+   "title": "G-02 Sảnh chờ · mất kết nối",
+   "w": 360,
+   "x": 2200,
+   "y": 0
+  },
+  "G02.dc.html": {
+   "h": 780,
+   "is_interactive": true,
+   "page": "khach-live-mobile",
+   "title": "G-02 Sảnh chờ",
+   "w": 360,
+   "x": 880,
+   "y": 0
+  },
+  "G03-auto-desktop.dc.html": {
+   "expand": "fill",
+   "h": 800,
+   "is_interactive": true,
+   "page": "khach-live",
+   "title": "G-03 Trả lời · tự động chuyển câu · máy tính",
+   "w": 1280,
+   "x": 4080,
+   "y": 5300
+  },
+  "G03-auto-sent-desktop.dc.html": {
+   "expand": "fill",
+   "h": 800,
+   "page": "khach-live",
+   "title": "G-03 Tự động · đã nhận, sang câu tiếp · máy tính",
+   "w": 1280,
+   "x": 5440,
+   "y": 5300
+  },
+  "G03-auto-sent.dc.html": {
+   "h": 780,
+   "page": "khach-live-mobile",
+   "title": "G-03 Tự động · đã nhận, sang câu tiếp",
+   "w": 360,
+   "x": 1760,
+   "y": 1400
+  },
+  "G03-auto-timeout-desktop.dc.html": {
+   "expand": "fill",
+   "h": 800,
+   "page": "khach-live",
+   "title": "G-03 Tự động · hết giờ · máy tính",
+   "w": 1280,
+   "x": 6800,
+   "y": 5300
+  },
+  "G03-auto-timeout.dc.html": {
+   "h": 780,
+   "page": "khach-live-mobile",
+   "title": "G-03 Tự động · hết giờ",
+   "w": 360,
+   "x": 2200,
+   "y": 1400
+  },
+  "G03-auto.dc.html": {
+   "h": 780,
+   "is_interactive": true,
+   "page": "khach-live-mobile",
+   "title": "G-03 Trả lời · tự động chuyển câu",
+   "w": 360,
+   "x": 1320,
+   "y": 1400
+  },
+  "G03-desktop.dc.html": {
+   "expand": "fill",
+   "h": 800,
+   "page": "khach-live",
+   "title": "G-03 Trả lời câu hỏi · máy tính",
+   "w": 1280,
+   "x": 0,
+   "y": 5300
+  },
+  "G03-offline-desktop.dc.html": {
+   "expand": "fill",
+   "h": 800,
+   "page": "khach-live",
+   "title": "G-03 Trả lời · mất kết nối · máy tính",
+   "w": 1280,
+   "x": 2720,
+   "y": 5300
+  },
+  "G03-offline.dc.html": {
+   "h": 780,
+   "page": "khach-live-mobile",
+   "title": "G-03 Trả lời · mất kết nối",
+   "w": 360,
+   "x": 880,
+   "y": 1400
+  },
+  "G03-received-desktop.dc.html": {
+   "expand": "fill",
+   "h": 800,
+   "page": "khach-live",
+   "title": "G-03 Đã ghi nhận đáp án · máy tính",
+   "w": 1280,
+   "x": 1360,
+   "y": 5300
+  },
+  "G03-received.dc.html": {
+   "h": 780,
+   "page": "khach-live-mobile",
+   "title": "G-03 Đã ghi nhận đáp án",
+   "w": 360,
+   "x": 440,
+   "y": 1400
+  },
+  "G03.dc.html": {
+   "h": 780,
+   "page": "khach-live-mobile",
+   "title": "G-03 Trả lời câu hỏi",
+   "w": 360,
+   "x": 0,
+   "y": 1400
+  },
+  "G04-auto-done-desktop.dc.html": {
+   "expand": "fill",
+   "h": 800,
+   "page": "khach-live",
+   "title": "G-04 Tự động · đã xong, chờ cả phòng · máy tính",
+   "w": 1280,
+   "x": 4080,
+   "y": 6240
+  },
+  "G04-auto-done.dc.html": {
+   "h": 780,
+   "page": "khach-live-mobile",
+   "title": "G-04 Tự động · đã xong, chờ cả phòng",
+   "w": 360,
+   "x": 3960,
+   "y": 1400
+  },
+  "G04-offline-desktop.dc.html": {
+   "expand": "fill",
+   "h": 800,
+   "page": "khach-live",
+   "title": "G-04 Chờ câu tiếp · mất kết nối · máy tính",
+   "w": 1280,
+   "x": 2720,
+   "y": 6240
+  },
+  "G04-offline.dc.html": {
+   "h": 780,
+   "page": "khach-live-mobile",
+   "title": "G-04 Chờ câu tiếp · mất kết nối",
+   "w": 360,
+   "x": 3520,
+   "y": 1400
+  },
+  "G04-timeout-desktop.dc.html": {
+   "expand": "fill",
+   "h": 800,
+   "page": "khach-live",
+   "title": "G-04 Hết giờ · máy tính",
+   "w": 1280,
+   "x": 1360,
+   "y": 6240
+  },
+  "G04-timeout.dc.html": {
+   "h": 780,
+   "page": "khach-live-mobile",
+   "title": "G-04 Hết giờ",
+   "w": 360,
+   "x": 3080,
+   "y": 1400
+  },
+  "G04-waiting-desktop.dc.html": {
+   "expand": "fill",
+   "h": 800,
+   "page": "khach-live",
+   "title": "G-04 Chờ câu tiếp · máy tính",
+   "w": 1280,
+   "x": 0,
+   "y": 6240
+  },
+  "G04-waiting.dc.html": {
+   "h": 780,
+   "page": "khach-live-mobile",
+   "title": "G-04 Chờ câu tiếp",
+   "w": 360,
+   "x": 2640,
+   "y": 1400
+  },
+  "G05-desktop.dc.html": {
+   "expand": "fill",
+   "h": 1060,
+   "is_interactive": true,
+   "page": "khach-live",
+   "title": "G-05 Kết thúc · bảng xếp hạng · máy tính",
+   "w": 1280,
+   "x": 5440,
+   "y": 6240
+  },
+  "G05-loading-desktop.dc.html": {
+   "expand": "fill",
+   "h": 800,
+   "page": "khach-live",
+   "title": "G-05 Bảng xếp hạng · đang tải · máy tính",
+   "w": 1280,
+   "x": 6800,
+   "y": 6240
+  },
+  "G05-loading.dc.html": {
+   "h": 780,
+   "page": "khach-live-mobile",
+   "title": "G-05 Bảng xếp hạng · đang tải",
+   "w": 360,
+   "x": 440,
+   "y": 2320
+  },
+  "G05.dc.html": {
+   "h": 1040,
+   "is_interactive": true,
+   "page": "khach-live-mobile",
+   "title": "G-05 Kết thúc · bảng xếp hạng",
+   "w": 360,
+   "x": 0,
+   "y": 2320
+  },
+  "G06-expired-desktop.dc.html": {
+   "expand": "fill",
+   "h": 800,
+   "is_interactive": true,
+   "page": "khach-live",
+   "title": "G-06 Không tìm thấy vé vào phòng · máy tính",
+   "w": 1280,
+   "x": 1360,
+   "y": 7440
+  },
+  "G06-expired.dc.html": {
+   "h": 780,
+   "is_interactive": true,
+   "page": "khach-live-mobile",
+   "title": "G-06 Không tìm thấy vé vào phòng",
+   "w": 360,
+   "x": 1320,
+   "y": 2320
+  },
+  "G06-reconnecting-desktop.dc.html": {
+   "expand": "fill",
+   "h": 800,
+   "page": "khach-live",
+   "title": "G-06 Đang kết nối lại · máy tính",
+   "w": 1280,
+   "x": 0,
+   "y": 7440
+  },
+  "G06-reconnecting.dc.html": {
+   "h": 780,
+   "page": "khach-live-mobile",
+   "title": "G-06 Đang kết nối lại",
+   "w": 360,
+   "x": 880,
+   "y": 2320
+  },
+  "G07-ended-desktop.dc.html": {
+   "expand": "fill",
+   "h": 800,
+   "is_interactive": true,
+   "page": "khach-live",
+   "title": "G-07 Phòng đã kết thúc · máy tính",
+   "w": 1280,
+   "x": 2720,
+   "y": 7440
+  },
+  "G07-ended.dc.html": {
+   "h": 780,
+   "is_interactive": true,
+   "page": "khach-live-mobile",
+   "title": "G-07 Phòng đã kết thúc",
+   "w": 360,
+   "x": 1760,
+   "y": 2320
+  },
+  "G07-running-desktop.dc.html": {
+   "expand": "fill",
+   "h": 800,
+   "page": "khach-live",
+   "title": "G-07 Phòng đang chạy, không nhận · máy tính",
+   "w": 1280,
+   "x": 4080,
+   "y": 7440
+  },
+  "G07-running.dc.html": {
+   "h": 780,
+   "page": "khach-live-mobile",
+   "title": "G-07 Phòng đang chạy, không nhận",
+   "w": 360,
+   "x": 2200,
+   "y": 2320
+  },
+  "H01.dc.html": {
+   "h": 1013,
+   "page": "chung",
+   "title": "H-01 Trợ giúp",
+   "w": 1440,
+   "x": 4560,
+   "y": 7936
+  },
+  "H02.dc.html": {
+   "h": 731,
+   "page": "chung",
+   "title": "H-02 Quyền riêng tư, điều khoản",
+   "w": 1440,
+   "x": 6080,
+   "y": 7936
+  },
+  "I01-accepted.dc.html": {
+   "h": 780,
+   "is_interactive": true,
+   "page": "quan-tri-to-chuc-mobile",
+   "title": "I-01 Lời mời vào tổ chức / đã chấp nhận",
+   "w": 360,
+   "x": 440,
+   "y": 0
+  },
+  "I01-expired.dc.html": {
+   "h": 780,
+   "page": "quan-tri-to-chuc-mobile",
+   "title": "I-01 Lời mời vào tổ chức / hết hạn",
+   "w": 360,
+   "x": 880,
+   "y": 0
+  },
+  "I01.dc.html": {
+   "h": 780,
+   "is_interactive": true,
+   "page": "quan-tri-to-chuc-mobile",
+   "title": "I-01 Lời mời vào tổ chức / chờ",
+   "w": 360,
+   "x": 0,
+   "y": 0
+  },
+  "I02-expired.dc.html": {
+   "h": 780,
+   "page": "quan-tri-to-chuc-mobile",
+   "title": "I-02 Kích hoạt tài khoản / hết hạn",
+   "w": 360,
+   "x": 1760,
+   "y": 0
+  },
+  "I02.dc.html": {
+   "h": 780,
+   "is_interactive": true,
+   "page": "quan-tri-to-chuc-mobile",
+   "title": "I-02 Kích hoạt tài khoản",
+   "w": 360,
+   "x": 1320,
+   "y": 0
+  },
+  "Main.dc.html": {
+   "h": 800,
+   "page": "chung",
+   "title": "Aquora Design v2 · Cover",
+   "w": 1280,
+   "x": 0,
+   "y": 0
+  },
+  "N01-desktop.dc.html": {
+   "expand": "fill",
+   "h": 800,
+   "is_interactive": true,
+   "page": "chung",
+   "title": "N-01 Thông báo · desktop",
+   "w": 1280,
+   "x": 2720,
+   "y": 3480
+  },
+  "N01-empty.dc.html": {
+   "h": 780,
+   "page": "chung-mobile",
+   "title": "N-01 Thông báo / rỗng",
+   "w": 360,
+   "x": 880,
+   "y": 1620
+  },
+  "N01-error.dc.html": {
+   "h": 780,
+   "page": "chung-mobile",
+   "title": "N-01 Thông báo / lỗi",
+   "w": 360,
+   "x": 440,
+   "y": 3673
+  },
+  "N01-learner-desktop.dc.html": {
+   "expand": "fill",
+   "h": 800,
+   "is_interactive": true,
+   "page": "chung",
+   "title": "N-01 Thông báo · desktop người học",
+   "w": 1280,
+   "x": 0,
+   "y": 5118
+  },
+  "N01-loading.dc.html": {
+   "h": 780,
+   "page": "chung-mobile",
+   "title": "N-01 Thông báo / đang tải",
+   "w": 360,
+   "x": 0,
+   "y": 3673
+  },
+  "N01.dc.html": {
+   "h": 830,
+   "is_interactive": true,
+   "page": "chung-mobile",
+   "title": "N-01 Thông báo",
+   "w": 360,
+   "x": 440,
+   "y": 1620
+  },
+  "P01.dc.html": {
+   "h": 797,
+   "page": "chung",
+   "title": "P-01 Quiz công khai",
+   "w": 1440,
+   "x": 1520,
+   "y": 7936
+  },
+  "P02.dc.html": {
+   "h": 832,
+   "page": "chung",
+   "title": "P-02 Luyện quiz công khai",
+   "w": 1440,
+   "x": 3040,
+   "y": 7936
+  },
+  "Q-G03-fillin.dc.html": {
+   "h": 780,
+   "page": "khach-live-mobile",
+   "title": "Người chơi · Điền đáp án",
+   "w": 360,
+   "x": 880,
+   "y": 3500
+  },
+  "Q-G03-matching.dc.html": {
+   "h": 780,
+   "page": "khach-live-mobile",
+   "title": "Người chơi · Ghép cặp",
+   "w": 360,
+   "x": 1760,
+   "y": 3500
+  },
+  "Q-G03-multiple.dc.html": {
+   "h": 780,
+   "page": "khach-live-mobile",
+   "title": "Người chơi · Nhiều đáp án",
+   "w": 360,
+   "x": 0,
+   "y": 3500
+  },
+  "Q-G03-open.dc.html": {
+   "h": 780,
+   "page": "khach-live-mobile",
+   "title": "Người chơi · Trả lời mở",
+   "w": 360,
+   "x": 2640,
+   "y": 3500
+  },
+  "Q-G03-ordering.dc.html": {
+   "h": 780,
+   "page": "khach-live-mobile",
+   "title": "Người chơi · Sắp xếp",
+   "w": 360,
+   "x": 1320,
+   "y": 3500
+  },
+  "Q-G03-poll.dc.html": {
+   "h": 780,
+   "page": "khach-live-mobile",
+   "title": "Người chơi · Khảo sát",
+   "w": 360,
+   "x": 2200,
+   "y": 3500
+  },
+  "Q-G03-sent.dc.html": {
+   "h": 780,
+   "page": "khach-live-mobile",
+   "title": "Người chơi · Đã gửi, chờ câu sau",
+   "w": 360,
+   "x": 3080,
+   "y": 3500
+  },
+  "Q-G03-truefalse.dc.html": {
+   "h": 780,
+   "page": "khach-live-mobile",
+   "title": "Người chơi · Đúng / Sai",
+   "w": 360,
+   "x": 440,
+   "y": 3500
+  },
+  "Q-T02-error-matching.dc.html": {
+   "h": 900,
+   "page": "dang-cau-hoi",
+   "title": "T-02 · Lỗi tại chỗ: ghép cặp thiếu vế",
+   "w": 1280,
+   "x": 4080,
+   "y": 2300
+  },
+  "Q-T02-error-ordering.dc.html": {
+   "h": 900,
+   "page": "dang-cau-hoi",
+   "title": "T-02 · Lỗi tại chỗ: sắp xếp thiếu mục",
+   "w": 1280,
+   "x": 2720,
+   "y": 2300
+  },
+  "Q-T02-fillin.dc.html": {
+   "h": 900,
+   "page": "dang-cau-hoi",
+   "title": "T-02 · Soạn điền đáp án",
+   "w": 1280,
+   "x": 4080,
+   "y": 0
+  },
+  "Q-T02-matching.dc.html": {
+   "h": 900,
+   "page": "dang-cau-hoi",
+   "title": "T-02 · Soạn ghép cặp",
+   "w": 1280,
+   "x": 1360,
+   "y": 1000
+  },
+  "Q-T02-multiple.dc.html": {
+   "h": 900,
+   "page": "dang-cau-hoi",
+   "title": "T-02 · Soạn nhiều đáp án",
+   "w": 1280,
+   "x": 1360,
+   "y": 0
+  },
+  "Q-T02-open.dc.html": {
+   "h": 900,
+   "page": "dang-cau-hoi",
+   "title": "T-02 · Soạn trả lời mở",
+   "w": 1280,
+   "x": 4080,
+   "y": 1000
+  },
+  "Q-T02-ordering.dc.html": {
+   "h": 900,
+   "page": "dang-cau-hoi",
+   "title": "T-02 · Soạn sắp xếp thứ tự",
+   "w": 1280,
+   "x": 0,
+   "y": 1000
+  },
+  "Q-T02-picker.dc.html": {
+   "h": 900,
+   "page": "dang-cau-hoi",
+   "title": "T-02 · Đổi dạng câu",
+   "w": 1280,
+   "x": 0,
+   "y": 0
+  },
+  "Q-T02-poll.dc.html": {
+   "h": 900,
+   "page": "dang-cau-hoi",
+   "title": "T-02 · Soạn khảo sát",
+   "w": 1280,
+   "x": 2720,
+   "y": 1000
+  },
+  "Q-T02-truefalse.dc.html": {
+   "h": 900,
+   "page": "dang-cau-hoi",
+   "title": "T-02 · Soạn Đúng / Sai",
+   "w": 1280,
+   "x": 2720,
+   "y": 0
+  },
+  "Q-T03-invalid.dc.html": {
+   "h": 900,
+   "page": "dang-cau-hoi",
+   "title": "T-03 · Kiểm tra: lỗi theo dạng câu",
+   "w": 1280,
+   "x": 0,
+   "y": 2300
+  },
+  "Q-T03-valid.dc.html": {
+   "h": 900,
+   "page": "dang-cau-hoi",
+   "title": "T-03 · Kiểm tra: hợp lệ",
+   "w": 1280,
+   "x": 1360,
+   "y": 2300
+  },
+  "Q-T06-fillin.dc.html": {
+   "h": 720,
+   "page": "khach-live",
+   "title": "Live · Điền đáp án",
+   "w": 1280,
+   "x": 2720,
+   "y": 2900
+  },
+  "Q-T06-matching.dc.html": {
+   "h": 720,
+   "page": "khach-live",
+   "title": "Live · Ghép cặp",
+   "w": 1280,
+   "x": 5440,
+   "y": 2900
+  },
+  "Q-T06-multiple.dc.html": {
+   "h": 720,
+   "page": "khach-live",
+   "title": "Live · Nhiều đáp án",
+   "w": 1280,
+   "x": 0,
+   "y": 2900
+  },
+  "Q-T06-open.dc.html": {
+   "h": 720,
+   "page": "khach-live",
+   "title": "Live · Trả lời mở",
+   "w": 1280,
+   "x": 8160,
+   "y": 2900
+  },
+  "Q-T06-ordering.dc.html": {
+   "h": 720,
+   "page": "khach-live",
+   "title": "Live · Sắp xếp",
+   "w": 1280,
+   "x": 4080,
+   "y": 2900
+  },
+  "Q-T06-poll.dc.html": {
+   "h": 720,
+   "page": "khach-live",
+   "title": "Live · Khảo sát",
+   "w": 1280,
+   "x": 6800,
+   "y": 2900
+  },
+  "Q-T06-truefalse.dc.html": {
+   "h": 720,
+   "page": "khach-live",
+   "title": "Live · Đúng / Sai",
+   "w": 1280,
+   "x": 1360,
+   "y": 2900
+  },
+  "S01-desktop.dc.html": {
+   "expand": "fill",
+   "h": 1160,
+   "is_interactive": true,
+   "page": "nguoi-hoc",
+   "title": "S-01 Trang chính · desktop",
+   "w": 1280,
+   "x": 0,
+   "y": 0
+  },
+  "S01-empty-desktop.dc.html": {
+   "expand": "fill",
+   "h": 800,
+   "page": "nguoi-hoc",
+   "title": "S-01 Trang chính / rỗng · desktop",
+   "w": 1280,
+   "x": 1360,
+   "y": 0
+  },
+  "S01-empty.dc.html": {
+   "h": 780,
+   "page": "nguoi-hoc-mobile",
+   "title": "S-01 Trang chính / rỗng",
+   "w": 360,
+   "x": 440,
+   "y": 0
+  },
+  "S01-error-desktop.dc.html": {
+   "expand": "fill",
+   "h": 800,
+   "page": "nguoi-hoc",
+   "title": "S-01 Trang chính / lỗi · desktop",
+   "w": 1280,
+   "x": 1360,
+   "y": 6635
+  },
+  "S01-error.dc.html": {
+   "h": 780,
+   "page": "nguoi-hoc-mobile",
+   "title": "S-01 Trang chính / lỗi",
+   "w": 360,
+   "x": 440,
+   "y": 2743
+  },
+  "S01-loading-desktop.dc.html": {
+   "expand": "fill",
+   "h": 800,
+   "page": "nguoi-hoc",
+   "title": "S-01 Trang chính / đang tải · desktop",
+   "w": 1280,
+   "x": 0,
+   "y": 6635
+  },
+  "S01-loading.dc.html": {
+   "h": 780,
+   "page": "nguoi-hoc-mobile",
+   "title": "S-01 Trang chính / đang tải",
+   "w": 360,
+   "x": 0,
+   "y": 2743
+  },
+  "S01.dc.html": {
+   "h": 1152,
+   "is_interactive": true,
+   "page": "nguoi-hoc-mobile",
+   "title": "S-01 Trang chính",
+   "w": 360,
+   "x": 0,
+   "y": 0
+  },
+  "S02-desktop.dc.html": {
+   "expand": "fill",
+   "h": 800,
+   "is_interactive": true,
+   "page": "nguoi-hoc",
+   "title": "S-02 Vào lớp bằng mã · desktop",
+   "w": 1280,
+   "x": 2720,
+   "y": 0
+  },
+  "S02-error-desktop.dc.html": {
+   "expand": "fill",
+   "h": 800,
+   "page": "nguoi-hoc",
+   "title": "S-02 Vào lớp bằng mã / mã sai · desktop",
+   "w": 1280,
+   "x": 4080,
+   "y": 0
+  },
+  "S02-error.dc.html": {
+   "h": 780,
+   "page": "nguoi-hoc-mobile",
+   "title": "S-02 Vào lớp bằng mã / mã sai",
+   "w": 360,
+   "x": 1320,
+   "y": 0
+  },
+  "S02-joined-desktop.dc.html": {
+   "expand": "fill",
+   "h": 800,
+   "is_interactive": true,
+   "page": "nguoi-hoc",
+   "title": "S-02 Vào lớp bằng mã / đã vào · desktop",
+   "w": 1280,
+   "x": 5440,
+   "y": 0
+  },
+  "S02-joined.dc.html": {
+   "h": 780,
+   "is_interactive": true,
+   "page": "nguoi-hoc-mobile",
+   "title": "S-02 Vào lớp bằng mã / đã vào",
+   "w": 360,
+   "x": 1760,
+   "y": 0
+  },
+  "S02-qr-desktop.dc.html": {
+   "expand": "fill",
+   "h": 800,
+   "is_interactive": true,
+   "page": "nguoi-hoc",
+   "title": "S-02 Vào lớp bằng mã / từ mã QR · desktop",
+   "w": 1280,
+   "x": 0,
+   "y": 3943
+  },
+  "S02-qr.dc.html": {
+   "h": 780,
+   "is_interactive": true,
+   "page": "nguoi-hoc-mobile",
+   "title": "S-02 Vào lớp bằng mã / từ mã QR",
+   "w": 360,
+   "x": 0,
+   "y": 1543
+  },
+  "S02.dc.html": {
+   "h": 780,
+   "is_interactive": true,
+   "page": "nguoi-hoc-mobile",
+   "title": "S-02 Vào lớp bằng mã",
+   "w": 360,
+   "x": 880,
+   "y": 0
+  },
+  "S03-desktop.dc.html": {
+   "expand": "fill",
+   "h": 800,
+   "is_interactive": true,
+   "page": "nguoi-hoc",
+   "title": "S-03 Trước khi làm / tiếp tục · desktop",
+   "w": 1280,
+   "x": 6800,
+   "y": 0
+  },
+  "S03-error-desktop.dc.html": {
+   "expand": "fill",
+   "h": 800,
+   "page": "nguoi-hoc",
+   "title": "S-03 Trước khi làm / lỗi · desktop",
+   "w": 1280,
+   "x": 4080,
+   "y": 6635
+  },
+  "S03-error.dc.html": {
+   "h": 780,
+   "page": "nguoi-hoc-mobile",
+   "title": "S-03 Trước khi làm / lỗi",
+   "w": 360,
+   "x": 1320,
+   "y": 2743
+  },
+  "S03-forbidden-desktop.dc.html": {
+   "expand": "fill",
+   "h": 800,
+   "is_interactive": true,
+   "page": "nguoi-hoc",
+   "title": "S-03 Trước khi làm / không có quyền · desktop",
+   "w": 1280,
+   "x": 9520,
+   "y": 0
+  },
+  "S03-forbidden.dc.html": {
+   "h": 780,
+   "is_interactive": true,
+   "page": "nguoi-hoc-mobile",
+   "title": "S-03 Trước khi làm / không có quyền",
+   "w": 360,
+   "x": 3080,
+   "y": 0
+  },
+  "S03-loading-desktop.dc.html": {
+   "expand": "fill",
+   "h": 800,
+   "page": "nguoi-hoc",
+   "title": "S-03 Trước khi làm / đang tải · desktop",
+   "w": 1280,
+   "x": 2720,
+   "y": 6635
+  },
+  "S03-loading.dc.html": {
+   "h": 780,
+   "page": "nguoi-hoc-mobile",
+   "title": "S-03 Trước khi làm / đang tải",
+   "w": 360,
+   "x": 880,
+   "y": 2743
+  },
+  "S03-start-desktop.dc.html": {
+   "expand": "fill",
+   "h": 800,
+   "is_interactive": true,
+   "page": "nguoi-hoc",
+   "title": "S-03 Trước khi làm / bắt đầu · desktop",
+   "w": 1280,
+   "x": 8160,
+   "y": 0
+  },
+  "S03-start.dc.html": {
+   "h": 780,
+   "is_interactive": true,
+   "page": "nguoi-hoc-mobile",
+   "title": "S-03 Trước khi làm / bắt đầu",
+   "w": 360,
+   "x": 2640,
+   "y": 0
+  },
+  "S03.dc.html": {
+   "h": 780,
+   "is_interactive": true,
+   "page": "nguoi-hoc-mobile",
+   "title": "S-03 Trước khi làm / tiếp tục",
+   "w": 360,
+   "x": 2200,
+   "y": 0
+  },
+  "S04-desktop.dc.html": {
+   "expand": "fill",
+   "h": 800,
+   "is_interactive": true,
+   "page": "nguoi-hoc",
+   "title": "S-04 Làm bài · desktop",
+   "w": 1280,
+   "x": 0,
+   "y": 1486
+  },
+  "S04-error-desktop.dc.html": {
+   "expand": "fill",
+   "h": 800,
+   "page": "nguoi-hoc",
+   "title": "S-04 Làm bài / không tải được câu hỏi · desktop",
+   "w": 1280,
+   "x": 6800,
+   "y": 6635
+  },
+  "S04-error.dc.html": {
+   "h": 780,
+   "page": "nguoi-hoc-mobile",
+   "title": "S-04 Làm bài / không tải được câu hỏi",
+   "w": 360,
+   "x": 2200,
+   "y": 2743
+  },
+  "S04-loading-desktop.dc.html": {
+   "expand": "fill",
+   "h": 800,
+   "page": "nguoi-hoc",
+   "title": "S-04 Làm bài / đang tải câu hỏi · desktop",
+   "w": 1280,
+   "x": 5440,
+   "y": 6635
+  },
+  "S04-loading.dc.html": {
+   "h": 780,
+   "page": "nguoi-hoc-mobile",
+   "title": "S-04 Làm bài / đang tải câu hỏi",
+   "w": 360,
+   "x": 1760,
+   "y": 2743
+  },
+  "S04-locked-desktop.dc.html": {
+   "expand": "fill",
+   "h": 800,
+   "is_interactive": true,
+   "page": "nguoi-hoc",
+   "title": "S-04 Làm bài / bị chốt khi đóng · desktop",
+   "w": 1280,
+   "x": 2720,
+   "y": 1486
+  },
+  "S04-locked.dc.html": {
+   "h": 780,
+   "is_interactive": true,
+   "page": "nguoi-hoc-mobile",
+   "title": "S-04 Làm bài / bị chốt khi đóng",
+   "w": 360,
+   "x": 4400,
+   "y": 0
+  },
+  "S04-offline-desktop.dc.html": {
+   "expand": "fill",
+   "h": 800,
+   "page": "nguoi-hoc",
+   "title": "S-04 Làm bài / chưa lưu được · desktop",
+   "w": 1280,
+   "x": 1360,
+   "y": 1486
+  },
+  "S04-offline.dc.html": {
+   "h": 780,
+   "page": "nguoi-hoc-mobile",
+   "title": "S-04 Làm bài / chưa lưu được",
+   "w": 360,
+   "x": 3960,
+   "y": 0
+  },
+  "S04.dc.html": {
+   "h": 780,
+   "is_interactive": true,
+   "page": "nguoi-hoc-mobile",
+   "title": "S-04 Làm bài",
+   "w": 360,
+   "x": 3520,
+   "y": 0
+  },
+  "S05-desktop.dc.html": {
+   "expand": "fill",
+   "h": 800,
+   "is_interactive": true,
+   "page": "nguoi-hoc",
+   "title": "S-05 Xác nhận nộp · desktop",
+   "w": 1280,
+   "x": 4080,
+   "y": 1486
+  },
+  "S05-error-desktop.dc.html": {
+   "expand": "fill",
+   "h": 800,
+   "page": "nguoi-hoc",
+   "title": "S-05 Xác nhận nộp / nộp chưa được · desktop",
+   "w": 1280,
+   "x": 8160,
+   "y": 6635
+  },
+  "S05-error.dc.html": {
+   "h": 780,
+   "page": "nguoi-hoc-mobile",
+   "title": "S-05 Xác nhận nộp / nộp chưa được",
+   "w": 360,
+   "x": 2640,
+   "y": 2743
+  },
+  "S05.dc.html": {
+   "h": 780,
+   "is_interactive": true,
+   "page": "nguoi-hoc-mobile",
+   "title": "S-05 Xác nhận nộp",
+   "w": 360,
+   "x": 4840,
+   "y": 0
+  },
+  "S06-desktop.dc.html": {
+   "expand": "fill",
+   "h": 800,
+   "is_interactive": true,
+   "page": "nguoi-hoc",
+   "title": "S-06 Chờ công bố · desktop",
+   "w": 1280,
+   "x": 5440,
+   "y": 1486
+  },
+  "S06.dc.html": {
+   "h": 780,
+   "is_interactive": true,
+   "page": "nguoi-hoc-mobile",
+   "title": "S-06 Chờ công bố",
+   "w": 360,
+   "x": 5280,
+   "y": 0
+  },
+  "S07-desktop.dc.html": {
+   "expand": "fill",
+   "h": 817,
+   "page": "nguoi-hoc",
+   "title": "S-07 Kết quả cá nhân · desktop",
+   "w": 1280,
+   "x": 0,
+   "y": 2706
+  },
+  "S07-error-desktop.dc.html": {
+   "expand": "fill",
+   "h": 800,
+   "page": "nguoi-hoc",
+   "title": "S-07 Kết quả / lỗi · desktop",
+   "w": 1280,
+   "x": 10880,
+   "y": 6635
+  },
+  "S07-error.dc.html": {
+   "h": 780,
+   "page": "nguoi-hoc-mobile",
+   "title": "S-07 Kết quả / lỗi",
+   "w": 360,
+   "x": 3520,
+   "y": 2743
+  },
+  "S07-forbidden-desktop.dc.html": {
+   "expand": "fill",
+   "h": 800,
+   "page": "nguoi-hoc",
+   "title": "S-07 Kết quả / không có quyền · desktop",
+   "w": 1280,
+   "x": 13600,
+   "y": 6635
+  },
+  "S07-forbidden.dc.html": {
+   "h": 780,
+   "page": "nguoi-hoc-mobile",
+   "title": "S-07 Kết quả / không có quyền",
+   "w": 360,
+   "x": 4400,
+   "y": 2743
+  },
+  "S07-loading-desktop.dc.html": {
+   "expand": "fill",
+   "h": 800,
+   "page": "nguoi-hoc",
+   "title": "S-07 Kết quả / đang tải · desktop",
+   "w": 1280,
+   "x": 9520,
+   "y": 6635
+  },
+  "S07-loading.dc.html": {
+   "h": 780,
+   "page": "nguoi-hoc-mobile",
+   "title": "S-07 Kết quả / đang tải",
+   "w": 360,
+   "x": 3080,
+   "y": 2743
+  },
+  "S07.dc.html": {
+   "h": 900,
+   "page": "nguoi-hoc-mobile",
+   "title": "S-07 Kết quả cá nhân",
+   "w": 360,
+   "x": 5720,
+   "y": 0
+  },
+  "S08-desktop.dc.html": {
+   "expand": "fill",
+   "h": 800,
+   "is_interactive": true,
+   "page": "nguoi-hoc",
+   "title": "S-08 Xung đột nhiều thiết bị · desktop",
+   "w": 1280,
+   "x": 1360,
+   "y": 2706
+  },
+  "S08.dc.html": {
+   "h": 780,
+   "is_interactive": true,
+   "page": "nguoi-hoc-mobile",
+   "title": "S-08 Xung đột nhiều thiết bị",
+   "w": 360,
+   "x": 6160,
+   "y": 0
+  },
+  "S09-desktop.dc.html": {
+   "expand": "fill",
+   "h": 800,
+   "is_interactive": true,
+   "page": "nguoi-hoc",
+   "title": "S-09 Lịch sử · desktop",
+   "w": 1280,
+   "x": 2720,
+   "y": 2706
+  },
+  "S09-empty-desktop.dc.html": {
+   "expand": "fill",
+   "h": 800,
+   "page": "nguoi-hoc",
+   "title": "S-09 Lịch sử / rỗng · desktop",
+   "w": 1280,
+   "x": 4080,
+   "y": 2706
+  },
+  "S09-empty.dc.html": {
+   "h": 780,
+   "page": "nguoi-hoc-mobile",
+   "title": "S-09 Lịch sử / rỗng",
+   "w": 360,
+   "x": 7040,
+   "y": 0
+  },
+  "S09-loading-desktop.dc.html": {
+   "expand": "fill",
+   "h": 800,
+   "page": "nguoi-hoc",
+   "title": "S-09 Lịch sử / đang tải · desktop",
+   "w": 1280,
+   "x": 12240,
+   "y": 6635
+  },
+  "S09-loading.dc.html": {
+   "h": 780,
+   "page": "nguoi-hoc-mobile",
+   "title": "S-09 Lịch sử / đang tải",
+   "w": 360,
+   "x": 3960,
+   "y": 2743
+  },
+  "S09.dc.html": {
+   "h": 780,
+   "is_interactive": true,
+   "page": "nguoi-hoc-mobile",
+   "title": "S-09 Lịch sử",
+   "w": 360,
+   "x": 6600,
+   "y": 0
+  },
+  "S10-closed-desktop.dc.html": {
+   "expand": "fill",
+   "h": 800,
+   "is_interactive": true,
+   "page": "khach-live",
+   "title": "S-10 Live lớp đã bắt đầu · máy tính",
+   "w": 1280,
+   "x": 8160,
+   "y": 7440
+  },
+  "S10-closed.dc.html": {
+   "h": 780,
+   "is_interactive": true,
+   "page": "khach-live-mobile",
+   "title": "S-10 Live lớp đã bắt đầu",
+   "w": 360,
+   "x": 3520,
+   "y": 0
+  },
+  "S10-desktop.dc.html": {
+   "expand": "fill",
+   "h": 1040,
+   "is_interactive": true,
+   "page": "khach-live",
+   "title": "S-10 Vào live lớp · máy tính",
+   "w": 1280,
+   "x": 5440,
+   "y": 7440
+  },
+  "S10-forbidden-desktop.dc.html": {
+   "expand": "fill",
+   "h": 800,
+   "is_interactive": true,
+   "page": "khach-live",
+   "title": "S-10 Không thuộc lớp · máy tính",
+   "w": 1280,
+   "x": 6800,
+   "y": 7440
+  },
+  "S10-forbidden.dc.html": {
+   "h": 780,
+   "is_interactive": true,
+   "page": "khach-live-mobile",
+   "title": "S-10 Không thuộc lớp",
+   "w": 360,
+   "x": 3080,
+   "y": 0
+  },
+  "S10.dc.html": {
+   "h": 1220,
+   "is_interactive": true,
+   "page": "khach-live-mobile",
+   "title": "S-10 Vào live lớp",
+   "w": 360,
+   "x": 2640,
+   "y": 0
+  },
+  "S11-archived-desktop.dc.html": {
+   "expand": "fill",
+   "h": 800,
+   "page": "nguoi-hoc",
+   "title": "S-11 Lớp của tôi / đã lưu trữ · desktop",
+   "w": 1280,
+   "x": 1360,
+   "y": 5163
+  },
+  "S11-archived.dc.html": {
+   "h": 923,
+   "page": "nguoi-hoc-mobile",
+   "title": "S-11 Lớp của tôi / đã lưu trữ",
+   "w": 360,
+   "x": 440,
+   "y": 3943
+  },
+  "S11-desktop.dc.html": {
+   "expand": "fill",
+   "h": 1052,
+   "is_interactive": true,
+   "page": "nguoi-hoc",
+   "title": "S-11 Lớp của tôi · desktop",
+   "w": 1280,
+   "x": 0,
+   "y": 5163
+  },
+  "S11-empty-desktop.dc.html": {
+   "expand": "fill",
+   "h": 800,
+   "page": "nguoi-hoc",
+   "title": "S-11 Lớp của tôi / chưa có lớp · desktop",
+   "w": 1280,
+   "x": 2720,
+   "y": 5163
+  },
+  "S11-empty.dc.html": {
+   "h": 780,
+   "page": "nguoi-hoc-mobile",
+   "title": "S-11 Lớp của tôi / chưa có lớp",
+   "w": 360,
+   "x": 880,
+   "y": 3943
+  },
+  "S11-error-desktop.dc.html": {
+   "expand": "fill",
+   "h": 800,
+   "page": "nguoi-hoc",
+   "title": "S-11 Lớp của tôi / lỗi · desktop",
+   "w": 1280,
+   "x": 5440,
+   "y": 5163
+  },
+  "S11-error.dc.html": {
+   "h": 780,
+   "page": "nguoi-hoc-mobile",
+   "title": "S-11 Lớp của tôi / lỗi",
+   "w": 360,
+   "x": 1760,
+   "y": 3943
+  },
+  "S11-loading-desktop.dc.html": {
+   "expand": "fill",
+   "h": 800,
+   "page": "nguoi-hoc",
+   "title": "S-11 Lớp của tôi / đang tải · desktop",
+   "w": 1280,
+   "x": 4080,
+   "y": 5163
+  },
+  "S11-loading.dc.html": {
+   "h": 780,
+   "page": "nguoi-hoc-mobile",
+   "title": "S-11 Lớp của tôi / đang tải",
+   "w": 360,
+   "x": 1320,
+   "y": 3943
+  },
+  "S11.dc.html": {
+   "h": 1226,
+   "is_interactive": true,
+   "page": "nguoi-hoc-mobile",
+   "title": "S-11 Lớp của tôi",
+   "w": 360,
+   "x": 0,
+   "y": 3943
+  },
+  "S12.dc.html": {
+   "h": 700,
+   "page": "nguoi-hoc",
+   "title": "S-12 Điểm của tôi",
+   "w": 1440,
+   "x": 0,
+   "y": 7895
+  },
+  "T01-duplicate.dc.html": {
+   "expand": "fill",
+   "h": 770,
+   "is_interactive": true,
+   "page": "giao-vien",
+   "title": "T-01 Thư viện quiz / nhân bản quiz",
+   "w": 1280,
+   "x": 0,
+   "y": 4720
+  },
+  "T01-empty.dc.html": {
+   "expand": "fill",
+   "h": 720,
+   "page": "giao-vien",
+   "title": "T-01 Thư viện quiz / rỗng",
+   "w": 1280,
+   "x": 1360,
+   "y": 0
+  },
+  "T01-error.dc.html": {
+   "expand": "fill",
+   "h": 680,
+   "page": "giao-vien",
+   "title": "T-01 Thư viện quiz / lỗi",
+   "w": 1280,
+   "x": 4080,
+   "y": 0
+  },
+  "T01-loading.dc.html": {
+   "expand": "fill",
+   "h": 760,
+   "page": "giao-vien",
+   "title": "T-01 Thư viện quiz / đang tải",
+   "w": 1280,
+   "x": 2720,
+   "y": 0
+  },
+  "T01.dc.html": {
+   "expand": "fill",
+   "h": 770,
+   "is_interactive": true,
+   "page": "giao-vien",
+   "title": "T-01 Thư viện quiz",
+   "w": 1280,
+   "x": 0,
+   "y": 0
+  },
+  "T02-empty.dc.html": {
+   "expand": "fill",
+   "h": 610,
+   "page": "giao-vien",
+   "title": "T-02 Soạn quiz / rỗng",
+   "w": 1280,
+   "x": 8160,
+   "y": 0
+  },
+  "T02-error.dc.html": {
+   "expand": "fill",
+   "h": 630,
+   "page": "giao-vien",
+   "title": "T-02 Soạn quiz / không mở được",
+   "w": 1280,
+   "x": 1360,
+   "y": 6020
+  },
+  "T02-loading.dc.html": {
+   "expand": "fill",
+   "h": 630,
+   "page": "giao-vien",
+   "title": "T-02 Soạn quiz / đang tải",
+   "w": 1280,
+   "x": 0,
+   "y": 6020
+  },
+  "T02-offline.dc.html": {
+   "expand": "fill",
+   "h": 826,
+   "page": "giao-vien",
+   "title": "T-02 Soạn quiz / mất kết nối",
+   "w": 1280,
+   "x": 6800,
+   "y": 0
+  },
+  "T02-revision.dc.html": {
+   "expand": "fill",
+   "h": 826,
+   "is_interactive": true,
+   "page": "giao-vien",
+   "title": "T-02 Soạn quiz / bản sửa của quiz đã xuất bản",
+   "w": 1280,
+   "x": 1360,
+   "y": 4720
+  },
+  "T02.dc.html": {
+   "expand": "fill",
+   "h": 785,
+   "is_interactive": true,
+   "page": "giao-vien",
+   "title": "T-02 Soạn quiz",
+   "w": 1280,
+   "x": 5440,
+   "y": 0
+  },
+  "T03-invalid.dc.html": {
+   "expand": "fill",
+   "h": 811,
+   "is_interactive": true,
+   "page": "giao-vien",
+   "title": "T-03 Kiểm tra & xuất bản / còn lỗi",
+   "w": 1280,
+   "x": 9520,
+   "y": 0
+  },
+  "T03-valid.dc.html": {
+   "expand": "fill",
+   "h": 791,
+   "is_interactive": true,
+   "page": "giao-vien",
+   "title": "T-03 Kiểm tra & xuất bản / hợp lệ",
+   "w": 1280,
+   "x": 10880,
+   "y": 0
+  },
+  "T04-assign.dc.html": {
+   "expand": "fill",
+   "h": 630,
+   "is_interactive": true,
+   "page": "giao-vien",
+   "title": "T-04 Tổ chức / giao bài",
+   "w": 1280,
+   "x": 13600,
+   "y": 0
+  },
+  "T04-auto.dc.html": {
+   "expand": "fill",
+   "h": 842,
+   "is_interactive": true,
+   "page": "giao-vien",
+   "title": "T-04 Tổ chức / trực tiếp · tự động chuyển câu",
+   "w": 1280,
+   "x": 0,
+   "y": 1360
+  },
+  "T04-error.dc.html": {
+   "expand": "fill",
+   "h": 955,
+   "is_interactive": true,
+   "page": "giao-vien",
+   "title": "T-04 Tổ chức / thời gian không hợp lệ",
+   "w": 1280,
+   "x": 2720,
+   "y": 6020
+  },
+  "T04.dc.html": {
+   "expand": "fill",
+   "h": 865,
+   "is_interactive": true,
+   "page": "giao-vien",
+   "title": "T-04 Tổ chức / trực tiếp",
+   "w": 1280,
+   "x": 12240,
+   "y": 0
+  },
+  "T05-auto.dc.html": {
+   "h": 720,
+   "is_interactive": true,
+   "page": "khach-live",
+   "title": "T-05 Sảnh chờ · tự động chuyển câu",
+   "w": 1280,
+   "x": 1360,
+   "y": 0
+  },
+  "T05-class.dc.html": {
+   "h": 720,
+   "is_interactive": true,
+   "page": "khach-live",
+   "title": "T-05 Sảnh chờ · live lớp",
+   "w": 1280,
+   "x": 2720,
+   "y": 0
+  },
+  "T05-empty.dc.html": {
+   "h": 720,
+   "page": "khach-live",
+   "title": "T-05 Sảnh chờ · chưa có ai",
+   "w": 1280,
+   "x": 4080,
+   "y": 0
+  },
+  "T05-kick.dc.html": {
+   "h": 720,
+   "is_interactive": true,
+   "page": "khach-live",
+   "title": "T-05 Xác nhận loại người tham gia",
+   "w": 1280,
+   "x": 6800,
+   "y": 0
+  },
+  "T05-loading.dc.html": {
+   "h": 720,
+   "page": "khach-live",
+   "title": "T-05 Đang tải phòng",
+   "w": 1280,
+   "x": 9520,
+   "y": 0
+  },
+  "T05-noavatar.dc.html": {
+   "h": 720,
+   "is_interactive": true,
+   "page": "khach-live",
+   "title": "T-05 Sảnh chờ · ẩn nhân vật",
+   "w": 1280,
+   "x": 5440,
+   "y": 0
+  },
+  "T05-offline.dc.html": {
+   "h": 720,
+   "page": "khach-live",
+   "title": "T-05 Sảnh chờ · mất kết nối",
+   "w": 1280,
+   "x": 8160,
+   "y": 0
+  },
+  "T05.dc.html": {
+   "h": 720,
+   "is_interactive": true,
+   "page": "khach-live",
+   "title": "T-05 Sảnh chờ",
+   "w": 1280,
+   "x": 0,
+   "y": 0
+  },
+  "T06-auto-confirm-end.dc.html": {
+   "h": 720,
+   "is_interactive": true,
+   "page": "khach-live",
+   "title": "T-06 Tự động · xác nhận kết thúc",
+   "w": 1280,
+   "x": 1360,
+   "y": 1720
+  },
+  "T06-auto-done.dc.html": {
+   "h": 720,
+   "is_interactive": true,
+   "page": "khach-live",
+   "title": "T-06 Tự động · cả phòng đã xong",
+   "w": 1280,
+   "x": 2720,
+   "y": 1720
+  },
+  "T06-auto.dc.html": {
+   "h": 720,
+   "is_interactive": true,
+   "page": "khach-live",
+   "title": "T-06 Theo dõi tiến độ · tự động",
+   "w": 1280,
+   "x": 0,
+   "y": 1720
+  },
+  "T06-confirm-end.dc.html": {
+   "h": 720,
+   "is_interactive": true,
+   "page": "khach-live",
+   "title": "T-06 Kết thúc phiên",
+   "w": 1280,
+   "x": 5440,
+   "y": 860
+  },
+  "T06-confirm-next.dc.html": {
+   "h": 720,
+   "is_interactive": true,
+   "page": "khach-live",
+   "title": "T-06 Chuyển câu sớm",
+   "w": 1280,
+   "x": 4080,
+   "y": 860
+  },
+  "T06-locked.dc.html": {
+   "h": 720,
+   "is_interactive": true,
+   "page": "khach-live",
+   "title": "T-06 Hết giờ",
+   "w": 1280,
+   "x": 2720,
+   "y": 860
+  },
+  "T06-offline.dc.html": {
+   "h": 720,
+   "page": "khach-live",
+   "title": "T-06 Điều khiển · mất kết nối",
+   "w": 1280,
+   "x": 6800,
+   "y": 860
+  },
+  "T06-people.dc.html": {
+   "h": 720,
+   "is_interactive": true,
+   "page": "khach-live",
+   "title": "T-06 Danh sách người tham gia",
+   "w": 1280,
+   "x": 1360,
+   "y": 860
+  },
+  "T06.dc.html": {
+   "h": 720,
+   "is_interactive": true,
+   "page": "khach-live",
+   "title": "T-06 Điều khiển câu hỏi",
+   "w": 1280,
+   "x": 0,
+   "y": 860
+  },
+  "T07-loading.dc.html": {
+   "h": 720,
+   "page": "khach-live",
+   "title": "T-07 Đang chốt kết quả",
+   "w": 1280,
+   "x": 6800,
+   "y": 1720
+  },
+  "T07-noavatar.dc.html": {
+   "h": 720,
+   "is_interactive": true,
+   "page": "khach-live",
+   "title": "T-07 Kết thúc live · ẩn nhân vật",
+   "w": 1280,
+   "x": 5440,
+   "y": 1720
+  },
+  "T07.dc.html": {
+   "h": 720,
+   "is_interactive": true,
+   "page": "khach-live",
+   "title": "T-07 Kết thúc live",
+   "w": 1280,
+   "x": 4080,
+   "y": 1720
+  },
+  "T08-closed.dc.html": {
+   "expand": "fill",
+   "h": 794,
+   "is_interactive": true,
+   "page": "giao-vien",
+   "title": "T-08 Theo dõi hoàn thành / đã đóng",
+   "w": 1280,
+   "x": 2720,
+   "y": 2720
+  },
+  "T08-confirm.dc.html": {
+   "expand": "fill",
+   "h": 794,
+   "is_interactive": true,
+   "page": "giao-vien",
+   "title": "T-08 Đóng bài / xác nhận",
+   "w": 1280,
+   "x": 1360,
+   "y": 2720
+  },
+  "T08-empty.dc.html": {
+   "expand": "fill",
+   "h": 630,
+   "page": "giao-vien",
+   "title": "T-08 Theo dõi hoàn thành / chưa ai bắt đầu",
+   "w": 1280,
+   "x": 2720,
+   "y": 7380
+  },
+  "T08-error.dc.html": {
+   "expand": "fill",
+   "h": 630,
+   "page": "giao-vien",
+   "title": "T-08 Theo dõi hoàn thành / lỗi",
+   "w": 1280,
+   "x": 1360,
+   "y": 7380
+  },
+  "T08-loading.dc.html": {
+   "expand": "fill",
+   "h": 676,
+   "page": "giao-vien",
+   "title": "T-08 Theo dõi hoàn thành / đang tải",
+   "w": 1280,
+   "x": 0,
+   "y": 7380
+  },
+  "T08.dc.html": {
+   "expand": "fill",
+   "h": 794,
+   "is_interactive": true,
+   "page": "giao-vien",
+   "title": "T-08 Theo dõi hoàn thành / đang mở",
+   "w": 1307,
+   "x": 12,
+   "y": 2720
+  },
+  "T09-empty.dc.html": {
+   "expand": "fill",
+   "h": 630,
+   "page": "giao-vien",
+   "title": "T-09 Báo cáo / rỗng",
+   "w": 1280,
+   "x": 6800,
+   "y": 2720
+  },
+  "T09-error.dc.html": {
+   "expand": "fill",
+   "h": 630,
+   "page": "giao-vien",
+   "title": "T-09 Báo cáo / lỗi",
+   "w": 1280,
+   "x": 5440,
+   "y": 7380
+  },
+  "T09-live.dc.html": {
+   "expand": "fill",
+   "h": 820,
+   "is_interactive": true,
+   "page": "giao-vien",
+   "title": "T-09 Báo cáo / phiên trực tiếp",
+   "w": 1280,
+   "x": 5440,
+   "y": 4720
+  },
+  "T09-loading.dc.html": {
+   "expand": "fill",
+   "h": 676,
+   "page": "giao-vien",
+   "title": "T-09 Báo cáo / đang tải",
+   "w": 1280,
+   "x": 4080,
+   "y": 7380
+  },
+  "T09-questions.dc.html": {
+   "expand": "fill",
+   "h": 782,
+   "is_interactive": true,
+   "page": "giao-vien",
+   "title": "T-09 Báo cáo / theo câu",
+   "w": 1280,
+   "x": 5440,
+   "y": 2720
+  },
+  "T09.dc.html": {
+   "expand": "fill",
+   "h": 708,
+   "is_interactive": true,
+   "page": "giao-vien",
+   "title": "T-09 Báo cáo / theo người tham gia",
+   "w": 1280,
+   "x": 4080,
+   "y": 2720
+  },
+  "T10-empty.dc.html": {
+   "expand": "fill",
+   "h": 630,
+   "page": "giao-vien",
+   "title": "T-10 Danh sách hoạt động / rỗng",
+   "w": 1280,
+   "x": 9520,
+   "y": 2720
+  },
+  "T10-error.dc.html": {
+   "expand": "fill",
+   "h": 630,
+   "page": "giao-vien",
+   "title": "T-10 Danh sách hoạt động / lỗi",
+   "w": 1280,
+   "x": 8160,
+   "y": 7380
+  },
+  "T10-loading.dc.html": {
+   "expand": "fill",
+   "h": 630,
+   "page": "giao-vien",
+   "title": "T-10 Danh sách hoạt động / đang tải",
+   "w": 1280,
+   "x": 6800,
+   "y": 7380
+  },
+  "T10.dc.html": {
+   "expand": "fill",
+   "h": 664,
+   "is_interactive": true,
+   "page": "giao-vien",
+   "title": "T-10 Danh sách hoạt động",
+   "w": 1280,
+   "x": 8160,
+   "y": 2720
+  },
+  "T11-empty.dc.html": {
+   "expand": "fill",
+   "h": 630,
+   "page": "giao-vien",
+   "title": "T-11 Danh sách lớp / rỗng",
+   "w": 1280,
+   "x": 12240,
+   "y": 2720
+  },
+  "T11-error.dc.html": {
+   "expand": "fill",
+   "h": 630,
+   "page": "giao-vien",
+   "title": "T-11 Danh sách lớp / lỗi",
+   "w": 1280,
+   "x": 10880,
+   "y": 7380
+  },
+  "T11-loading.dc.html": {
+   "expand": "fill",
+   "h": 630,
+   "page": "giao-vien",
+   "title": "T-11 Danh sách lớp / đang tải",
+   "w": 1280,
+   "x": 9520,
+   "y": 7380
+  },
+  "T11.dc.html": {
+   "expand": "fill",
+   "h": 630,
+   "is_interactive": true,
+   "page": "giao-vien",
+   "title": "T-11 Danh sách lớp",
+   "w": 1280,
+   "x": 10880,
+   "y": 2720
+  },
+  "T12-empty.dc.html": {
+   "expand": "fill",
+   "h": 1509,
+   "page": "giao-vien",
+   "title": "T-12 Chi tiết lớp / chưa có người học",
+   "w": 1280,
+   "x": 14960,
+   "y": 7380
+  },
+  "T12-error.dc.html": {
+   "expand": "fill",
+   "h": 630,
+   "page": "giao-vien",
+   "title": "T-12 Chi tiết lớp / lỗi",
+   "w": 1280,
+   "x": 13600,
+   "y": 7380
+  },
+  "T12-loading.dc.html": {
+   "expand": "fill",
+   "h": 756,
+   "page": "giao-vien",
+   "title": "T-12 Chi tiết lớp / đang tải",
+   "w": 1280,
+   "x": 12240,
+   "y": 7380
+  },
+  "T12-qr.dc.html": {
+   "expand": "fill",
+   "h": 1599,
+   "is_interactive": true,
+   "page": "giao-vien",
+   "title": "T-12 Chi tiết lớp / chiếu mã QR",
+   "w": 1280,
+   "x": 14960,
+   "y": 2720
+  },
+  "T12.dc.html": {
+   "expand": "fill",
+   "h": 1599,
+   "is_interactive": true,
+   "page": "giao-vien",
+   "title": "T-12 Chi tiết lớp",
+   "w": 1280,
+   "x": 13600,
+   "y": 2720
+  },
+  "T13.dc.html": {
+   "h": 799,
+   "page": "giao-vien",
+   "title": "T-13 Môn học",
+   "w": 1440,
+   "x": 0,
+   "y": 9280
+  },
+  "T14.dc.html": {
+   "h": 945,
+   "page": "giao-vien",
+   "title": "T-14 Chi tiết môn học",
+   "w": 1440,
+   "x": 1520,
+   "y": 9280
+  },
+  "T15.dc.html": {
+   "h": 700,
+   "page": "giao-vien",
+   "title": "T-15 Người học trong lớp",
+   "w": 1440,
+   "x": 3040,
+   "y": 9280
+  },
+  "T16.dc.html": {
+   "h": 700,
+   "page": "giao-vien",
+   "title": "T-16 Công cụ lớp",
+   "w": 1440,
+   "x": 4560,
+   "y": 9280
+  },
+  "X01.dc.html": {
+   "h": 700,
+   "page": "quan-tri-nen-tang",
+   "title": "X-01 Hàng chờ duyệt quiz",
+   "w": 1440,
+   "x": 0,
+   "y": 100
+  },
+  "X02.dc.html": {
+   "h": 815,
+   "page": "quan-tri-nen-tang",
+   "title": "X-02 Duyệt một quiz",
+   "w": 1440,
+   "x": 1520,
+   "y": 100
+  },
+  "S01-drawer.dc.html": {
+   "x": 0,
+   "y": 5669,
+   "w": 360,
+   "h": 780,
+   "title": "S-01 Trang chính · menu đang mở (drawer)",
+   "page": "nguoi-hoc-mobile"
+  },
+  "C04-web.dc.html": {
+   "expand": "fill",
+   "h": 900,
+   "is_interactive": true,
+   "page": "chung",
+   "title": "C-04 Đăng nhập (web)",
+   "w": 1440,
+   "x": 0,
+   "y": 9329
+  },
+  "C02-web.dc.html": {
+   "expand": "fill",
+   "h": 1000,
+   "is_interactive": true,
+   "page": "chung",
+   "title": "C-02 Đăng ký (web)",
+   "w": 1440,
+   "x": 1520,
+   "y": 9329
+  },
+  "C04-web-xuan.dc.html": {
+   "expand": "fill",
+   "h": 900,
+   "page": "chung",
+   "title": "C-04 Đăng nhập (web) · nền Xuân",
+   "w": 1440,
+   "x": 0,
+   "y": 10709
+  },
+  "C04-web-ha.dc.html": {
+   "expand": "fill",
+   "h": 900,
+   "page": "chung",
+   "title": "C-04 Đăng nhập (web) · nền Hạ",
+   "w": 1440,
+   "x": 1520,
+   "y": 10709
+  },
+  "C04-web-thu.dc.html": {
+   "expand": "fill",
+   "h": 900,
+   "page": "chung",
+   "title": "C-04 Đăng nhập (web) · nền Thu",
+   "w": 1440,
+   "x": 3040,
+   "y": 10709
+  },
+  "C04-web-dong.dc.html": {
+   "expand": "fill",
+   "h": 900,
+   "page": "chung",
+   "title": "C-04 Đăng nhập (web) · nền Đông",
+   "w": 1440,
+   "x": 4560,
+   "y": 10709
+  },
+  "S12-mobile.dc.html": {
+   "h": 807,
+   "is_interactive": true,
+   "page": "nguoi-hoc-mobile",
+   "title": "S-12 Điểm của tôi · điện thoại",
+   "w": 360,
+   "x": 0,
+   "y": 6960
+  },
+  "S12-mobile-empty.dc.html": {
+   "h": 780,
+   "is_interactive": true,
+   "page": "nguoi-hoc-mobile",
+   "title": "S-12 Điểm của tôi · chưa có lớp · điện thoại",
+   "w": 360,
+   "x": 440,
+   "y": 6960
+  },
+  "S13-mobile.dc.html": {
+   "h": 903,
+   "is_interactive": true,
+   "page": "nguoi-hoc-mobile",
+   "title": "S-13 Bài tự luận · điểm và nhận xét · điện thoại",
+   "w": 360,
+   "x": 880,
+   "y": 6960
+  },
+  "S14-mobile.dc.html": {
+   "h": 1169,
+   "is_interactive": true,
+   "page": "nguoi-hoc-mobile",
+   "title": "S-14 Giải đấu · điện thoại",
+   "w": 360,
+   "x": 1320,
+   "y": 6960
+  },
+  "S14-mobile-empty.dc.html": {
+   "h": 780,
+   "is_interactive": true,
+   "page": "nguoi-hoc-mobile",
+   "title": "S-14 Giải đấu · chưa có giải · điện thoại",
+   "w": 360,
+   "x": 1760,
+   "y": 6960
+  },
+  "S15-mobile.dc.html": {
+   "h": 780,
+   "is_interactive": true,
+   "page": "nguoi-hoc-mobile",
+   "title": "S-15 Vào giải bằng mã · điện thoại",
+   "w": 360,
+   "x": 2200,
+   "y": 6960
+  },
+  "S16-mobile.dc.html": {
+   "h": 1539,
+   "is_interactive": true,
+   "page": "nguoi-hoc-mobile",
+   "title": "S-16 Chi tiết giải đấu · điện thoại",
+   "w": 360,
+   "x": 2640,
+   "y": 6960
+  },
+  "P01-mobile.dc.html": {
+   "h": 1131,
+   "is_interactive": true,
+   "page": "chung-mobile",
+   "title": "P-01 Quiz công khai · điện thoại",
+   "w": 360,
+   "x": 0,
+   "y": 6220
+  },
+  "P01-mobile-guest.dc.html": {
+   "h": 780,
+   "is_interactive": true,
+   "page": "chung-mobile",
+   "title": "P-01 Bấm Chơi khi chưa đăng nhập · điện thoại",
+   "w": 360,
+   "x": 440,
+   "y": 6220
+  },
+  "P02-mobile-start.dc.html": {
+   "h": 780,
+   "is_interactive": true,
+   "page": "chung-mobile",
+   "title": "P-02 Tự chơi · bắt đầu · điện thoại",
+   "w": 360,
+   "x": 880,
+   "y": 6220
+  },
+  "P02-mobile.dc.html": {
+   "h": 780,
+   "is_interactive": true,
+   "page": "chung-mobile",
+   "title": "P-02 Tự chơi · đã chọn đáp án · điện thoại",
+   "w": 360,
+   "x": 1320,
+   "y": 6220
+  },
+  "P02-mobile-done.dc.html": {
+   "h": 780,
+   "is_interactive": true,
+   "page": "chung-mobile",
+   "title": "P-02 Tự chơi · xong · điện thoại",
+   "w": 360,
+   "x": 1760,
+   "y": 6220
+  },
+  "T05-mobile.dc.html": {
+   "h": 1141,
+   "is_interactive": true,
+   "page": "chung-mobile",
+   "title": "T-05 Sảnh chờ · chơi quiz công khai trên điện thoại",
+   "w": 360,
+   "x": 2200,
+   "y": 6220
+  },
+  "H01-mobile.dc.html": {
+   "h": 1002,
+   "is_interactive": true,
+   "page": "chung-mobile",
+   "title": "H-01 Trợ giúp · điện thoại",
+   "w": 360,
+   "x": 2640,
+   "y": 6220
+  },
+  "H02-mobile.dc.html": {
+   "h": 780,
+   "is_interactive": true,
+   "page": "chung-mobile",
+   "title": "H-02 Chính sách quyền riêng tư · điện thoại",
+   "w": 360,
+   "x": 3080,
+   "y": 6220
+  },
+  "C08-mobile.dc.html": {
+   "h": 780,
+   "is_interactive": true,
+   "page": "chung-mobile",
+   "title": "C-08 Đặt lại mật khẩu · điện thoại",
+   "w": 360,
+   "x": 3520,
+   "y": 6220
+  },
+  "C07-mobile-loading.dc.html": {
+   "h": 780,
+   "is_interactive": true,
+   "page": "chung-mobile",
+   "title": "C-07 Tài khoản · đang tải · điện thoại",
+   "w": 360,
+   "x": 3960,
+   "y": 6220
+  },
+  "C07-mobile-error.dc.html": {
+   "h": 1779,
+   "is_interactive": true,
+   "page": "chung-mobile",
+   "title": "C-07 Tài khoản · chưa lưu được · điện thoại",
+   "w": 360,
+   "x": 4400,
+   "y": 6220
+  },
+  "C07-mobile-org.dc.html": {
+   "h": 780,
+   "is_interactive": true,
+   "page": "chung-mobile",
+   "title": "C-07 Tài khoản · chuyển tổ chức · điện thoại",
+   "w": 360,
+   "x": 4840,
+   "y": 6220
+  }
+ },
+ "order": [
+  "Main.dc.html",
+  "C01-web.dc.html",
+  "C01-web-error.dc.html",
+  "C01.dc.html",
+  "C01-error.dc.html",
+  "C02.dc.html",
+  "C03.dc.html",
+  "C04.dc.html",
+  "C04-error.dc.html",
+  "C05.dc.html",
+  "C06.dc.html",
+  "C06-404.dc.html",
+  "G01.dc.html",
+  "G01-error.dc.html",
+  "G03.dc.html",
+  "G03-received.dc.html",
+  "G03-offline.dc.html",
+  "G04-timeout.dc.html",
+  "G04-waiting.dc.html",
+  "G05.dc.html",
+  "G06-reconnecting.dc.html",
+  "G06-expired.dc.html",
+  "G07-ended.dc.html",
+  "G07-running.dc.html",
+  "G03-auto.dc.html",
+  "G03-auto-sent.dc.html",
+  "G03-auto-timeout.dc.html",
+  "G04-auto-done.dc.html",
+  "S01.dc.html",
+  "S01-empty.dc.html",
+  "S02.dc.html",
+  "S02-error.dc.html",
+  "S02-joined.dc.html",
+  "S03.dc.html",
+  "S03-start.dc.html",
+  "S03-forbidden.dc.html",
+  "S04.dc.html",
+  "S04-offline.dc.html",
+  "S04-locked.dc.html",
+  "S05.dc.html",
+  "S06.dc.html",
+  "S07.dc.html",
+  "S08.dc.html",
+  "S09.dc.html",
+  "S09-empty.dc.html",
+  "A01.dc.html",
+  "A02.dc.html",
+  "A02-empty.dc.html",
+  "A03.dc.html",
+  "I01.dc.html",
+  "I01-accepted.dc.html",
+  "I01-expired.dc.html",
+  "I02.dc.html",
+  "I02-expired.dc.html",
+  "T01.dc.html",
+  "T01-empty.dc.html",
+  "T01-loading.dc.html",
+  "T01-error.dc.html",
+  "T02.dc.html",
+  "T02-offline.dc.html",
+  "T02-empty.dc.html",
+  "T03-invalid.dc.html",
+  "T03-valid.dc.html",
+  "T04.dc.html",
+  "T04-assign.dc.html",
+  "T05.dc.html",
+  "T05-empty.dc.html",
+  "T05-offline.dc.html",
+  "T06.dc.html",
+  "T06-locked.dc.html",
+  "T06-offline.dc.html",
+  "T06-confirm-next.dc.html",
+  "T06-confirm-end.dc.html",
+  "T07.dc.html",
+  "T07-loading.dc.html",
+  "T04-auto.dc.html",
+  "T05-auto.dc.html",
+  "T06-auto.dc.html",
+  "T06-auto-confirm-end.dc.html",
+  "T06-auto-done.dc.html",
+  "T08.dc.html",
+  "T08-confirm.dc.html",
+  "T08-closed.dc.html",
+  "T09.dc.html",
+  "T09-questions.dc.html",
+  "T09-empty.dc.html",
+  "T10.dc.html",
+  "T10-empty.dc.html",
+  "T11.dc.html",
+  "T11-empty.dc.html",
+  "T12.dc.html",
+  "T12-qr.dc.html",
+  "S01-desktop.dc.html",
+  "S01-empty-desktop.dc.html",
+  "S02-desktop.dc.html",
+  "S02-error-desktop.dc.html",
+  "S02-joined-desktop.dc.html",
+  "S03-desktop.dc.html",
+  "S03-start-desktop.dc.html",
+  "S03-forbidden-desktop.dc.html",
+  "S04-desktop.dc.html",
+  "S04-offline-desktop.dc.html",
+  "S04-locked-desktop.dc.html",
+  "S05-desktop.dc.html",
+  "S06-desktop.dc.html",
+  "S07-desktop.dc.html",
+  "S08-desktop.dc.html",
+  "S09-desktop.dc.html",
+  "S09-empty-desktop.dc.html",
+  "C07.dc.html",
+  "C07-org.dc.html",
+  "C07-mobile.dc.html",
+  "N01.dc.html",
+  "N01-empty.dc.html",
+  "N01-desktop.dc.html",
+  "T01-duplicate.dc.html",
+  "T02-revision.dc.html",
+  "T05-kick.dc.html",
+  "T06-people.dc.html",
+  "T09-live.dc.html",
+  "G02.dc.html",
+  "G02-auto.dc.html",
+  "G02-offline.dc.html",
+  "G02-kicked.dc.html",
+  "S02-qr.dc.html",
+  "S10.dc.html",
+  "S10-forbidden.dc.html",
+  "S02-qr-desktop.dc.html",
+  "S10-desktop.dc.html",
+  "S10-forbidden-desktop.dc.html",
+  "A02-menu.dc.html",
+  "A02-role.dc.html",
+  "A02-remove.dc.html",
+  "N01-loading.dc.html",
+  "N01-error.dc.html",
+  "N01-learner-desktop.dc.html",
+  "C07-learner-desktop.dc.html",
+  "C07-error.dc.html",
+  "E01.dc.html",
+  "E02.dc.html",
+  "E03.dc.html",
+  "E04.dc.html",
+  "T05-class.dc.html",
+  "T05-noavatar.dc.html",
+  "T07-noavatar.dc.html",
+  "G01-desktop.dc.html",
+  "G01-error-desktop.dc.html",
+  "G02-desktop.dc.html",
+  "G02-auto-desktop.dc.html",
+  "G02-offline-desktop.dc.html",
+  "G02-kicked-desktop.dc.html",
+  "G03-desktop.dc.html",
+  "G03-received-desktop.dc.html",
+  "G03-offline-desktop.dc.html",
+  "G03-auto-desktop.dc.html",
+  "G03-auto-sent-desktop.dc.html",
+  "G03-auto-timeout-desktop.dc.html",
+  "G04-timeout-desktop.dc.html",
+  "G04-waiting-desktop.dc.html",
+  "G04-auto-done-desktop.dc.html",
+  "G05-desktop.dc.html",
+  "G06-reconnecting-desktop.dc.html",
+  "G06-expired-desktop.dc.html",
+  "G07-ended-desktop.dc.html",
+  "G07-running-desktop.dc.html",
+  "S10-closed.dc.html",
+  "S10-closed-desktop.dc.html",
+  "C02-error.dc.html",
+  "C03-error.dc.html",
+  "C05-error.dc.html",
+  "T02-loading.dc.html",
+  "T02-error.dc.html",
+  "T04-error.dc.html",
+  "T05-loading.dc.html",
+  "T08-loading.dc.html",
+  "T08-error.dc.html",
+  "T08-empty.dc.html",
+  "T09-loading.dc.html",
+  "T09-error.dc.html",
+  "T10-loading.dc.html",
+  "T10-error.dc.html",
+  "T11-loading.dc.html",
+  "T11-error.dc.html",
+  "T12-loading.dc.html",
+  "T12-error.dc.html",
+  "T12-empty.dc.html",
+  "G04-offline.dc.html",
+  "G05-loading.dc.html",
+  "G04-offline-desktop.dc.html",
+  "G05-loading-desktop.dc.html",
+  "S01-loading.dc.html",
+  "S01-error.dc.html",
+  "S03-loading.dc.html",
+  "S03-error.dc.html",
+  "S04-loading.dc.html",
+  "S04-error.dc.html",
+  "S05-error.dc.html",
+  "S07-loading.dc.html",
+  "S07-error.dc.html",
+  "S09-loading.dc.html",
+  "S11.dc.html",
+  "S11-archived.dc.html",
+  "S11-desktop.dc.html",
+  "S11-archived-desktop.dc.html",
+  "S01-loading-desktop.dc.html",
+  "S01-error-desktop.dc.html",
+  "S03-loading-desktop.dc.html",
+  "S03-error-desktop.dc.html",
+  "S04-loading-desktop.dc.html",
+  "S04-error-desktop.dc.html",
+  "S05-error-desktop.dc.html",
+  "S07-loading-desktop.dc.html",
+  "S07-error-desktop.dc.html",
+  "S09-loading-desktop.dc.html",
+  "A01-error.dc.html",
+  "A02-loading.dc.html",
+  "A02-error.dc.html",
+  "A03-error.dc.html",
+  "C07-loading.dc.html",
+  "S07-forbidden.dc.html",
+  "S11-empty.dc.html",
+  "S11-loading.dc.html",
+  "S11-error.dc.html",
+  "S11-empty-desktop.dc.html",
+  "S11-loading-desktop.dc.html",
+  "S11-error-desktop.dc.html",
+  "S07-forbidden-desktop.dc.html",
+  "Q-G03-multiple.dc.html",
+  "Q-G03-truefalse.dc.html",
+  "Q-G03-fillin.dc.html",
+  "Q-G03-ordering.dc.html",
+  "Q-G03-matching.dc.html",
+  "Q-G03-poll.dc.html",
+  "Q-G03-open.dc.html",
+  "Q-G03-sent.dc.html",
+  "Q-T06-multiple.dc.html",
+  "Q-T06-truefalse.dc.html",
+  "Q-T06-fillin.dc.html",
+  "Q-T06-ordering.dc.html",
+  "Q-T06-matching.dc.html",
+  "Q-T06-poll.dc.html",
+  "Q-T06-open.dc.html",
+  "Q-T02-picker.dc.html",
+  "Q-T02-multiple.dc.html",
+  "Q-T02-truefalse.dc.html",
+  "Q-T02-fillin.dc.html",
+  "Q-T02-ordering.dc.html",
+  "Q-T02-matching.dc.html",
+  "Q-T02-poll.dc.html",
+  "Q-T02-open.dc.html",
+  "Q-T03-invalid.dc.html",
+  "Q-T03-valid.dc.html",
+  "Q-T02-error-ordering.dc.html",
+  "Q-T02-error-matching.dc.html",
+  "C08.dc.html",
+  "P01.dc.html",
+  "P02.dc.html",
+  "H01.dc.html",
+  "H02.dc.html",
+  "S12.dc.html",
+  "T13.dc.html",
+  "T14.dc.html",
+  "T15.dc.html",
+  "T16.dc.html",
+  "X01.dc.html",
+  "X02.dc.html",
+  "S01-drawer.dc.html",
+  "C04-web.dc.html",
+  "C02-web.dc.html",
+  "C04-web-xuan.dc.html",
+  "C04-web-ha.dc.html",
+  "C04-web-thu.dc.html",
+  "C04-web-dong.dc.html",
+  "S12-mobile.dc.html",
+  "S12-mobile-empty.dc.html",
+  "S13-mobile.dc.html",
+  "S14-mobile.dc.html",
+  "S14-mobile-empty.dc.html",
+  "S15-mobile.dc.html",
+  "S16-mobile.dc.html",
+  "P01-mobile.dc.html",
+  "P01-mobile-guest.dc.html",
+  "P02-mobile-start.dc.html",
+  "P02-mobile.dc.html",
+  "P02-mobile-done.dc.html",
+  "T05-mobile.dc.html",
+  "H01-mobile.dc.html",
+  "H02-mobile.dc.html",
+  "C08-mobile.dc.html",
+  "C07-mobile-loading.dc.html",
+  "C07-mobile-error.dc.html",
+  "C07-mobile-org.dc.html"
+ ],
+ "notes": {
+  "lane15": {
+   "kind": "title1",
+   "maxW": 6720,
+   "page": "giao-vien",
+   "text": "Nhân bản quiz, lịch sử sửa, kết quả live (1280)",
+   "w": 240,
+   "x": 0,
+   "y": 4460
+  },
+  "lane28": {
+   "kind": "title1",
+   "maxW": 5360,
+   "page": "giao-vien",
+   "text": "Trạng thái đang tải, lỗi · soạn và giao quiz (1280)",
+   "w": 240,
+   "x": 0,
+   "y": 5760
+  },
+  "lane29": {
+   "kind": "title1",
+   "maxW": 8000,
+   "page": "giao-vien",
+   "text": "Trạng thái đang tải, lỗi, rỗng · lớp và báo cáo (1280)",
+   "w": 240,
+   "x": 0,
+   "y": 7120
+  },
+  "lane3": {
+   "kind": "title1",
+   "maxW": 8000,
+   "page": "giao-vien",
+   "text": "Chuẩn bị quiz (1280)",
+   "w": 240,
+   "x": 0,
+   "y": -260
+  },
+  "lane5": {
+   "kind": "title1",
+   "maxW": 6720,
+   "page": "giao-vien",
+   "text": "Giao quiz · tự động chuyển câu (1280)",
+   "w": 240,
+   "x": 0,
+   "y": 1100
+  },
+  "lane6": {
+   "kind": "title1",
+   "maxW": 8000,
+   "page": "giao-vien",
+   "text": "Lớp và báo cáo (1280)",
+   "w": 240,
+   "x": 0,
+   "y": 2160
+  },
+  "new-giao-vien": {
+   "kind": "title1",
+   "maxW": 6000,
+   "page": "giao-vien",
+   "text": "Môn học, người học trong lớp, công cụ lớp (1280)",
+   "w": 240,
+   "x": 0,
+   "y": 8980
+  },
+  "new-quan-tri-nen-tang": {
+   "kind": "title1",
+   "maxW": 2960,
+   "page": "quan-tri-nen-tang",
+   "text": "Quản trị nền tảng (1280)",
+   "w": 240,
+   "x": 0,
+   "y": -200
+  },
+  "qtypes-check": {
+   "kind": "title1",
+   "maxW": 5360,
+   "page": "dang-cau-hoi",
+   "text": "Kiểm tra và xuất bản · lỗi tại chỗ khi soạn (1280)",
+   "w": 240,
+   "x": 0,
+   "y": 2000
+  },
+  "qtypes-check-rules": {
+   "fill": "teal",
+   "page": "dang-cau-hoi",
+   "size": 24,
+   "text": "Quy tắc kiểm tra\n• T-03 liệt kê từng câu với dạng câu và kết quả; câu lỗi có thông báo cụ thể, bấm vào mở đúng câu đó.\n• Còn lỗi thì nút Xuất bản tắt (RB-03); bản nháp vẫn tự lưu.\n• Khi soạn: câu lỗi có chấm đỏ trên dải câu; ô sai viền đỏ, thông báo ngay dưới ô, có biểu tượng, không chỉ dựa vào màu.\n• Thông báo nói rõ cần gì, ví dụ \"Cần ít nhất 3 mục có nội dung để sắp xếp.\"",
+   "w": 420,
+   "x": 5440,
+   "y": 2300
+  },
+  "qtypes-editor": {
+   "kind": "title1",
+   "maxW": 5360,
+   "page": "dang-cau-hoi",
+   "text": "Soạn câu theo dạng · 8 dạng câu hỏi (1280)",
+   "w": 240,
+   "x": 0,
+   "y": -300
+  },
+  "qtypes-editor-rules": {
+   "fill": "teal",
+   "page": "dang-cau-hoi",
+   "size": 24,
+   "text": "Quy tắc soạn\n• Thêm câu hoặc nút \"Đổi dạng\" mở lưới 8 dạng. Đổi dạng giữ nội dung câu hỏi, xoá lựa chọn và đáp án.\n• Giới hạn theo QUESTION_LIMITS (contracts): nút Thêm tắt khi đủ tối đa, nút Xoá tắt khi còn tối thiểu.\n• Một đáp án, nhiều đáp án: 4 lựa chọn, ô \"Đáp án đúng\" ở từng dòng. Đúng/Sai: chọn một trong hai thẻ.\n• Điền đáp án: 1 đến 10 đáp án chấp nhận, 4 ô cách so: phân biệt hoa/thường, bỏ dấu, bỏ khoảng trắng, đáp án số.\n• Sắp xếp: nhập theo thứ tự đúng, 3 đến 6 mục. Ghép cặp: 3 đến 6 cặp vế trái, vế phải.\n• Khảo sát (2 đến 6 lựa chọn) và trả lời mở (giới hạn 1 đến 2000 ký tự) không chấm điểm.",
+   "w": 420,
+   "x": 5440,
+   "y": 0
+  },
+  "lane0": {
+   "kind": "title1",
+   "maxW": 2640,
+   "page": "chung",
+   "text": "Bìa và nền tảng thiết kế",
+   "w": 240,
+   "x": 0,
+   "y": -260
+  },
+  "lane1": {
+   "kind": "title1",
+   "maxW": 2640,
+   "page": "chung",
+   "text": "Trang vào trên web · nhập mã PIN (1280)",
+   "w": 240,
+   "x": 0,
+   "y": 1540
+  },
+  "lane14": {
+   "kind": "title1",
+   "maxW": 6680,
+   "page": "chung",
+   "text": "Tài khoản và thông báo",
+   "w": 240,
+   "x": 0,
+   "y": 3220
+  },
+  "lane20": {
+   "kind": "title1",
+   "maxW": 4880,
+   "page": "chung",
+   "text": "Tài khoản và thông báo: bổ sung",
+   "w": 240,
+   "x": 0,
+   "y": 4858
+  },
+  "lane21": {
+   "kind": "title1",
+   "maxW": 2800,
+   "page": "chung",
+   "text": "Email hệ thống (640)",
+   "w": 240,
+   "x": 0,
+   "y": 6576
+  },
+  "new-chung": {
+   "kind": "title1",
+   "maxW": 7520,
+   "page": "chung",
+   "text": "Đặt lại mật khẩu, khám phá, luyện tập, trợ giúp, điều khoản",
+   "w": 240,
+   "x": 0,
+   "y": 7636
+  },
+  "lane2": {
+   "kind": "title1",
+   "maxW": 3880,
+   "page": "chung-mobile",
+   "text": "Đăng nhập, đăng ký và lỗi (360)",
+   "w": 240,
+   "x": 0,
+   "y": -260
+  },
+  "lane14-m": {
+   "kind": "title1",
+   "maxW": 6680,
+   "page": "chung-mobile",
+   "text": "Tài khoản và thông báo",
+   "w": 240,
+   "x": 0,
+   "y": 1360
+  },
+  "lane20-m": {
+   "kind": "title1",
+   "maxW": 4880,
+   "page": "chung-mobile",
+   "text": "Tài khoản và thông báo: bổ sung",
+   "w": 240,
+   "x": 0,
+   "y": 3413
+  },
+  "lane27": {
+   "kind": "title1",
+   "maxW": 1840,
+   "page": "chung-mobile",
+   "text": "Đăng nhập · trạng thái lỗi bổ sung (360)",
+   "w": 240,
+   "x": 0,
+   "y": 4613
+  },
+  "live-0": {
+   "kind": "title1",
+   "maxW": 8000,
+   "page": "khach-live",
+   "text": "Giảng viên điều khiển · màn chiếu 1280 × 720, nền sân khấu",
+   "w": 240,
+   "x": 0,
+   "y": -300
+  },
+  "live-1": {
+   "kind": "title1",
+   "maxW": 8000,
+   "page": "khach-live",
+   "text": "Màn chiếu theo dạng câu · 1280 × 720",
+   "w": 240,
+   "x": 0,
+   "y": 2600
+  },
+  "live-3": {
+   "kind": "title1",
+   "maxW": 8000,
+   "page": "khach-live",
+   "text": "Khách và người học · máy tính 1280",
+   "w": 240,
+   "x": 0,
+   "y": 3780
+  },
+  "live-2": {
+   "kind": "title1",
+   "maxW": 8000,
+   "page": "khach-live-mobile",
+   "text": "Khách và người học · điện thoại 360",
+   "w": 240,
+   "x": 0,
+   "y": -300
+  },
+  "qtypes-rules": {
+   "fill": "teal",
+   "page": "khach-live-mobile",
+   "size": 24,
+   "text": "Quy tắc trả lời theo dạng câu\n• Đúng/Sai, khảo sát: chạm một lần là gửi, như câu một đáp án. Dạng còn lại có nút Gửi ở đáy.\n• Nhiều đáp án: chọn bật tắt, ô tick đen; nút Gửi đếm số đã chọn.\n• Sắp xếp: kéo tay nắm hoặc nút lên xuống 44px (dùng được bằng chạm).\n• Ghép cặp: chạm vế trái rồi chạm vế phải; vế phải đã dùng mờ đi. Gửi khi ghép đủ.\n• Trước khi kết thúc không hiện đúng sai (RB-16). Gửi xong khoá câu trả lời, hiện khối \"Đã nhận câu trả lời\".\n• Khảo sát, trả lời mở: nhãn \"không tính điểm\" (RB-17a).\n• Host: đáp án đúng có nhãn Đúng kèm dấu tick, không chỉ dựa vào màu; trả lời mở ẩn được từng câu trước khi chiếu, không hiện tên người viết.",
+   "w": 420,
+   "x": 4840,
+   "y": 3220
+  },
+  "lane11": {
+   "kind": "title1",
+   "maxW": 8000,
+   "page": "nguoi-hoc",
+   "text": "Vào lớp và trước khi làm (1280)",
+   "w": 240,
+   "x": 0,
+   "y": -260
+  },
+  "lane12": {
+   "kind": "title1",
+   "maxW": 6720,
+   "page": "nguoi-hoc",
+   "text": "Làm bài và nộp (1280)",
+   "w": 240,
+   "x": 0,
+   "y": 1226
+  },
+  "lane13": {
+   "kind": "title1",
+   "maxW": 5360,
+   "page": "nguoi-hoc",
+   "text": "Kết quả, xung đột, lịch sử (1280)",
+   "w": 240,
+   "x": 0,
+   "y": 2446
+  },
+  "lane18": {
+   "kind": "title1",
+   "maxW": 4000,
+   "page": "nguoi-hoc",
+   "text": "Vào lớp từ mã QR và live lớp (1280)",
+   "w": 240,
+   "x": 0,
+   "y": 3683
+  },
+  "lane34": {
+   "kind": "title1",
+   "maxW": 6720,
+   "page": "nguoi-hoc",
+   "text": "Lớp của tôi (1280)",
+   "w": 240,
+   "x": 0,
+   "y": 4903
+  },
+  "lane35": {
+   "kind": "title1",
+   "maxW": 8000,
+   "page": "nguoi-hoc",
+   "text": "Trạng thái đang tải và lỗi (1280)",
+   "w": 240,
+   "x": 0,
+   "y": 6375
+  },
+  "new-nguoi-hoc": {
+   "kind": "title1",
+   "maxW": 1440,
+   "page": "nguoi-hoc",
+   "text": "Điểm của tôi",
+   "w": 240,
+   "x": 0,
+   "y": 7595
+  },
+  "lane9": {
+   "kind": "title1",
+   "maxW": 7400,
+   "page": "nguoi-hoc-mobile",
+   "text": "Bài tự làm (360)",
+   "w": 240,
+   "x": 0,
+   "y": -260
+  },
+  "lane17": {
+   "kind": "title1",
+   "maxW": 1840,
+   "page": "nguoi-hoc-mobile",
+   "text": "Vào lớp từ mã QR và live lớp (360)",
+   "w": 240,
+   "x": 0,
+   "y": 1283
+  },
+  "lane32": {
+   "kind": "title1",
+   "maxW": 4760,
+   "page": "nguoi-hoc-mobile",
+   "text": "Trạng thái đang tải và lỗi (360)",
+   "w": 240,
+   "x": 0,
+   "y": 2483
+  },
+  "lane33": {
+   "kind": "title1",
+   "maxW": 2120,
+   "page": "nguoi-hoc-mobile",
+   "text": "Lớp của tôi (360)",
+   "w": 240,
+   "x": 0,
+   "y": 3683
+  },
+  "lane10": {
+   "kind": "title1",
+   "maxW": 7560,
+   "page": "quan-tri-to-chuc",
+   "text": "Tổ chức Enterprise & lời mời",
+   "w": 240,
+   "x": 0,
+   "y": -260
+  },
+  "lane19": {
+   "kind": "title1",
+   "maxW": 4000,
+   "page": "quan-tri-to-chuc",
+   "text": "Thành viên: menu, đổi vai trò, loại khỏi tổ chức (1280)",
+   "w": 240,
+   "x": 0,
+   "y": 1040
+  },
+  "lane36": {
+   "kind": "title1",
+   "maxW": 5360,
+   "page": "quan-tri-to-chuc",
+   "text": "Trạng thái đang tải và lỗi (1280)",
+   "w": 240,
+   "x": 0,
+   "y": 2340
+  },
+  "lane10-m": {
+   "kind": "title1",
+   "maxW": 7560,
+   "page": "quan-tri-to-chuc-mobile",
+   "text": "Tổ chức Enterprise & lời mời",
+   "w": 240,
+   "x": 0,
+   "y": -260
+  },
+  "lane-mnav-0912": {
+   "kind": "title1",
+   "maxW": 1200,
+   "page": "nguoi-hoc-mobile",
+   "text": "Điều hướng Mobile: ☰ mở drawer, không thanh tab dưới (09/12)",
+   "w": 240,
+   "x": 0,
+   "y": 5409
+  },
+  "sticky-mnav-0912": {
+   "page": "nguoi-hoc-mobile",
+   "x": 440,
+   "y": 5669,
+   "w": 340,
+   "fill": "blue",
+   "size": "s",
+   "text": "Chốt 09/12: Mobile không còn thanh tab dưới. Nút ☰ ở đầu trái mở drawer, là thanh bên Web của người học, có thêm:\n• nút \"Nhập mã PIN tham gia\" ngay dưới logo;\n• mục \"Tài khoản\" sau Lịch sử.\n\nTrang chính (S-01 và các trạng thái) có nút chính \"Nhập mã PIN tham gia\" dưới lời chào. Các màn khác mở Nhập mã qua drawer.\n\nKhi làm code: drawer dùng Modal/Dialog của React Aria."
+  },
+  "lane-auth-web": {
+   "kind": "title1",
+   "maxW": 2960,
+   "page": "chung",
+   "text": "Đăng nhập, đăng ký trên web · chia đôi toàn màn (1440)",
+   "w": 240,
+   "x": 0,
+   "y": 9069
+  },
+  "lane-auth-season": {
+   "kind": "title1",
+   "maxW": 5920,
+   "page": "chung",
+   "text": "Nền bốn mùa ở đăng nhập (chờ duyệt): Xuân, Hạ, Thu, Đông",
+   "w": 240,
+   "x": 0,
+   "y": 10449
+  },
+  "lane-m-1412-hoc": {
+   "kind": "title1",
+   "maxW": 3040,
+   "page": "nguoi-hoc-mobile",
+   "text": "Điểm, bài tự luận, giải đấu (360) · 14/12",
+   "w": 240,
+   "x": 0,
+   "y": 6700
+  },
+  "lane-m-1412-chung": {
+   "kind": "title1",
+   "maxW": 5240,
+   "page": "chung-mobile",
+   "text": "Quiz công khai, sảnh chờ, trợ giúp, tài khoản: bổ sung (360) · 14/12",
+   "w": 240,
+   "x": 0,
+   "y": 5960
+  },
+  "sticky-m-1412": {
+   "page": "chung-mobile",
+   "x": 5320,
+   "y": 6220,
+   "w": 360,
+   "fill": "blue",
+   "size": "s",
+   "text": "Chốt 14/12: đồng bộ mobile\n• Nút mobile cao 52, chữ 16 đậm 600; nút nhỏ 44; ô nhập 52, chữ 16 (iPhone không tự phóng to). Chữ thường 16/24.\n• Mọi thứ chạm được tối thiểu 44×44 (nút đóng hộp thoại, Thử kết nối lại, liên kết chân trang).\n• Tiêu đề màn trạng thái Phòng Live 26px, tiêu đề câu hỏi 22px.\n• Đầu trang mobile không còn ô tròn vai trò, kể cả người học và khách trong Phòng Live; vai trò xem ở ảnh đại diện trong drawer.\n• Trang đăng nhập, đăng ký, Vào phòng có chân trang Điều khoản · Quyền riêng tư · Trợ giúp như bản máy tính.\n• Hộp thoại trên điện thoại mở từ đáy màn (bottom sheet), có nút Đóng 44.\n• Sảnh chờ trên điện thoại: phần Lối chơi gọn thành chip + nút Đổi lối chơi; mã QR nằm dưới mã PIN."
+  }
+ },
+ "noteOrder": [
+  "lane0",
+  "lane1",
+  "lane10",
+  "lane2",
+  "lane3",
+  "lane5",
+  "lane6",
+  "lane9",
+  "lane11",
+  "lane12",
+  "lane13",
+  "lane14",
+  "lane15",
+  "lane17",
+  "lane18",
+  "lane19",
+  "lane20",
+  "lane21",
+  "lane27",
+  "lane28",
+  "lane29",
+  "lane32",
+  "lane33",
+  "lane34",
+  "lane35",
+  "lane36",
+  "qtypes-editor",
+  "qtypes-editor-rules",
+  "qtypes-check",
+  "qtypes-check-rules",
+  "new-chung",
+  "new-giao-vien",
+  "new-nguoi-hoc",
+  "new-quan-tri-nen-tang",
+  "live-0",
+  "live-1",
+  "live-2",
+  "live-3",
+  "qtypes-rules",
+  "lane14-m",
+  "lane20-m",
+  "lane10-m",
+  "lane-auth-web",
+  "lane-auth-season",
+  "lane-m-1412-hoc",
+  "lane-m-1412-chung",
+  "sticky-m-1412"
+ ]
+}

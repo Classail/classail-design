@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>S-01 Trang chính · rỗng</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="./aquora.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;family=Bricolage+Grotesque:opsz,wght@12..96,500..800&amp;display=swap">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div class="mobile" style="position: relative; width: 360px; font-family: 'Be Vietnam Pro', system-ui, sans-serif; color: var(--ink); background: var(--bg); min-height: 100vh; display: flex; flex-direction: column">
+  <div class="mhead-slot"><dc-import name="MobileHeader" heading="" role="none" right="notif" menu="{{ true }}" logo="{{ true }}" hint-size="360px,52px"></dc-import></div>
+  <div style="flex-grow: 1; padding: 16px; display: flex; flex-direction: column; gap: 16px"><div style="display: flex; flex-direction: column; gap: 2px"><span class="hint">Xin chào</span><h3 style="font-size: 22px; line-height: 28px; font-weight: 700" class="hd">Trần Minh Anh</h3><span style="font-size: 14px; line-height: 20px; color: var(--text-muted)">Chưa có bài nào được giao cho bạn.</span></div><a href="#" class="btn primary lg" style="width: 100%"><svg class="ic" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" style="width: 18px; height: 18px"><path d="m15.5 7.5 2.3 2.3a1 1 0 0 0 1.4 0l2.1-2.1a1 1 0 0 0 0-1.4L19 4"></path><path d="m21 2-9.6 9.6"></path><circle cx="7.5" cy="15.5" r="5.5"></circle></svg>Nhập mã PIN tham gia</a><div class="card" style="padding: 44px 32px; display: flex; flex-direction: column; align-items: center; gap: 12px; text-align: center">
+      <svg class="ill big" viewBox="0 0 200 200" width="140" height="140" aria-hidden="true">
+        <rect class="ln ds" x="72" y="8" width="56" height="60" rx="6" transform="rotate(-6 100 38)"></rect>
+        <rect class="fg" x="48" y="94" width="120" height="88" rx="14"></rect>
+        <rect class="ln lnw" x="40" y="86" width="120" height="88" rx="14"></rect>
+        <path class="ln lnw" d="M46 88 C46 62 60 52 80 52 H120 C140 52 154 62 154 88 Z"></path>
+        <path class="lt" d="M60 84 C62 70 72 64 84 64 H116 C128 64 138 70 140 84"></path>
+        <rect class="ln lnw" x="92" y="92" width="16" height="12" rx="3"></rect>
+        <path class="lt" d="M56 126 H144 M56 150 H144"></path>
+      </svg><h2>Chưa có bài nào được giao</h2><p class="lead" style="max-width: 46ch">Khi giáo viên giao bài cho lớp của bạn, bài sẽ hiện ở đây kèm hạn nộp.</p>
+      <div style="display: flex; gap: 12px; padding: 6px 0 4px"><button class="btn secondary"><svg class="ic" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" style="width: 16px; height: 16px"><path d="m15.5 7.5 2.3 2.3a1 1 0 0 0 1.4 0l2.1-2.1a1 1 0 0 0 0-1.4L19 4"></path><path d="m21 2-9.6 9.6"></path><circle cx="7.5" cy="15.5" r="5.5"></circle></svg>Vào lớp bằng mã</button></div></div></div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":360,"height":780}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

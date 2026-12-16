@@ -1,0 +1,111 @@
+/*
+ * Aquora · Sân khấu (màn Phòng Live). Gắn SAU aquora.css: chỉ đổi token và các khối riêng của màn live.
+ * Nút phẳng trên Sân khấu: nền trong suốt, viền 1px border-strong, chữ ink (tệp 03, 05).
+ */
+:root {
+  --bg: #010F18;
+  --surface: #0B1F2B;
+  --muted: #10283A;
+  --subtle-bg: #050B10;
+  --border: #334D5D;
+  --border-strong: #3F5F72;
+  --rule: #334D5D;
+  --row-hover: rgba(255, 255, 255, .03);
+  --skeleton: #1A2A34;
+  --ink: #F6F0E7;
+  --text-muted: #A9C6D8;
+  --text-subtle: #6B8597;
+  --th: #A9C6D8;
+  --primary: #40C2FB;
+  --focus: #40C2FB;
+  --role-bg: rgba(64, 194, 251, .14);
+  --role-ink: #40C2FB;
+  --mrole-bg: rgba(64, 194, 251, .18);
+  --mrole-ink: #B1E3FD;
+  --mrole-guest-bg: rgba(212, 212, 216, .16);
+  --mrole-guest-ink: #E4E4E7;
+
+  --btn-edge: #010F18;
+  --on-primary: #010F18;
+  --on-danger: #010F18;
+  --flat-bg: transparent;
+  --flat-border: var(--border-strong);
+  --flat-hover: #10283A;
+  --c-disabled: #10283A;
+  --on-disabled: #7F9AAB;
+  --disabled-edge: #334D5D;
+  --disabled-shade: #050B10;
+  --danger: #FFB8A6;
+
+  --info: #D6EEFA;
+  --info-bg: rgba(64, 194, 251, .12);
+  --warning: #FBE7BF;
+  --warning-bg: rgba(255, 210, 122, .14);
+  --danger-ink: #FFD9CF;
+  --danger-bg: rgba(255, 184, 166, .16);
+
+  --logo-edge: #2F5970;
+  --wordmark: #F6F0E7;
+
+  --ill-ink: #F6F0E7;
+  --ill-paper: #0B5471;
+  --ill-boat-sail: #FFFFFF;
+  --ill-boat-sail-shade: #7FE0F5;
+  --ill-boat-hull: #FFFFFF;
+  --ill-boat-hull-shade: #CDEFF8;
+}
+
+:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px }
+.stg { font-family: var(--font); color: var(--ink); background: var(--bg); min-height: 100vh; display: flex; flex-direction: column; position: relative }
+.ic { stroke-width: 2 }
+.disp { letter-spacing: -.02em }
+.muted { color: var(--text-muted) }
+
+/* Nút: cỡ lớn hơn cho màn chiếu */
+.btn { height: 48px; padding: 0 20px; border-radius: 12px; font-size: 15px; font-weight: 600 }
+.btn.sm { height: 38px; padding: 0 14px; font-size: 14px; border-radius: 10px }
+.btn.xl { height: 60px; padding: 0 30px; font-size: 18px }
+.btn.ghost { color: var(--primary) }
+.btn[disabled] { background: #1A2A34; color: var(--text-subtle); border: 2px solid var(--border); box-shadow: 0 4px 0 0 var(--disabled-shade), 0 4px 0 2px var(--border); cursor: not-allowed }
+.btn.secondary[disabled], .btn.soft[disabled], .btn.outline[disabled], .btn.flat-danger[disabled] { background: var(--c-disabled); color: var(--on-disabled); border: 1px solid var(--disabled-edge); box-shadow: none }
+
+.card { background: var(--surface); border-radius: 20px; box-shadow: inset 0 0 0 1px var(--border) }
+.role { height: 26px; background: rgba(177, 227, 253, .14); color: #B1E3FD; margin: 0; align-self: auto }
+.field label { font-weight: 600 }
+.input { height: 52px; border-radius: 12px; border: 1px solid var(--border); background: var(--subtle-bg); color: var(--ink); font-size: 16px; padding: 0 16px }
+.input::placeholder { color: var(--text-subtle) }
+
+th { font-size: 13px; font-weight: 500; color: var(--th); padding: 0 12px 8px 0; white-space: normal; border-bottom: 0 }
+td { font-size: 15px; padding: 10px 12px 10px 0; border-top: 1px solid var(--rule) }
+tr:first-child > td { border-top-color: var(--rule) }
+tbody tr:hover td { background: transparent }
+
+/* PIN ở sảnh chờ dùng màu ink (tệp 01) */
+.pin { color: var(--ink) }
+
+.badge { display: inline-flex; align-items: center; gap: 6px; height: 26px; padding: 0 10px; border-radius: 999px; font-size: 12px; font-weight: 600; white-space: nowrap }
+.badge::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: currentColor }
+.b-wait { background: rgba(255, 210, 122, .16); color: #FFD27A }
+.b-run { background: rgba(64, 194, 251, .16); color: #40C2FB }
+.b-end { background: rgba(255, 255, 255, .08); color: var(--text-muted) }
+
+/* Khối đáp án A–D: là lựa chọn, không phải nút thao tác (giữ nguyên) */
+.tile { display: flex; align-items: center; gap: 14px; min-height: 64px; padding: 10px 16px 10px 10px; border-radius: 16px; border: 0; font-family: inherit; font-size: 17px; line-height: 23px; font-weight: 600; text-align: left; width: 100%; box-sizing: border-box; color: #010F18; cursor: pointer; box-shadow: inset 0 -4px 0 rgba(0, 0, 0, .18) }
+.tile .key { width: 42px; height: 42px; border-radius: 12px; background: rgba(1, 15, 24, .16); display: flex; align-items: center; justify-content: center; font-family: var(--font-num); font-weight: 800; font-size: 19px; flex: none }
+.tile.on { box-shadow: 0 0 0 3px #010F18, 0 0 0 6px var(--ink), inset 0 -4px 0 rgba(0, 0, 0, .18) }
+.tile.dim { opacity: .35 }
+.tile.big { min-height: 108px; font-size: 26px; line-height: 34px; padding: 18px 24px 18px 18px; border-radius: 22px }
+.tile.big .key { width: 58px; height: 58px; font-size: 26px; border-radius: 16px }
+
+.pick { display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 6px 0 4px; border-radius: 14px; background: #1A2A34; box-shadow: inset 0 0 0 1px var(--border); font-size: 12px; color: var(--text-muted) }
+.pick.on { background: rgba(64, 194, 251, .16); box-shadow: inset 0 0 0 2px #40C2FB; color: var(--ink) }
+.fur { width: 34px; height: 34px; border-radius: 50%; display: inline-block; box-shadow: inset 0 -3px 0 rgba(0, 0, 0, .18) }
+.fur.on { box-shadow: 0 0 0 3px #010F18, 0 0 0 5px var(--ink) }
+.chipp { display: inline-flex; align-items: center; height: 32px; padding: 0 12px; border-radius: 999px; background: #1A2A34; box-shadow: inset 0 0 0 1px var(--border); font-size: 13px; color: var(--text-muted) }
+.chipp.on { background: rgba(64, 194, 251, .16); box-shadow: inset 0 0 0 2px #40C2FB; color: var(--ink) }
+.bar { height: 12px; border-radius: 999px; background: #1A2A34; overflow: hidden }
+.bar span { display: block; height: 100%; border-radius: 999px }
+.person { display: flex; align-items: center; gap: 10px; height: 46px; padding: 0 6px 0 4px; border-radius: 12px }
+.person:nth-child(odd) { background: rgba(255, 255, 255, .03) }
+.skel { display: block; border-radius: 999px; background: var(--skeleton) }
+.spin { width: 44px; height: 44px; border-radius: 50%; border: 4px solid #1A2A34; border-top-color: #40C2FB }

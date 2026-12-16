@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>A-02 Chưa có thành viên</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="./aquora.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;family=Bricolage+Grotesque:opsz,wght@12..96,500..800&amp;display=swap">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div style="position: relative; font-family: 'Be Vietnam Pro', system-ui, sans-serif; color: var(--ink); background: var(--bg); min-height: 100vh; display: flex; align-items: stretch">
+
+  <div class="side-slot"><dc-import name="Sidebar" kind="org" active="Thành viên" hint-size="256px,100%"></dc-import></div>
+  <main style="flex: 1 1 auto; min-width: 0; box-sizing: border-box; padding: 32px 40px 48px; display: flex; flex-direction: column; gap: 22px">
+    <div style="display: flex; flex-wrap: wrap; align-items: flex-start; gap: 16px"><div style="display: flex; flex-direction: column; gap: 6px; flex: 1 1 300px"><h1 class="page">Thành viên</h1><p class="lead">Trường ĐH Khoa học Tự nhiên, ĐHQG TP.HCM · Gói Enterprise</p></div><div style="display: flex; align-items: center; gap: 12px"><button class="btn outline" aria-label="Thông báo, 2 mới" style="position: relative; width: 40px; height: 40px; padding: 0; border-radius: 999px"><svg class="ic" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" style="width: 18px; height: 18px"><path d="M10.268 21a2 2 0 0 0 3.464 0"></path><path d="M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326"></path></svg><span style="position: absolute; top: -4px; right: -4px; min-width: 18px; height: 18px; border-radius: 999px; background: #C2410C; color: #FFFFFF; font-size: 12px; font-weight: 600; display: flex; align-items: center; justify-content: center">2</span></button><button class="btn secondary"><svg class="ic" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" style="width: 16px; height: 16px"><path d="M5 12h14"></path><path d="M12 5v14"></path></svg>Mời thành viên</button></div></div>
+<div class="card" style="padding: 44px 32px; display: flex; flex-direction: column; align-items: center; gap: 12px; text-align: center">
+      <svg class="ill big" viewBox="0 0 200 200" width="150" height="150" aria-hidden="true">
+        <circle class="fi" cx="100" cy="14" r="3.5"></circle>
+        <path class="lt" d="M74 34 L100 14 L126 34"></path>
+        <rect class="fp" x="38" y="42" width="140" height="110" rx="8"></rect>
+        <rect class="ln lnw" x="30" y="34" width="140" height="110" rx="8"></rect>
+        <path class="lt" d="M56 52 V60 C56 65 62 65 62 60 M84 52 V60 C84 65 90 65 90 60 M112 52 V60 C112 65 118 65 118 60 M140 52 V60 C140 65 146 65 146 60"></path>
+        <circle class="lt lnw" cx="59" cy="76" r="8"></circle>
+        <path class="ln" d="M59 84 V118 M59 106 H66 M59 113 H65"></path>
+        <circle class="lt lnw" cx="87" cy="76" r="8"></circle>
+        <path class="ln" d="M87 84 V118 M87 106 H94 M87 113 H93"></path>
+        <circle class="lt ds" style="stroke-dasharray: 4 5" cx="115" cy="76" r="8"></circle>
+        <path class="lt ds" style="stroke-dasharray: 4 5" d="M115 84 V118 M115 106 H122"></path>
+        <circle class="lt lnw" cx="143" cy="76" r="8"></circle>
+        <path class="ln" d="M143 84 V118 M143 106 H150 M143 113 H149"></path>
+        <path class="lt" d="M60 132 H140"></path>
+      </svg><h2>Chưa có thành viên nào</h2><p class="lead" style="max-width: 46ch">Mời giảng viên và người học bằng email. Người chưa có tài khoản nhận email kích hoạt.</p>
+      <div style="display: flex; gap: 12px; padding: 6px 0 4px"><button class="btn primary"><svg class="ic" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" style="width: 16px; height: 16px"><path d="M5 12h14"></path><path d="M12 5v14"></path></svg>Mời thành viên</button></div></div>
+  </main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":800}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

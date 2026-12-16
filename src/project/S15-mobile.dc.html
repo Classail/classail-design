@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>S-15 Vào giải bằng mã</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="./aquora.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;family=Bricolage+Grotesque:opsz,wght@12..96,500..800&amp;display=swap">
+<style>
+body{margin:0}
+</style>
+</helmet>
+
+<div class="mobile" style="position: relative; width: 360px; font-family: 'Be Vietnam Pro', system-ui, sans-serif; color: var(--ink); background: var(--bg); min-height: 100vh; display: flex; flex-direction: column">
+  <div class="mhead-slot"><dc-import name="MobileHeader" heading="Vào giải bằng mã" role="none" right="notif" menu="{{ true }}" hint-size="360px,52px"></dc-import></div>
+  <div style="flex-grow: 1; padding: 16px; display: flex; flex-direction: column; gap: 16px"><div class="card cardpad"><p style="font-size: 16px; line-height: 24px">Nhập mã 6 ký tự người dẫn giải đưa cho bạn.</p><div class="field"><label for="f-s15-1">Mã giải</label><input id="f-s15-1" class="input" value="K7Q2MB" autocapitalize="characters" style="font-family: var(--font-num); font-size: 22px; font-weight: 700; letter-spacing: .2em; text-transform: uppercase"></div><div class="field"><label for="f-s15-2">Tên trong giải</label><input id="f-s15-2" class="input" value="Minh Anh"><span class="hint">Không bắt buộc, tối đa 16 ký tự. Bỏ trống thì dùng tên tài khoản.</span></div><div class="notice n-info"><svg class="ic" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M12 16v-4"></path><path d="M12 8h.01"></path></svg><span>Chỉ thành viên của tổ chức hoặc lớp tổ chức giải vào được, kể cả khi có mã. Giải đã bắt đầu thì không nhận thêm người.</span></div><button class="btn primary" style="width: 100%">Vào giải</button><a href="#" class="btn ghost" style="width: 100%">Danh sách giải</a></div></div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":360,"height":780}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

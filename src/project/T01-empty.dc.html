@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>T-01 Chưa có quiz</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="./aquora.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;family=Bricolage+Grotesque:opsz,wght@12..96,500..800&amp;display=swap">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div style="position: relative; font-family: 'Be Vietnam Pro', system-ui, sans-serif; color: var(--ink); background: var(--bg); min-height: 100vh; display: flex; align-items: stretch">
+
+  <div class="side-slot"><dc-import name="Sidebar" kind="teacher" active="Quiz" hint-size="256px,100%"></dc-import></div>
+  <main style="flex: 1 1 auto; min-width: 0; box-sizing: border-box; padding: 32px 40px 48px; display: flex; flex-direction: column; gap: 24px; max-width: 1200px">
+    <section aria-label="Đầu trang" style="position: relative; margin: -32px -40px 0; padding: 30px 40px 118px; background: var(--wave-sea); color: #F6F0E7; overflow: hidden"><svg viewBox="0 0 2400 110" preserveAspectRatio="xMinYMax slice" aria-hidden="true" style="position: absolute; left: 0; bottom: 0; width: 100%; height: 110px; display: block"><path class="wb1" d="M0 30 a200 200 0 0 1 120 0 a200 200 0 0 0 120 0 a200 200 0 0 1 120 0 a200 200 0 0 0 120 0 a200 200 0 0 1 120 0 a200 200 0 0 0 120 0 a200 200 0 0 1 120 0 a200 200 0 0 0 120 0 a200 200 0 0 1 120 0 a200 200 0 0 0 120 0 a200 200 0 0 1 120 0 a200 200 0 0 0 120 0 a200 200 0 0 1 120 0 a200 200 0 0 0 120 0 a200 200 0 0 1 120 0 a200 200 0 0 0 120 0 a200 200 0 0 1 120 0 a200 200 0 0 0 120 0 a200 200 0 0 1 120 0 a200 200 0 0 0 120 0 a200 200 0 0 1 120 0 L2520 110 L0 110 Z"></path><path class="wb2" d="M-60 50 a200 200 0 0 1 120 0 a200 200 0 0 0 120 0 a200 200 0 0 1 120 0 a200 200 0 0 0 120 0 a200 200 0 0 1 120 0 a200 200 0 0 0 120 0 a200 200 0 0 1 120 0 a200 200 0 0 0 120 0 a200 200 0 0 1 120 0 a200 200 0 0 0 120 0 a200 200 0 0 1 120 0 a200 200 0 0 0 120 0 a200 200 0 0 1 120 0 a200 200 0 0 0 120 0 a200 200 0 0 1 120 0 a200 200 0 0 0 120 0 a200 200 0 0 1 120 0 a200 200 0 0 0 120 0 a200 200 0 0 1 120 0 a200 200 0 0 0 120 0 a200 200 0 0 1 120 0 a200 200 0 0 0 120 0 L2580 110 L-60 110 Z"></path><path class="wb3" d="M-120 70 a200 200 0 0 1 120 0 a200 200 0 0 0 120 0 a200 200 0 0 1 120 0 a200 200 0 0 0 120 0 a200 200 0 0 1 120 0 a200 200 0 0 0 120 0 a200 200 0 0 1 120 0 a200 200 0 0 0 120 0 a200 200 0 0 1 120 0 a200 200 0 0 0 120 0 a200 200 0 0 1 120 0 a200 200 0 0 0 120 0 a200 200 0 0 1 120 0 a200 200 0 0 0 120 0 a200 200 0 0 1 120 0 a200 200 0 0 0 120 0 a200 200 0 0 1 120 0 a200 200 0 0 0 120 0 a200 200 0 0 1 120 0 a200 200 0 0 0 120 0 a200 200 0 0 1 120 0 a200 200 0 0 0 120 0 L2520 110 L-120 110 Z"></path><path class="wb-sand" d="M-180 90 a200 200 0 0 1 120 0 a200 200 0 0 0 120 0 a200 200 0 0 1 120 0 a200 200 0 0 0 120 0 a200 200 0 0 1 120 0 a200 200 0 0 0 120 0 a200 200 0 0 1 120 0 a200 200 0 0 0 120 0 a200 200 0 0 1 120 0 a200 200 0 0 0 120 0 a200 200 0 0 1 120 0 a200 200 0 0 0 120 0 a200 200 0 0 1 120 0 a200 200 0 0 0 120 0 a200 200 0 0 1 120 0 a200 200 0 0 0 120 0 a200 200 0 0 1 120 0 a200 200 0 0 0 120 0 a200 200 0 0 1 120 0 a200 200 0 0 0 120 0 a200 200 0 0 1 120 0 a200 200 0 0 0 120 0 a200 200 0 0 1 120 0 L2580 110 L-180 110 Z"></path><path class="wb-ripple" d="M42 64.61 a3 3 0 0 0 6 0 a3 3 0 0 1 6 0 a3 3 0 0 0 6 0 a3 3 0 0 1 6 0 a3 3 0 0 0 6 0 a3 3 0 0 1 6 0"></path><path class="wb-ripple" d="M282 64.61 a3 3 0 0 0 6 0 a3 3 0 0 1 6 0 a3 3 0 0 0 6 0 a3 3 0 0 1 6 0 a3 3 0 0 0 6 0 a3 3 0 0 1 6 0"></path><path class="wb-ripple" d="M522 64.61 a3 3 0 0 0 6 0 a3 3 0 0 1 6 0 a3 3 0 0 0 6 0 a3 3 0 0 1 6 0 a3 3 0 0 0 6 0 a3 3 0 0 1 6 0"></path><path class="wb-ripple" d="M762 64.61 a3 3 0 0 0 6 0 a3 3 0 0 1 6 0 a3 3 0 0 0 6 0 a3 3 0 0 1 6 0 a3 3 0 0 0 6 0 a3 3 0 0 1 6 0"></path><path class="wb-ripple" d="M1002 64.61 a3 3 0 0 0 6 0 a3 3 0 0 1 6 0 a3 3 0 0 0 6 0 a3 3 0 0 1 6 0 a3 3 0 0 0 6 0 a3 3 0 0 1 6 0"></path><path class="wb-ripple" d="M1242 64.61 a3 3 0 0 0 6 0 a3 3 0 0 1 6 0 a3 3 0 0 0 6 0 a3 3 0 0 1 6 0 a3 3 0 0 0 6 0 a3 3 0 0 1 6 0"></path><path class="wb-ripple" d="M1482 64.61 a3 3 0 0 0 6 0 a3 3 0 0 1 6 0 a3 3 0 0 0 6 0 a3 3 0 0 1 6 0 a3 3 0 0 0 6 0 a3 3 0 0 1 6 0"></path><path class="wb-ripple" d="M1722 64.61 a3 3 0 0 0 6 0 a3 3 0 0 1 6 0 a3 3 0 0 0 6 0 a3 3 0 0 1 6 0 a3 3 0 0 0 6 0 a3 3 0 0 1 6 0"></path><path class="wb-ripple" d="M1962 64.61 a3 3 0 0 0 6 0 a3 3 0 0 1 6 0 a3 3 0 0 0 6 0 a3 3 0 0 1 6 0 a3 3 0 0 0 6 0 a3 3 0 0 1 6 0"></path><path class="wb-ripple" d="M2202 64.61 a3 3 0 0 0 6 0 a3 3 0 0 1 6 0 a3 3 0 0 0 6 0 a3 3 0 0 1 6 0 a3 3 0 0 0 6 0 a3 3 0 0 1 6 0"></path></svg><svg class="band-boat" viewBox="0 0 64 64" width="84" height="84" aria-hidden="true" style="position: absolute; right: 84px; bottom: 30px; transform: rotate(-6deg)"><polygon class="boat-sail" points="32,11 32,33 20,33"></polygon><polygon class="boat-sail-shade" points="32,11 44,33 32,33"></polygon><polygon class="boat-hull" points="9,37 32,37 32,48 17,48"></polygon><polygon class="boat-hull-shade" points="32,37 55,37 47,48 32,48"></polygon></svg><div style="position: relative"><div style="display: flex; flex-wrap: wrap; align-items: flex-start; gap: 16px">
+      <div style="display: flex; flex-direction: column; gap: 6px; flex: 1 1 300px; min-width: 0"><p style="font-size: 14px; color: #B1E3FD">Chào cô Thu Hà, chúc một ngày dạy nhẹ nhàng</p><h1 class="page" style="color: #FFFFFF">Quiz của tôi</h1><p class="lead" style="color: #CDEFF8">Soạn quiz, xuất bản rồi tổ chức live hoặc giao bài.</p></div>
+      <div style="display: flex; align-items: center; gap: 12px; padding-top: 2px"><button class="btn outline" aria-label="Thông báo, 2 mới" style="position: relative; width: 40px; height: 40px; padding: 0; border-radius: 999px"><svg class="ic" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" style="width: 18px; height: 18px"><path d="M10.268 21a2 2 0 0 0 3.464 0"></path><path d="M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326"></path></svg><span style="position: absolute; top: -4px; right: -4px; min-width: 18px; height: 18px; border-radius: 999px; background: #C2410C; color: #FFFFFF; font-size: 12px; font-weight: 600; display: flex; align-items: center; justify-content: center">2</span></button><button class="btn secondary "><svg class="ic" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" style="width: 16px; height: 16px"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="17 8 12 3 7 8"></polyline><line x1="12" x2="12" y1="3" y2="15"></line></svg>Nhập từ file</button><button class="btn secondary "><svg class="ic" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" style="width: 16px; height: 16px"><path d="M5 12h14"></path><path d="M12 5v14"></path></svg>Tạo quiz</button></div>
+    </div></div></section>
+<div class="card" style="padding: 44px 32px; display: flex; flex-direction: column; align-items: center; gap: 12px; text-align: center">
+      <svg class="ill big" viewBox="0 0 200 200" width="150" height="150" aria-hidden="true">
+        <rect class="board" x="26" y="34" width="160" height="100" rx="6"></rect>
+        <rect class="ln" x="20" y="28" width="160" height="100" rx="6"></rect>
+        <path class="chalk" d="M130 48 H170 M144 58 H170"></path>
+        <path class="chalk" d="M38 56 C46 46 56 62 66 50"></path>
+        <path class="chalk ds" d="M44 106 H118"></path>
+        <rect class="wood" x="30" y="132" width="154" height="7" rx="3"></rect>
+        <path class="ln" d="M24 134 H180"></path>
+        <rect class="lt lnw" x="56" y="124" width="20" height="7" rx="3"></rect>
+        <rect class="wood" x="122" y="118" width="36" height="9" rx="3"></rect>
+        <rect class="lt" x="122" y="118" width="36" height="9" rx="3"></rect>
+        <rect class="fi" x="122" y="127" width="36" height="5" rx="2"></rect>
+        <rect class="wood" x="44" y="170" width="128" height="10" rx="3"></rect>
+        <path class="ln" d="M36 166 H164 M48 166 V196 M152 166 V196"></path>
+      </svg><h2>Chưa có quiz nào</h2><p class="lead" style="max-width: 46ch">Tạo quiz đầu tiên, soạn vài câu rồi xuất bản để tổ chức trực tiếp hoặc giao bài.</p>
+      <div style="display: flex; gap: 12px; padding: 6px 0 4px"><button class="btn secondary "><svg class="ic" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" style="width: 16px; height: 16px"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="17 8 12 3 7 8"></polyline><line x1="12" x2="12" y1="3" y2="15"></line></svg>Nhập từ file</button><button class="btn primary "><svg class="ic" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" style="width: 16px; height: 16px"><path d="M5 12h14"></path><path d="M12 5v14"></path></svg>Tạo quiz</button></div></div>
+  </main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":720}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

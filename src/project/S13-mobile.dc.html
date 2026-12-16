@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>S-13 Bài tự luận</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="./aquora.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;family=Bricolage+Grotesque:opsz,wght@12..96,500..800&amp;display=swap">
+<style>
+body{margin:0}
+</style>
+</helmet>
+
+<div class="mobile" style="position: relative; width: 360px; font-family: 'Be Vietnam Pro', system-ui, sans-serif; color: var(--ink); background: var(--bg); min-height: 100vh; display: flex; flex-direction: column">
+  <div class="mhead-slot"><dc-import name="MobileHeader" heading="Phân tích độ phức tạp thuật toán" role="none" right="notif" menu="{{ true }}" hint-size="360px,52px"></dc-import></div>
+  <div style="flex-grow: 1; padding: 16px; display: flex; flex-direction: column; gap: 16px"><div class="card cardpad" style="gap: 4px"><span class="hint">CSC10004 · Nhóm 2</span><b class="disp num" style="font-size: 56px; line-height: 60px; font-weight: 700">8,0</b><span style="font-size: 14px; line-height: 20px; color: var(--text-muted)">thang 10 · 16/20 điểm</span></div><div class="card cardpad"><h3 style="font-size: 17px">Câu 1 · 7/8 điểm</h3><p style="font-size: 14px; line-height: 20px; color: var(--text-muted)">Trình bày ý tưởng và độ phức tạp thời gian của thuật toán sắp xếp trộn (merge sort).</p><ul style="margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 6px; font-size: 16px; line-height: 24px"><li>Nêu đúng ý tưởng chia để trị: <b class="num" style="font-weight: 600">3/3</b></li><li>Phân tích được O(n log n): <b class="num" style="font-weight: 600">3/3</b></li><li>Có ví dụ minh hoạ: <b class="num" style="font-weight: 600">1/2</b></li></ul><div style="padding: 12px 14px; border-radius: 12px; background: var(--muted); font-size: 14px; line-height: 20px"><b style="font-weight: 600">Nhận xét:</b> Ví dụ còn thiếu bước trộn hai nửa cuối cùng.</div></div><div class="card cardpad"><h3 style="font-size: 17px">Câu 2 · 9/12 điểm</h3><p style="font-size: 14px; line-height: 20px; color: var(--text-muted)">So sánh bảng băm dùng dây chuyền và dò tuyến tính khi hệ số tải tăng.</p><ul style="margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 6px; font-size: 16px; line-height: 24px"><li>Mô tả đúng hai cách xử lý va chạm: <b class="num" style="font-weight: 600">4/4</b></li><li>So sánh theo hệ số tải: <b class="num" style="font-weight: 600">3/5</b></li><li>Kết luận có dẫn chứng: <b class="num" style="font-weight: 600">2/3</b></li></ul><div style="padding: 12px 14px; border-radius: 12px; background: var(--muted); font-size: 14px; line-height: 20px"><b style="font-weight: 600">Nhận xét:</b> Cần nêu rõ dò tuyến tính chậm đi nhanh khi hệ số tải vượt 0,7.</div></div></div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":360,"height":903}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

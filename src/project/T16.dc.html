@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>T-16 Công cụ lớp</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="./aquora.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;family=Bricolage+Grotesque:opsz,wght@12..96,500..800&amp;display=swap">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div style="font-family: 'Be Vietnam Pro', system-ui, sans-serif; color: var(--ink); background: var(--bg); min-height: 100vh; display: flex; align-items: stretch">
+
+  <div class="side-slot"><dc-import name="Sidebar" kind="teacher" active="CSC10004 · Nhóm 2" hint-size="256px,100%"></dc-import></div>
+  <main style="flex: 1 1 auto; min-width: 0; box-sizing: border-box; padding: 32px 40px 48px; display: flex; flex-direction: column; gap: 24px; max-width: 1200px">
+    <div style="display: flex; flex-wrap: wrap; align-items: flex-start; gap: 16px">
+      <div style="display: flex; flex-direction: column; gap: 6px; flex: 1 1 420px; min-width: 0"><h1 class="page">Chọn người, chia nhóm</h1><p class="lead">CSC10004 · Nhóm 2 · 12 sinh viên · chạy trên máy này, không lưu lên máy chủ</p></div>
+      <div style="display: flex; align-items: center; gap: 12px; padding-top: 2px"><button class="btn outline" aria-label="Thông báo, 2 mới" style="position: relative; width: 40px; height: 40px; padding: 0; border-radius: 999px"><svg class="ic" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" style="width: 18px; height: 18px"><path d="M10.268 21a2 2 0 0 0 3.464 0"></path><path d="M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326"></path></svg><span style="position: absolute; top: -4px; right: -4px; min-width: 18px; height: 18px; border-radius: 999px; background: #C2410C; color: #FFFFFF; font-size: 12px; font-weight: 600; display: flex; align-items: center; justify-content: center">2</span></button><button class="btn secondary"><svg class="ic" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" style="width: 16px; height: 16px"><path d="m15 18-6-6 6-6"></path></svg>Về lớp</button></div>
+    </div>
+
+      <div class="tabs" role="tablist"><button class="tab tab-on" role="tab" aria-selected="true">Chọn người trả lời</button><button class="tab" role="tab">Chia nhóm</button></div>
+      <div style="display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 16px; align-items: start">
+        <div class="card" style="padding: 36px; display: flex; flex-direction: column; align-items: center; gap: 18px; text-align: center">
+          <span class="hint">Còn 7/10 người chưa được gọi trong lượt này</span>
+          <span class="hd" style="font-size: 56px; line-height: 62px; font-weight: 700; letter-spacing: -0.03em">Phạm Quang Huy</span>
+          <div style="display: flex; gap: 14px; padding-bottom: 6px"><button class="btn primary lg"><svg class="ic" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" style="width: 18px; height: 18px"><rect width="18" height="18" x="3" y="3" rx="2" ry="2"></rect><path d="M16 8h.01"></path><path d="M8 8h.01"></path><path d="M8 16h.01"></path><path d="M16 16h.01"></path><path d="M12 12h.01"></path></svg>Chọn</button><button class="btn secondary lg">Lượt mới</button></div>
+          <div style="align-self: stretch; text-align: left; border-top: 1px solid var(--rule); padding-top: 14px; display: flex; flex-direction: column; gap: 8px"><span class="flabel">Đã gọi (3)</span><span style="display: flex; flex-wrap: wrap; gap: 8px"><span class="chip line">Trần Minh Anh</span><span class="chip line">Ngô Bảo Ngọc</span><span class="chip foam">Phạm Quang Huy</span></span></div>
+        </div>
+        <div class="card cardpad"><h2>Có mặt hôm nay</h2><p class="hint">Bấm tên để đánh dấu vắng.</p><div style="display: flex; flex-wrap: wrap; gap: 8px"><button class="chip shallow" style="height: 32px; font-size: 13px; border: 0; cursor: pointer"><svg class="ic" viewBox="0 0 24 24" width="13" height="13" aria-hidden="true" style="width: 13px; height: 13px"><path d="M20 6 9 17l-5-5"></path></svg>Lê Hoàng Nam</button><button class="chip shallow" style="height: 32px; font-size: 13px; border: 0; cursor: pointer"><svg class="ic" viewBox="0 0 24 24" width="13" height="13" aria-hidden="true" style="width: 13px; height: 13px"><path d="M20 6 9 17l-5-5"></path></svg>Trần Minh Anh</button><button class="chip shallow" style="height: 32px; font-size: 13px; border: 0; cursor: pointer"><svg class="ic" viewBox="0 0 24 24" width="13" height="13" aria-hidden="true" style="width: 13px; height: 13px"><path d="M20 6 9 17l-5-5"></path></svg>Phạm Quang Huy</button><button class="chip shallow" style="height: 32px; font-size: 13px; border: 0; cursor: pointer"><svg class="ic" viewBox="0 0 24 24" width="13" height="13" aria-hidden="true" style="width: 13px; height: 13px"><path d="M20 6 9 17l-5-5"></path></svg>Nguyễn Hoàng Anh</button><button class="chip line" style="height: 32px; font-size: 13px; border: 0; cursor: pointer; text-decoration: line-through; color: var(--text-subtle)">Vũ Mai Linh</button><button class="chip shallow" style="height: 32px; font-size: 13px; border: 0; cursor: pointer"><svg class="ic" viewBox="0 0 24 24" width="13" height="13" aria-hidden="true" style="width: 13px; height: 13px"><path d="M20 6 9 17l-5-5"></path></svg>Đỗ Đức Mạnh</button><button class="chip shallow" style="height: 32px; font-size: 13px; border: 0; cursor: pointer"><svg class="ic" viewBox="0 0 24 24" width="13" height="13" aria-hidden="true" style="width: 13px; height: 13px"><path d="M20 6 9 17l-5-5"></path></svg>Hoàng Lan Chi</button><button class="chip shallow" style="height: 32px; font-size: 13px; border: 0; cursor: pointer"><svg class="ic" viewBox="0 0 24 24" width="13" height="13" aria-hidden="true" style="width: 13px; height: 13px"><path d="M20 6 9 17l-5-5"></path></svg>Bùi Tuấn Kiệt</button><button class="chip shallow" style="height: 32px; font-size: 13px; border: 0; cursor: pointer"><svg class="ic" viewBox="0 0 24 24" width="13" height="13" aria-hidden="true" style="width: 13px; height: 13px"><path d="M20 6 9 17l-5-5"></path></svg>Ngô Bảo Ngọc</button><button class="chip line" style="height: 32px; font-size: 13px; border: 0; cursor: pointer; text-decoration: line-through; color: var(--text-subtle)">Tạ Quốc Việt</button><button class="chip shallow" style="height: 32px; font-size: 13px; border: 0; cursor: pointer"><svg class="ic" viewBox="0 0 24 24" width="13" height="13" aria-hidden="true" style="width: 13px; height: 13px"><path d="M20 6 9 17l-5-5"></path></svg>Lê Thu Trang</button><button class="chip shallow" style="height: 32px; font-size: 13px; border: 0; cursor: pointer"><svg class="ic" viewBox="0 0 24 24" width="13" height="13" aria-hidden="true" style="width: 13px; height: 13px"><path d="M20 6 9 17l-5-5"></path></svg>Trần Minh Khoa</button></div><span class="hint">2 người vắng.</span></div>
+      </div>
+  </main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":700}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

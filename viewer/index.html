@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Aquora Design</title>
+<meta name="description" content="Bản xem chỉ đọc các màn design Web và Mobile của Aquora.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="top">
+  <button class="icon-btn only-narrow" id="menuBtn" aria-label="Mở danh sách trang" aria-controls="side" aria-expanded="false">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+  </button>
+  <a class="brand" href="#" aria-label="Aquora Design, về trang đầu">
+    <svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><rect x="0" y="0" width="64" height="64" rx="15" fill="#0B5CBF"/><g transform="translate(0 -2.5)"><polygon points="32,11 32,33 20,33" fill="#fff"/><polygon points="32,11 44,33 32,33" fill="#CFE0F5"/><polygon points="9,37 32,37 32,48 17,48" fill="#fff"/><polygon points="32,37 55,37 47,48 32,48" fill="#CFE0F5"/><path d="M14 55 a3 3 0 0 0 6 0 a3 3 0 0 1 6 0 a3 3 0 0 0 6 0 a3 3 0 0 1 6 0 a3 3 0 0 0 6 0 a3 3 0 0 1 6 0" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/></g></svg>
+    <span>Aquora Design</span>
+  </a>
+  <span class="crumb" id="crumb"></span>
+  <span class="spacer"></span>
+  <span class="ver" id="ver"></span>
+  <div class="zoom" role="group" aria-label="Thu phóng">
+    <button class="icon-btn" id="zoomOut" aria-label="Thu nhỏ" title="Thu nhỏ (−)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/></svg></button>
+    <button class="zoom-val" id="zoomVal" title="Về 100% (Shift+0)" aria-label="Mức phóng hiện tại, bấm để về 100%">100%</button>
+    <button class="icon-btn" id="zoomIn" aria-label="Phóng to" title="Phóng to (+)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg></button>
+    <button class="text-btn" id="fitBtn" title="Vừa màn hình (Shift+1)">Vừa màn</button>
+  </div>
+</header>
+
+<aside class="side" id="side" aria-label="Trang và màn">
+  <nav class="pages" id="pages" aria-label="Trang"></nav>
+  <div class="frames-head">
+    <label for="filter" class="label">Màn trong trang <span id="count"></span></label>
+    <input id="filter" type="search" placeholder="Tìm theo mã hoặc tên màn" autocomplete="off">
+  </div>
+  <ul class="frames" id="frames"></ul>
+  <p class="foot">Bản chỉ đọc. Design gốc nằm trên canvas Claude Design; trang này được xuất lại mỗi lần chốt.</p>
+</aside>
+
+<main class="stage" id="stage" tabindex="0" aria-label="Canvas, kéo để di chuyển, cuộn kèm Ctrl để thu phóng">
+  <div class="world" id="world"></div>
+  <p class="hint-bar" id="hintBar">Kéo hoặc cuộn để di chuyển · Ctrl/⌘ + cuộn hoặc chụm hai ngón để thu phóng · Bấm vào màn để xem lớn</p>
+</main>
+
+<div class="viewer" id="viewer" role="dialog" aria-modal="true" aria-labelledby="vTitle" hidden>
+  <div class="v-bar">
+    <button class="icon-btn" id="vPrev" aria-label="Màn trước (←)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
+    <span class="v-pos" id="vPos"></span>
+    <button class="icon-btn" id="vNext" aria-label="Màn sau (→)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
+    <div class="v-title"><h2 id="vTitle"></h2><span id="vMeta"></span></div>
+    <span class="spacer"></span>
+    <button class="text-btn" id="vFit" aria-pressed="false">Thực tế 100%</button>
+    <button class="text-btn" id="vCopy">Sao chép link</button>
+    <a class="text-btn" id="vOpen" target="_blank" rel="noopener">Mở tab mới</a>
+    <button class="icon-btn" id="vClose" aria-label="Đóng (Esc)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+  </div>
+  <div class="v-body" id="vBody"><div class="v-frame" id="vFrame"><iframe id="vIframe" title=""></iframe></div></div>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="app.js" type="module"></script>
+</body>
+</html>

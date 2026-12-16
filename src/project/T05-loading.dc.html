@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>T-05 Đang tải phòng</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="./aquora.css">
+<link rel="stylesheet" href="./aquora-stage.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;family=Bricolage+Grotesque:opsz,wght@12..96,500..800&amp;display=swap">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div class="stg" style="height: 100vh; overflow: hidden">
+  <header style="display: flex; align-items: center; gap: 12px; height: 76px; padding: 0 36px; flex: none">
+    <span class="hd" style="font-size: 22px; font-weight: 700">Cây AVL và cây đỏ-đen</span><span role="img" aria-label="Vai trò: Giảng viên" title="Vai trò: Giảng viên" style="width: 28px; height: 28px; border-radius: 999px; background: rgba(129,140,248,.22); color: #C7D2FE; display: flex; align-items: center; justify-content: center; flex-shrink: 0; align-self: center"><svg class="ic" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" style="width: 15px; height: 15px"><path d="M2 3h20"></path><path d="M21 3v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V3"></path><path d="m7 21 5-5 5 5"></path></svg></span>
+    <span style="flex-grow: 1"></span><span class="muted" style="display: inline-flex; align-items: center; gap: 8px; font-size: 18px; font-weight: 600"><svg class="ic" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" style="width: 20px; height: 20px"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M22 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>0 người</span>
+  </header>
+  <section style="flex: 1 1 0; display: flex; gap: 22px; padding: 4px 36px 0; min-height: 0; overflow: hidden">
+    <div class="card" style="flex: 1 1 auto; min-width: 0; padding: 28px 32px; display: flex; flex-direction: column; gap: 18px"><div style="display: flex; flex-direction: column; align-items: center; gap: 14px; text-align: center; padding: 40px 8px"><span class="spin" aria-hidden="true"></span><span class="hd" style="font-size: 26px; font-weight: 700">Đang tải phòng…</span><p class="muted" style="font-size: 16px; line-height: 24px; max-width: 36ch">Mã PIN và danh sách người tham gia hiện sau vài giây.</p></div></div>
+  </section>
+  <footer style="display: flex; justify-content: flex-end; align-items: center; gap: 14px; height: 96px; padding: 0 36px; flex: none"></footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":720}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

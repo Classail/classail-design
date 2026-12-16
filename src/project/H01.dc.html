@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>H-01 Trợ giúp</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="./aquora.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;family=Bricolage+Grotesque:opsz,wght@12..96,500..800&amp;display=swap">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div style="font-family: 'Be Vietnam Pro', system-ui, sans-serif; color: var(--ink); background: var(--bg); min-height: 100vh; display: flex; flex-direction: column">
+  <header style="display: flex; align-items: center; gap: 14px; height: 68px; padding: 0 32px; background: var(--bg); border-bottom: 1px solid var(--border)">
+    <span style="display: flex; align-items: center; gap: 10px"><span class="lockup" style="font-size: 21px"><svg class="logo" viewBox="0 0 64 64" aria-hidden="true"><rect class="logo-tile" x="0" y="0" width="64" height="64" rx="15"></rect><rect class="logo-edge" x="0.75" y="0.75" width="62.5" height="62.5" rx="14.25"></rect><g transform="translate(0 -2.5)"><polygon class="logo-sail" points="32,11 32,33 20,33"></polygon><polygon class="logo-sail-shade" points="32,11 44,33 32,33"></polygon><polygon class="logo-hull" points="9,37 32,37 32,48 17,48"></polygon><polygon class="logo-hull-shade" points="32,37 55,37 47,48 32,48"></polygon><path class="logo-wave" d="M14 55 a3 3 0 0 0 6 0 a3 3 0 0 1 6 0 a3 3 0 0 0 6 0 a3 3 0 0 1 6 0 a3 3 0 0 0 6 0 a3 3 0 0 1 6 0"></path></g></svg><span class="wordmark">Aquora</span></span></span>
+    <div style="flex-grow: 1"></div>
+    <a href="#" class="btn ghost sm">Đăng nhập</a><a href="#" class="btn secondary sm">Đăng ký</a>
+  </header>
+  <div style="flex-grow: 1; display: flex; justify-content: center; align-items: flex-start; padding: 40px 32px">
+    <div style="width: 900px; max-width: 100%; display: flex; flex-direction: column; gap: 20px">
+      <div style="display: flex; flex-direction: column; gap: 6px"><h1 class="page">Trợ giúp</h1><p class="lead">Hướng dẫn nhanh cho giảng viên, sinh viên và cách liên hệ hỗ trợ.</p></div>
+      <div class="tabs" role="tablist"><button class="tab tab-on" role="tab" aria-selected="true">Giảng viên</button><button class="tab" role="tab">Sinh viên</button><button class="tab" role="tab">Tài khoản và hỗ trợ</button></div>
+      <div class="notice n-info"><svg class="ic" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" style="width: 18px; height: 18px; margin-top: 2px"><circle cx="12" cy="12" r="10"></circle><path d="M12 16v-4"></path><path d="M12 8h.01"></path></svg><span><b style="font-weight: 600">Tài khoản cá nhân và tài khoản tổ chức</b><br>Tài khoản cá nhân soạn quiz và mở live bằng mã PIN. Lớp, giao bài và môn học có trong tài khoản thuộc tổ chức.</span></div>
+      <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px"><div class="card cardpad"><h3>Soạn quiz</h3><ol style="margin: 0; padding-left: 20px; font-size: 14px; line-height: 23px"><li>Vào Quiz, bấm Tạo quiz hoặc Nhập từ file.</li><li>Chọn dạng câu hỏi, gõ nội dung và đáp án.</li><li>Bấm Kiểm tra & xuất bản khi hết lỗi.</li></ol><span class="hint">Quiz lưu tự động sau mỗi thay đổi.</span></div><div class="card cardpad"><h3>Môn học và lớp</h3><ol style="margin: 0; padding-left: 20px; font-size: 14px; line-height: 23px"><li>Tạo môn học theo mã môn, ví dụ CSC10003.</li><li>Tạo lớp trong môn, chọn học kỳ và năm học.</li><li>Thêm quiz vào kho môn để dùng cho nhiều lớp.</li></ol><span class="hint">Lớp các năm sau dùng lại kho quiz của môn.</span></div><div class="card cardpad"><h3>Nhập sinh viên vào lớp</h3><ol style="margin: 0; padding-left: 20px; font-size: 14px; line-height: 23px"><li>Mở lớp, bấm Nhập sinh viên.</li><li>Tải file mẫu chuẩn HCMUS, điền MSSV, họ tên, email.</li><li>Xem trước rồi bấm Nhập.</li></ol><span class="hint">Sinh viên chưa có tài khoản nhận email kích hoạt.</span></div><div class="card cardpad"><h3>Mở live ở lớp hoặc bằng mã PIN</h3><ol style="margin: 0; padding-left: 20px; font-size: 14px; line-height: 23px"><li>Ở quiz đã xuất bản, bấm Tổ chức.</li><li>Chọn Lớp hoặc Mở bằng mã PIN.</li><li>Chiếu mã lên màn hình, bấm Bắt đầu phiên.</li></ol></div><div class="card cardpad"><h3>Giao bài về nhà</h3><ol style="margin: 0; padding-left: 20px; font-size: 14px; line-height: 23px"><li>Bấm Tổ chức, chọn Giao bài.</li><li>Chọn lớp và hạn nộp.</li><li>Theo dõi ai đã nộp ở Hoạt động.</li></ol><span class="hint">Bấm Đóng bài để chốt lượt và công bố điểm.</span></div></div></div>
+  </div>
+  <footer style="display: flex; justify-content: center; gap: 20px; padding: 18px; font-size: 13px; color: var(--text-muted); border-top: 1px solid var(--rule)"><a href="#" style="color: inherit">Điều khoản sử dụng</a><a href="#" style="color: inherit">Chính sách quyền riêng tư</a><a href="#" style="color: inherit">Trợ giúp</a></footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1013}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

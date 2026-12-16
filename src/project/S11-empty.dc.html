@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>S-11 Chưa vào lớp nào</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="./aquora.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;family=Bricolage+Grotesque:opsz,wght@12..96,500..800&amp;display=swap">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div class="mobile" style="position: relative; width: 360px; font-family: 'Be Vietnam Pro', system-ui, sans-serif; color: var(--ink); background: var(--bg); min-height: 100vh; display: flex; flex-direction: column">
+  <div class="mhead-slot"><dc-import name="MobileHeader" heading="Lớp của tôi" role="none" right="notif" menu="{{ true }}" hint-size="360px,52px"></dc-import></div>
+  <div style="flex-grow: 1; padding: 16px; display: flex; flex-direction: column; gap: 16px"><div class="card" style="padding: 44px 32px; display: flex; flex-direction: column; align-items: center; gap: 12px; text-align: center">
+      <svg class="ill big" viewBox="0 0 200 200" width="140" height="140" aria-hidden="true">
+        <rect class="board" x="46" y="20" width="120" height="40" rx="4"></rect>
+        <rect class="ln" x="40" y="14" width="120" height="40" rx="4"></rect>
+        <path class="chalk" d="M54 28 H84"></path>
+        <rect class="lt lnw" x="44" y="80" width="50" height="8" rx="2"></rect>
+        <path class="lt" d="M48 88 V108 M90 88 V108"></path>
+        <rect class="lt lnw" x="106" y="80" width="50" height="8" rx="2"></rect>
+        <path class="lt" d="M110 88 V108 M152 88 V108"></path>
+        <rect class="fy" x="28" y="130" width="72" height="10" rx="2"></rect>
+        <rect class="ln lnw" x="22" y="124" width="72" height="10" rx="2"></rect>
+        <path class="ln" d="M28 134 V166 M88 134 V166"></path>
+        <path class="lt ds" d="M32 152 H84"></path>
+        <rect class="fy" x="112" y="130" width="72" height="10" rx="2"></rect>
+        <rect class="ln lnw" x="106" y="124" width="72" height="10" rx="2"></rect>
+        <path class="ln" d="M112 134 V166 M172 134 V166"></path>
+        <path class="lt ds" d="M116 152 H168"></path>
+        <circle class="ln lnw" cx="166" cy="180" r="15"></circle>
+        <path class="ln" d="M166 173 V187 M159 180 H173"></path>
+      </svg><h2>Bạn chưa vào lớp nào</h2><p class="lead" style="max-width: 46ch">Nhập mã lớp giáo viên chia sẻ, hoặc quét mã QR trên lớp.</p>
+      <div style="display: flex; gap: 12px; padding: 6px 0 4px"><button class="btn primary"><svg class="ic" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" style="width: 16px; height: 16px"><path d="m15.5 7.5 2.3 2.3a1 1 0 0 0 1.4 0l2.1-2.1a1 1 0 0 0 0-1.4L19 4"></path><path d="m21 2-9.6 9.6"></path><circle cx="7.5" cy="15.5" r="5.5"></circle></svg>Vào lớp bằng mã</button></div></div></div><div style="display: flex; gap: 10px; padding: 12px 16px; background: var(--surface); border-top: 1px solid var(--border)"><button class="btn secondary" style="width: 100%">Về trang chính</button></div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":360,"height":780}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

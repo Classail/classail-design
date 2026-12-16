@@ -1,0 +1,448 @@
+/*
+ * Aquora · thư viện style dùng chung cho các màn Web và Mobile trên canvas (dựng 09/12/2026).
+ * Mọi màu, chữ, bo góc lấy từ token ở :root. Đổi một token ở đây là mọi màn Web có
+ * <link rel="stylesheet" href="./aquora.css"> đổi theo. Màn Phòng Live gắn thêm aquora-stage.css
+ * (chỉ ghi đè token và các khối riêng của Sân khấu).
+ *
+ * Quyết định áp dụng (hộp design 09/12/2026):
+ *   01 PIN ở sảnh dùng màu ink, không dùng live.
+ *   02 Đóng bài là nút Sóng.
+ *   03, 05 Chỉ nút chính của màn là nút nổi (primary, deep, danger trong hộp thoại phá huỷ);
+ *          secondary, soft, outline là nút phẳng; trạng thái theo artboard Buttons-0912.
+ *   06 Tiêu đề Be Vietnam Pro (h1 28/36 700 −2%, h2 20/28 600 −1%); Bricolage chỉ cho số lớn, chữ A–D.
+ *   07 Nền trắng, thanh bên cát #F7EFDF viền 1px #E8D9BC, bảng và danh sách không bọc thẻ, kẻ dòng #EFE8DC.
+ *   09 Logo thuyền gấp phẳng trong ô #0B5471 bo 15, chữ Aquora Be Vietnam Pro 700 −0.02em.
+ *   10 Dải sóng hình học.  11 Thuyền gấp phẳng trong hình vẽ tay.
+ *   12 Mobile: mọi mục điều hướng nằm trong drawer mở bằng nút ☰ (dùng lại thanh bên Web); không có thanh tab dưới.
+ *      Màn mobile thêm class "mobile" ở khối gốc; luật khổ hẹp nằm ở mục "Mobile" cuối tệp.
+ */
+
+/* ───────────── Token · chế độ Sáng ───────────── */
+:root {
+  --font: 'Be Vietnam Pro', system-ui, sans-serif;
+  --font-num: 'Bricolage Grotesque', 'Be Vietnam Pro', system-ui, sans-serif;
+
+  /* Nền và chữ */
+  --bg: #FFFFFF;
+  --surface: #FFFFFF;
+  --muted: #EFE8DC;
+  --subtle-bg: #FBF8F3;
+  --border: #E8D9BC;
+  --border-strong: #D9CDB8;
+  --rule: #EFE8DC;
+  --row-hover: #FBF8F2;
+  --card-drop: #EFE3CB;
+  --skeleton: #ECE4D6;
+  --ink: #043042;
+  --text-muted: #565A61;
+  --text-subtle: #6B6E74;
+  --th: #5C5346;
+  --primary: #0B5471;
+  --focus: #0B5471;
+
+  /* Thanh bên */
+  --side-bg: #F7EFDF;
+  --side-border: #E8D9BC;
+  --side-hover: #EFE3CB;
+  --side-active-bg: #CDEFF8;
+  --side-active-bar: #1D9BCD;
+  --side-active-ink: #043042;
+
+  /* Mobile: biểu tượng vai trò ở đầu trang, lớp phủ sau drawer */
+  --mrole-bg: #0B5471;
+  --mrole-ink: #FFFFFF;
+  --mrole-guest-bg: #EFE8DC;
+  --mrole-guest-ink: #043042;
+  --scrim: rgba(4, 48, 66, .45);
+  --drawer-shadow: 12px 0 32px -12px rgba(4, 48, 66, .35);
+
+  /* Bảng xanh vai trò, nhãn */
+  --role-bg: #C2DAEA;
+  --role-ink: #0B5471;
+  --foam: #B1E3FD;
+  --avatar-bg: #DEC6A2;
+  --on-avatar: #443B2C;
+
+  /* Nút nổi */
+  --btn-edge: #043042;
+  --c-primary: #40C2FB;
+  --c-primary-hover: #5ACCFB;
+  --c-primary-shade: #1478A0;
+  --on-primary: #043042;
+  --c-deep: #0B5471;
+  --c-deep-hover: #0E6185;
+  --c-deep-shade: #043042;
+  --on-deep: #FFFFFF;
+  --c-danger: #FFB8A6;
+  --c-danger-hover: #FFC7B8;
+  --c-danger-shade: #E4572E;
+  --on-danger: #043042;
+  /* Nút phẳng */
+  --flat-bg: var(--surface);
+  --flat-border: var(--border-strong);
+  --flat-hover: var(--muted);
+  /* Vô hiệu: nút nổi giữ bóng màu xám, nút phẳng không bóng */
+  --c-disabled: #EDEFF0;
+  --on-disabled: #6B7275;
+  --disabled-edge: #9BA3A8;
+  --disabled-shade: #C2C9CC;
+
+  /* Trạng thái: chữ / nền */
+  --success: #166534;
+  --success-bg: #DCFCE7;
+  --warning: #92400E;
+  --warning-bg: #FEF3C7;
+  --danger: #B3261E;
+  --danger-bg: #FDE3E0;
+  --danger-ink: #7A1D16;
+  --info: #043042;
+  --info-bg: #EAF3F9;
+
+  /* Logo hướng A (09/12/2026): ô xanh khơi, thuyền gấp phẳng, sóng nửa vòng tròn */
+  --logo-tile: #0B5471;
+  --logo-edge: transparent;
+  --logo-light: #FFFFFF;
+  --logo-sail-shade: #7FE0F5;
+  --logo-hull-shade: #CDEFF8;
+  --logo-wave: #7FE0F5;
+  --wordmark: #043042;
+
+  /* Dải sóng hình học (09/12/2026) */
+  --wave-sea: #0B5471;
+  --wave-1: #1478A0;
+  --wave-2: #40C2FB;
+  --wave-3: #CDEFF8;
+  --wave-ripple: #FFFFFF;
+
+  /* Hình vẽ tay */
+  --ill-ink: #043042;
+  --ill-paper: #FFFFFF;
+  --ill-y: #FFD27A;
+  --ill-g: #A8E87A;
+  --ill-c: #7FE0F5;
+  --ill-p: #FFB8A6;
+  --ill-board: #2E5B4B;
+  --ill-chalk: #EDEBE0;
+  --ill-boat-sail: #40C2FB;
+  --ill-boat-sail-shade: #1478A0;
+  --ill-boat-hull: #40C2FB;
+  --ill-boat-hull-shade: #1D9BCD;
+}
+
+/* ───────────── Nền tảng ───────────── */
+body { margin: 0; background: var(--bg); color: var(--ink) }
+button, input, select, textarea { font-family: inherit }
+p { margin: 0 }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px }
+.ic { flex-shrink: 0; fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round }
+.num { font-variant-numeric: tabular-nums }
+/* Bricolage chỉ cho số lớn (PIN, timer, điểm, số người, hạng) và chữ cái A–D */
+.disp { font-family: var(--font-num) }
+/* Tiêu đề lớn ngoài h1/h2 (trước dùng Bricolage): Be Vietnam Pro, giữ cỡ của màn */
+.hd { font-family: var(--font); letter-spacing: -0.02em }
+
+/* ───────────── Chữ ───────────── */
+h1.page { margin: 0; font-family: var(--font); font-size: 28px; line-height: 36px; font-weight: 700; letter-spacing: -0.02em }
+h2 { margin: 0; font-family: var(--font); font-size: 20px; line-height: 28px; font-weight: 600; letter-spacing: -0.01em }
+h3 { margin: 0; font-size: 15px; line-height: 22px; font-weight: 600 }
+.lead { font-size: 15px; line-height: 23px; color: var(--text-muted); max-width: 68ch }
+.cap { font-size: 12px; line-height: 16px; color: var(--text-muted); text-transform: none; font-weight: 500 }
+.hint { font-size: 13px; line-height: 19px; color: var(--text-muted) }
+.err { font-size: 13px; line-height: 19px; color: var(--danger) }
+.crumb { font-size: 14px; color: var(--text-muted); display: flex; align-items: center; gap: 6px }
+.crumb a { color: var(--primary); text-decoration: none }
+
+/* ───────────── Logo và chữ Aquora ───────────── */
+/* Ô + chữ: cỡ chữ đặt ở .lockup, ô cao 1.5 lần cỡ chữ, cách chữ 0.42em */
+.lockup { display: inline-flex; align-items: center; gap: 0.42em; font-size: 24px; flex-shrink: 0 }
+.lockup .logo { width: 1.5em; height: 1.5em }
+.logo { display: block; flex-shrink: 0 }
+.logo-tile { fill: var(--logo-tile) }
+.logo-edge { fill: none; stroke: var(--logo-edge); stroke-width: 1.5 }
+.logo-sail, .logo-hull { fill: var(--logo-light) }
+.logo-sail-shade { fill: var(--logo-sail-shade) }
+.logo-hull-shade { fill: var(--logo-hull-shade) }
+.logo-wave { fill: none; stroke: var(--logo-wave); stroke-width: 3; stroke-linecap: round }
+.wordmark { font-family: var(--font); font-weight: 700; letter-spacing: -0.02em; line-height: 1; color: var(--wordmark); white-space: nowrap }
+
+/* ───────────── Dải sóng hình học (T-01, S-01, C-01) ───────────── */
+.wave-sea { background: var(--wave-sea) }
+.wb1 { fill: var(--wave-1) }
+.wb2 { fill: var(--wave-2) }
+.wb3 { fill: var(--wave-3) }
+.wb-sand { fill: var(--bg) }
+.wb-ripple { fill: none; stroke: var(--wave-ripple); stroke-width: 2.5; stroke-linecap: round }
+
+/* ───────────── Thanh bên ───────────── */
+.side { flex: 0 0 256px; max-width: 256px; box-sizing: border-box; padding: 12px 10px; display: flex; flex-direction: column; gap: 2px; background: var(--side-bg); border-right: 1px solid var(--side-border); min-height: 100vh }
+.side.rail { flex-basis: 76px; max-width: 76px }
+.nav-item { display: flex; align-items: center; gap: 10px; height: 40px; padding: 0 10px; border-radius: 10px; color: var(--text-muted); text-decoration: none; font-size: 14px; white-space: nowrap; overflow: hidden }
+.nav-item:hover { background: var(--side-hover); color: var(--ink) }
+.nav-on, .nav-on:hover { background: var(--side-active-bg); color: var(--side-active-ink); font-weight: 600; box-shadow: inset 3px 0 0 var(--side-active-bar) }
+.nav-on .ic { color: var(--primary) }
+.nav-label { height: 32px; display: flex; align-items: flex-end; padding: 0 10px 6px; font-size: 12px; color: var(--text-muted) }
+.mark { width: 22px; height: 22px; border-radius: 7px; background: var(--role-bg); color: var(--role-ink); font-size: 12px; font-weight: 600; display: flex; align-items: center; justify-content: center; flex-shrink: 0 }
+.is-rail .txt { display: none !important }
+.is-rail .nav-item { justify-content: center; padding: 0 }
+.is-rail .nav-label { height: 1px; padding: 0; margin: 10px 8px; background: var(--side-border); overflow: hidden; color: transparent }
+.role { display: inline-flex; align-items: center; gap: 6px; height: 24px; padding: 0 10px; border-radius: 999px; background: var(--role-bg); color: var(--role-ink); font-size: 12px; font-weight: 600; align-self: flex-start; margin: 0 6px 10px }
+.avatar { width: 34px; height: 34px; border-radius: 999px; background: var(--avatar-bg); color: var(--on-avatar); font-size: 13px; font-weight: 600; display: flex; align-items: center; justify-content: center; flex-shrink: 0 }
+
+/* ───────────── Nút ───────────── */
+.btn { height: 44px; padding: 0 16px; border-radius: 12px; font-size: 14px; font-weight: 500; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; gap: 8px; white-space: nowrap; border: 1px solid transparent; text-decoration: none; box-sizing: border-box }
+.btn:focus-visible { outline: 3px solid var(--focus); outline-offset: 4px }
+.btn.sm { height: 36px; padding: 0 12px; font-size: 13px; border-radius: 10px }
+.btn.lg { height: 54px; padding: 0 22px; font-size: 15px; border-radius: 14px }
+
+/* Nút nổi: chỉ hành động chính của màn, nhiều nhất một nút mỗi màn và mỗi hộp thoại */
+.btn.primary, .btn.deep, .btn.danger { border: 2px solid var(--btn-edge); border-radius: 12px; font-weight: 600; box-shadow: 0 4px 0 0 var(--shade), 0 4px 0 2px var(--btn-edge); transition: transform .1s, box-shadow .1s, background .1s }
+.btn.primary:hover, .btn.deep:hover, .btn.danger:hover { transform: translateY(-1px) }
+.btn.primary:active, .btn.deep:active, .btn.danger:active { transform: translateY(4px); box-shadow: 0 0 0 0 var(--shade), 0 0 0 2px var(--btn-edge) }
+.btn.primary { --shade: var(--c-primary-shade); background: var(--c-primary); color: var(--on-primary) }
+.btn.primary:hover { background: var(--c-primary-hover) }
+.btn.deep { --shade: var(--c-deep-shade); background: var(--c-deep); color: var(--on-deep) }
+.btn.deep:hover { background: var(--c-deep-hover) }
+.btn.danger { --shade: var(--c-danger-shade); background: var(--c-danger); color: var(--on-danger) }
+.btn.danger:hover { background: var(--c-danger-hover) }
+
+/* Nút phẳng: Bọt (secondary), Trời (soft), viền (outline), nút mở hộp phá huỷ (flat-danger) */
+.btn.secondary, .btn.soft, .btn.outline, .btn.flat-danger { background: var(--flat-bg); color: var(--ink); border: 1px solid var(--flat-border); border-radius: 12px; font-weight: 600; box-shadow: none; transition: background .1s }
+.btn.secondary:hover, .btn.soft:hover, .btn.outline:hover, .btn.flat-danger:hover,
+.btn.secondary:active, .btn.soft:active, .btn.outline:active, .btn.flat-danger:active { background: var(--flat-hover); transform: none }
+.btn.soft[aria-pressed="true"] { background: var(--role-bg); color: var(--role-ink); border-color: transparent }
+.btn.flat-danger { color: var(--danger) }
+/* Lặng: nút phụ không viền (Kết thúc phiên ở sảnh chờ) */
+.btn.quiet { background: transparent; color: var(--text-muted); border: 1px solid transparent; box-shadow: none }
+.btn.quiet:hover { color: var(--ink) }
+.btn.ghost { background: transparent; color: var(--primary); border: 2px solid transparent; box-shadow: none }
+.btn.ghost:hover { background: var(--muted) }
+.outline { background: var(--flat-bg); color: var(--ink); border-color: var(--flat-border) }
+.outline:hover { background: var(--flat-hover) }
+
+/* Vô hiệu */
+.btn[disabled] { --shade: var(--disabled-shade); background: var(--c-disabled); color: var(--on-disabled); border: 2px solid var(--disabled-edge); box-shadow: 0 4px 0 0 var(--disabled-shade), 0 4px 0 2px var(--disabled-edge); transform: none; cursor: not-allowed }
+.btn.secondary[disabled], .btn.soft[disabled], .btn.outline[disabled], .btn.flat-danger[disabled] { background: var(--c-disabled); color: var(--on-disabled); border: 1px solid var(--disabled-edge); box-shadow: none }
+.btn.ghost[disabled], .btn.quiet[disabled] { background: transparent; color: var(--on-disabled); border-color: transparent; box-shadow: none }
+/* Cỡ nút theo code: 44 / sm 36 / lg 54, bo 12 / 10 / 14 (chốt 09/12). Đặt sau các biến thể để bo theo cỡ thắng bo 12 của biến thể. */
+.btn.sm { border-radius: 10px }
+.btn.lg { border-radius: 14px }
+
+/* ───────────── Nhãn ───────────── */
+.chip { display: inline-flex; align-items: center; gap: 6px; height: 24px; padding: 0 10px; border-radius: 999px; font-size: 12px; font-weight: 500; white-space: nowrap }
+.sand, .chip.sand { background: var(--warning-bg); color: var(--warning) }
+.shallow { background: var(--role-bg); color: var(--role-ink) }
+.foam { background: var(--foam); color: var(--ink) }
+.line { border: 1px solid var(--border); color: var(--text-muted) }
+.ok { background: var(--success-bg); color: var(--success) }
+.bad { background: var(--danger-bg); color: var(--danger) }
+.state-label { font-size: 13px; font-weight: 600; color: var(--primary); display: flex; align-items: center; gap: 8px }
+.state-label::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--side-active-bar) }
+
+/* ───────────── Thẻ ───────────── */
+/* Thẻ có bóng cứng chỉ cho vật riêng: thẻ quiz trong lưới, hộp thoại, thẻ trạng thái rỗng */
+.card { background: var(--surface); border-radius: 18px; box-shadow: 0 0 0 1.5px var(--border), 5px 5px 0 0 var(--card-drop) }
+.acard { display: flex; flex-direction: column; gap: 6px; padding: 16px 18px; border-radius: 18px; background: var(--surface); box-shadow: 0 0 0 1.5px var(--border), 5px 5px 0 0 var(--card-drop); text-decoration: none; color: var(--ink) }
+/* Bảng và danh sách không bọc thẻ: thẻ chỉ chứa bảng hay dòng danh sách thì nằm thẳng trên nền */
+.card.list, .card:has(table), .card:has(> .row), .card:has(> .cardpad > .row), .card:has(> .kv), .card:has(> .cardpad > .kv) { background: transparent; box-shadow: none; border-radius: 0 }
+.card:has(table) > .cardpad, .card:has(> .cardpad > .row) > .cardpad, .card:has(> .cardpad > .kv) > .cardpad { padding-left: 0; padding-right: 0 }
+.cardpad { padding: 22px 24px; display: flex; flex-direction: column; gap: 14px }
+.qcard { padding: 18px 20px; display: flex; flex-direction: column; gap: 10px }
+.stat { padding: 18px 20px; display: flex; flex-direction: column; gap: 2px }
+.stat b { font-family: var(--font-num); font-size: 28px; line-height: 34px; font-weight: 600; letter-spacing: -.02em }
+.sand-bg { background-color: var(--bg) }
+.pincard { box-shadow: 0 0 0 2px var(--btn-edge), 6px 6px 0 0 var(--btn-edge) }
+
+/* ───────────── Thông báo ───────────── */
+.notice { display: flex; gap: 10px; align-items: flex-start; padding: 12px 14px; border-radius: 12px; font-size: 14px; line-height: 21px }
+.n-info { background: var(--info-bg); color: var(--info) }
+.n-warn { background: var(--warning-bg); color: var(--warning) }
+.n-bad { background: var(--danger-bg); color: var(--danger-ink) }
+
+/* ───────────── Ô nhập ───────────── */
+.field { display: flex; flex-direction: column; gap: 6px }
+.field label, .flabel { font-size: 14px; font-weight: 500 }
+.input { height: 44px; box-sizing: border-box; border: 1px solid var(--border); border-radius: 10px; padding: 0 14px; background: var(--surface); font-size: 15px; color: var(--ink); width: 100% }
+.input::placeholder { color: var(--text-subtle) }
+textarea.input { height: auto; min-height: 96px; padding: 10px 14px; line-height: 22px; resize: none }
+.pinbox { flex: 1; height: 58px; border-radius: 12px; border: 1px solid var(--border-strong); background: var(--surface); display: flex; align-items: center; justify-content: center; font-family: var(--font-num); font-size: 28px; font-weight: 700 }
+.pinbox.cur { border: 2px solid var(--primary); box-shadow: 0 0 0 3px var(--role-bg) }
+.pinbox.bad { border-color: var(--danger); background: #FFF8F6 }
+.captcha { display: flex; align-items: center; gap: 10px; height: 56px; padding: 0 14px; border-radius: 10px; border: 1px solid var(--border-strong); background: var(--subtle-bg); font-size: 13px; color: var(--text-muted) }
+.seg { display: inline-flex; border: 1px solid var(--border-strong); border-radius: 10px; overflow: hidden; height: 34px }
+.seg span { padding: 0 10px; display: flex; align-items: center; gap: 4px; font-size: 13px; color: var(--text-muted) }
+.seg .on { background: var(--role-bg); color: var(--ink); font-weight: 600 }
+
+/* ───────────── Tab, menu ───────────── */
+.tabs { display: inline-flex; gap: 2px; background: var(--muted); padding: 3px; border-radius: 999px; align-self: flex-start }
+.tab { height: 32px; padding: 0 14px; border: 0; border-radius: 999px; font-size: 13px; font-weight: 500; background: transparent; color: var(--text-muted); cursor: pointer; display: inline-flex; align-items: center; gap: 6px }
+.tab-on { background: var(--surface); color: var(--ink); box-shadow: 0 1px 2px rgba(4, 48, 66, .1) }
+.menu { position: absolute; background: var(--surface); border-radius: 12px; box-shadow: 0 0 0 1px var(--border), 0 18px 40px -16px rgba(4, 48, 66, .35); padding: 6px; min-width: 220px; z-index: 4 }
+.menu a { display: flex; align-items: center; gap: 10px; height: 40px; padding: 0 12px; border-radius: 8px; font-size: 14px; color: var(--ink); text-decoration: none }
+.menu a:hover { background: var(--muted) }
+
+/* ───────────── Bảng và danh sách: không bọc thẻ, kẻ dòng liền ───────────── */
+table { width: 100%; border-collapse: collapse }
+th { font-size: 13px; font-weight: 500; color: var(--th); text-align: left; padding: 0 16px 10px 0; white-space: nowrap; border-bottom: 1px solid var(--border) }
+td { font-size: 14px; padding: 13px 16px 13px 0; border-top: 1px solid var(--rule); vertical-align: middle }
+tr:first-child > td { border-top-color: transparent }
+thead + tbody tr:first-child > td { border-top: 0 }
+tbody tr:hover td { background: var(--row-hover) }
+.row { display: grid; align-items: center; gap: 16px; padding: 14px 0; border-top: 1px solid var(--rule) }
+/* Danh sách dạng dòng (quyết định 07): các mục liền nhau không bọc thẻ, kẻ 1px giữa các dòng. Dùng cho Bài được giao, Thông báo và khung chờ tải của chúng. */
+.alist { display: flex; flex-direction: column; gap: 0 }
+.alist > .acard, .alist > .card { background: transparent; box-shadow: none; border-radius: 0; padding: 14px 0; border-top: 1px solid var(--rule) }
+.alist > :last-child { border-bottom: 1px solid var(--rule) }
+.kv { display: flex; justify-content: space-between; gap: 12px; padding: 11px 0; border-top: 1px solid var(--rule); font-size: 14px }
+
+/* ───────────── Câu hỏi ───────────── */
+.qdot { width: 32px; height: 32px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 600; background: var(--surface); color: var(--text-muted); box-shadow: inset 0 0 0 1px var(--border-strong) }
+.qdot.done { background: var(--role-bg); color: var(--role-ink); box-shadow: none }
+.qdot.cur { background: var(--ink); color: #FFFFFF; box-shadow: none }
+.opt { display: flex; align-items: center; gap: 12px; min-height: 56px; padding: 8px 14px 8px 8px; border-radius: 14px; background: var(--surface); box-shadow: 0 0 0 1px var(--border-strong); font-size: 15px }
+.opt .k { width: 38px; height: 38px; border-radius: 10px; display: flex; align-items: center; justify-content: center; font-family: var(--font-num); font-weight: 800; flex: none }
+.opt.on { box-shadow: 0 0 0 2px var(--primary); background: var(--info-bg) }
+
+/* ───────────── Hình vẽ tay ───────────── */
+.ill { --ink: var(--ill-ink); --paper: var(--ill-paper) }
+.ill .ln, .ill.st .ln { fill: none; stroke: var(--ink); stroke-width: 3.2; stroke-linecap: round; stroke-linejoin: round }
+.ill .lt { fill: none; stroke: var(--ink); stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round }
+.ill .lh { fill: none; stroke: var(--ink); stroke-width: 1.2; stroke-linecap: round; opacity: .45 }
+.ill .ds { stroke-dasharray: 4 5 }
+.ill .lnw { fill: var(--paper) }
+.ill .fi { fill: var(--ink) }
+.ill .fy, .ill .wood, .ill .tc { fill: var(--ill-y) }
+.ill .fg, .ill .td { fill: var(--ill-g) }
+.ill .fc, .ill .ta { fill: var(--ill-c) }
+.ill .fp, .ill .tb { fill: var(--ill-p) }
+.ill .board { fill: var(--ill-board) }
+.ill .chalk { fill: none; stroke: var(--ill-chalk); stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round }
+.ill.big .ln { stroke-width: 4.5 }
+.ill.big .lt { stroke-width: 3 }
+.ill.big .ds { stroke-dasharray: 7 8 }
+/* Thuyền gấp phẳng (tệp 11): hai nửa trái sáng nhất, buồm phải đậm nhất, thân phải ở giữa */
+.ill .boat-sail { fill: var(--ill-boat-sail) }
+.ill .boat-sail-shade { fill: var(--ill-boat-sail-shade) }
+.ill .boat-hull { fill: var(--ill-boat-hull) }
+.ill .boat-hull-shade { fill: var(--ill-boat-hull-shade) }
+/* Thuyền trên dải sóng: đúng màu logo */
+.band-boat .boat-sail, .band-boat .boat-hull { fill: var(--logo-light) }
+.band-boat .boat-sail-shade { fill: var(--logo-sail-shade) }
+.band-boat .boat-hull-shade { fill: var(--logo-hull-shade) }
+
+/* Ô chứa thanh bên dùng chung: <div class="side-slot"><dc-import name="Sidebar" …></dc-import></div> */
+.side-slot { flex: 0 0 256px; max-width: 256px; display: flex; flex-direction: column; background: var(--side-bg) }
+/* Mọi lớp bọc giữa ô và thanh bên kéo giãn theo chiều cao màn */
+.side-slot :has(.side), .side-slot > * { display: flex; flex-direction: column; flex: 1 0 auto }
+.side-slot .side { flex: 1 0 auto; max-width: none }
+
+/* ───────────── Mobile (khung 360) ───────────── */
+/* Vùng chạm tối thiểu 44px: chỉ áp cho màn có class "mobile" ở khối gốc */
+/* Đồng bộ với code và DESIGN.md (chủ dự án duyệt 14/12/2026): nút mobile cao 52, chữ 16 đậm 600; nút nhỏ (sm) 44 để vẫn đủ vùng chạm;
+   nút lớn 56. Nút trên đầu trang giữ 44. Chữ thường mobile 16/24. Ô nhập chữ 16px để iPhone không tự phóng to khi chạm vào ô. */
+.mobile { font-size: 16px; line-height: 24px }
+.mobile .btn { height: 52px; min-height: 52px; padding: 0 24px; font-size: 16px; font-weight: 600 }
+.mobile .btn.sm { height: 44px; min-height: 44px; padding: 0 14px; font-size: 15px }
+.mobile .btn.lg { height: 56px; min-height: 56px }
+.mobile .mhead .btn { height: 44px; min-height: 44px; padding: 0 }
+.mobile button.btn[aria-label] { min-width: 44px }
+.mobile .input { min-height: 52px; font-size: 16px }
+.mobile textarea.input { min-height: 96px }
+/* Chân trang pháp lý trên mobile: chữ 14, mỗi liên kết cao 44 để dễ chạm (14/12/2026) */
+.mobile .auth-foot { font-size: 14px; gap: 0 20px; padding-top: 8px }
+.mobile .auth-foot a { display: inline-flex; align-items: center; min-height: 44px }
+
+/* Đầu trang: component MobileHeader. ☰ ở đầu trái, vai trò, tiêu đề (hoặc logo), phần phải */
+.mhead-slot { flex: 0 0 auto }
+.mhead { display: flex; align-items: center; gap: 8px; height: 52px; padding: 0 14px; box-sizing: border-box; background: var(--surface); border-bottom: 1px solid var(--border); color: var(--ink); font-family: var(--font) }
+.mhead.has-menu { padding-left: 4px }
+.mhead.mhead-stg { height: 56px; padding: 0 16px; gap: 10px; background: transparent }
+.mhead-main { flex: 1 1 auto; min-width: 0; display: flex; align-items: center }
+.mhead-title { margin: 0; font-size: 15px; line-height: 22px; font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap }
+.mhead-end { display: flex; align-items: center; gap: 8px; flex-shrink: 0 }
+.mhead .lockup { font-size: 19px }
+.mburger { width: 44px; height: 44px; padding: 0; border-radius: 10px; color: var(--ink) }
+.mburger:hover { background: var(--flat-hover) }
+.mrole { width: 28px; height: 28px; border-radius: 999px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; background: var(--mrole-bg); color: var(--mrole-ink) }
+.mrole.guest { background: var(--mrole-guest-bg); color: var(--mrole-guest-ink) }
+.mhead .role { margin: 0; align-self: center; background: var(--muted); color: var(--on-avatar) }
+.mbell { position: relative; width: 44px; height: 44px; padding: 0; border-radius: 999px }
+.mbell .mdot { position: absolute; top: -2px; right: -2px; min-width: 18px; height: 18px; border-radius: 999px; background: #C2410C; color: #FFFFFF; font-size: 12px; font-weight: 600; display: flex; align-items: center; justify-content: center }
+.mnote { display: flex; align-items: center; gap: 4px; font-size: 12px }
+
+/* Drawer: thanh bên Web (component Sidebar, drawer="true") trượt từ trái, lớp phủ phía sau.
+   Khi làm code dùng Modal/Dialog của React Aria. */
+.mscrim { position: absolute; inset: 0; background: var(--scrim); z-index: 5 }
+.mdrawer { position: absolute; top: 0; bottom: 0; left: 0; width: 296px; max-width: 85%; z-index: 6; display: flex; flex-direction: column; background: var(--side-bg); box-shadow: var(--drawer-shadow) }
+.mdrawer :has(.side), .mdrawer > * { display: flex; flex-direction: column; flex: 1 0 auto }
+.mdrawer .side { flex: 1 0 auto; max-width: none; width: 100%; border-right: 0 }
+
+
+
+/* ───────────── Đăng nhập, đăng ký trên desktop: chia đôi toàn màn (chốt 12/12) ─────────────
+   Từ 1024px: trái 50% khối xanh biển có minh hoạ lớp học, cao bằng màn và đứng yên khi cột phải cuộn;
+   phải 50% là form trên nền trắng, không bọc thẻ, cột rộng tối đa 400px ở giữa. Không có thanh đầu trang:
+   logo ở đầu form dẫn về Trang vào, liên kết điều khoản ở đáy cột phải. Dưới 1024px dùng khung mobile (C-02, C-04). */
+.auth-split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); min-height: 100vh; background: var(--bg) }
+.auth-art { position: sticky; top: 0; align-self: start; height: 100vh; box-sizing: border-box; display: flex; flex-direction: column; gap: 14px; padding: 72px 64px 56px; background: var(--wave-sea); color: #FFFFFF; overflow: hidden }
+.auth-art-title { margin: 0; font-family: var(--font); font-size: 40px; line-height: 48px; font-weight: 700; letter-spacing: -0.02em; max-width: 22ch; color: #FFFFFF }
+.auth-art-text { margin: 0; font-size: 17px; line-height: 26px; color: #CDEFF8; max-width: 36ch }
+.auth-art .ill { margin-top: auto; align-self: center; width: 100%; max-width: 560px; height: auto }
+.auth-pane { display: flex; flex-direction: column; align-items: center; min-height: 100vh; box-sizing: border-box; padding: 48px 48px 20px }
+.auth-form { flex: 1 0 auto; width: 100%; max-width: 400px; display: flex; flex-direction: column; justify-content: center; gap: 16px; padding: 24px 0 }
+.auth-brand { display: flex; flex-direction: column; gap: 4px; padding-bottom: 8px; text-decoration: none; color: var(--ink); align-self: flex-start }
+.auth-h { margin: 0; font-size: 28px; line-height: 34px; font-weight: 700; letter-spacing: -0.02em }
+.auth-link { color: var(--primary); font-weight: 500 }
+.auth-alt { margin: 0; text-align: center; font-size: 14px }
+.auth-foot { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 20px; padding-top: 20px; font-size: 13px }
+.auth-foot a { color: var(--text-muted) }
+/* Hình lớp học (IllClassroom trong code) dùng tên lớp il-* của code */
+.ill .il-s-ink { stroke: var(--ill-ink) }
+.ill .il-s-chalk { stroke: var(--ill-chalk) }
+.ill .il-f-ink { fill: var(--ill-ink) }
+.ill .il-f-paper { fill: var(--ill-paper) }
+.ill .il-f-board { fill: var(--ill-board) }
+.ill .il-f-proj { fill: rgba(255, 255, 255, .16) }
+.ill .il-f-y { fill: var(--ill-y) }
+.ill .il-f-g { fill: var(--ill-g) }
+.ill .il-f-c { fill: var(--ill-c) }
+.ill .il-f-p { fill: var(--ill-p) }
+
+/* Đăng nhập, đăng ký bằng Google, Microsoft (chốt 12/12): hai nút phẳng rộng hết cột ngay dưới tiêu đề, rồi vạch "hoặc dùng email", rồi form. Dùng cho cả desktop và mobile. */
+.auth-sso { display: flex; flex-direction: column; gap: 10px }
+.auth-sso .btn { width: 100%; gap: 10px }
+.auth-or { margin: 0; display: flex; align-items: center; gap: 12px; font-size: 13px; line-height: 19px; color: var(--text-muted) }
+.auth-or::before, .auth-or::after { content: ""; flex: 1; height: 1px; background: var(--rule) }
+
+/* Vào trang đăng nhập, đăng ký (chủ dự án chốt lại 12/12): cả khung màn hình trượt xuống một khối từ phía trên cửa sổ,
+   mọi phần bên trong đi cùng nhau, không hiện dần từng khối. Đổi qua lại đăng nhập ↔ đăng ký thì khung đứng yên.
+   Giảm chuyển động (prefers-reduced-motion): không trượt, hiện ngay. */
+@keyframes authSlideDown { from { transform: translateY(-100%) } to { transform: none } }
+.auth-split, .auth-screen { animation: authSlideDown 600ms cubic-bezier(.16, 1, .3, 1) both }
+@media (prefers-reduced-motion: reduce) {
+  .auth-split, .auth-screen { animation: none }
+}
+
+/* Nền bốn mùa ở cột form đăng nhập, đăng ký (12/12, chờ chủ dự án duyệt): 12 icon nét chìm ở hai bên cột form, không nằm dưới chữ.
+   Bộ icon đổi theo mùa của ngày hiện tại (dương lịch): Xuân tháng 2–4 (hoa, lộc non, chim én), Hạ 5–7 (mặt trời, sóng, thuyền buồm, vỏ sò),
+   Thu 8–10 (lá, trăng, ngôi sao đèn Trung thu, gió), Đông 11–1 (bông tuyết, cây thông, mây tuyết, núi tuyết). Icon lấy từ bộ lucide của app.
+   Icon cách mép form từ 84px trở ra (class far) ẩn khi cột phải hẹp hơn 640px. Chỉ desktop; mobile không có chỗ trống hai bên nên không vẽ. */
+.auth-pane { position: relative; overflow: hidden; container-type: inline-size }
+.auth-form, .auth-foot { position: relative; z-index: 1 }
+.auth-season { position: absolute; inset: 0; pointer-events: none; z-index: 0 }
+.auth-season .si { position: absolute; fill: none; stroke: var(--primary); stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; opacity: .09 }
+@container (max-width: 640px) { .auth-season .far { display: none } }
+
+/* Nền bốn mùa cho mọi trang nền trắng (chủ dự án chốt 12/12: "chỉ những trang có nền trắng, không bao gồm email").
+   Ô hoạ tiết 560×560 lặp lại, mỗi ô 6 icon lucide nét 1.5 màu primary mờ 9%, cùng tông và cùng mật độ với cột form đăng nhập
+   (khoảng 25 icon trên màn 1440×900). Chỉ khung gốc nền trắng của màn (web: min-height 100vh, mobile: .mobile) mang hoạ tiết;
+   thẻ, bảng trong thẻ, ô nhập, hộp thoại, menu, thanh đầu, thanh bên có nền riêng nên vẫn trắng trơn.
+   Bộ icon theo mùa như trang đăng nhập; canvas đang hiện mùa Đông. Ô hoạ tiết đã tải lên: Xuân /_blob/a7a42fbb97311384e565c672ca728542,
+   Hạ /_blob/f8984799da1e5ced88a1eeacb1048748, Thu /_blob/15f2e365619ac08543b12c9006878503, Đông /_blob/a103cb5deec94b223d64af0c67f91d22.
+   Không áp: email (nền kem #F7EFDF), Phòng Live (.stg, nền sân khấu), giao diện Tối, trang Thương hiệu và Thử nghiệm,
+   cột phải đăng nhập/đăng ký desktop (đã có 12 icon đặt sẵn quanh form). */
+[style*="background: var(--bg)"][style*="min-height: 100vh"],
+.mobile[style*="background: var(--bg)"] {
+  background-image: url(/_blob/a103cb5deec94b223d64af0c67f91d22) !important;
+  background-size: 560px 560px !important;
+  background-repeat: repeat !important;
+}
