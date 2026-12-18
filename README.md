@@ -2,7 +2,7 @@
 
 Bản xem **chỉ đọc** các màn design Web và Mobile của [Classail](https://github.com/Classail/Classail), xuất từ canvas Claude Design và đăng lên GitHub Pages.
 
-Xem tại: https://classail.github.io/classail-design/
+Xem tại: https://design.classail.live/
 
 ## Dùng trang xem
 
