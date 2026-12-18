@@ -1,6 +1,6 @@
-# Aquora Design
+# Classail Design
 
-Bản xem **chỉ đọc** các màn design Web và Mobile của [Aquora](https://github.com/namdin05/Aquora), xuất từ canvas Claude Design và đăng lên GitHub Pages.
+Bản xem **chỉ đọc** các màn design Web và Mobile của [Classail](https://github.com/Classail/Classail), xuất từ canvas Claude Design và đăng lên GitHub Pages.
 
 Xem tại: https://classail.github.io/classail-design/
 
@@ -18,7 +18,7 @@ Xem tại: https://classail.github.io/classail-design/
 - `src/meta.json` ghi phiên bản canvas đã xuất và ngày xuất; trang xem hiện thông tin này ở thanh trên.
 - `src/assets/` chứa ảnh mà CSS của canvas trỏ tới (`/_blob/<id>` được đổi sang tệp ở đây theo `meta.json`).
 
-Mỗi lần chốt design, phiên design của Aquora:
+Mỗi lần chốt design, phiên design của Classail:
 
 1. tải các tệp vừa đổi trên canvas về `src/project/` (giữ nguyên tên tệp);
 2. cập nhật `canvasVersion` và `exportedAt` trong `src/meta.json`;

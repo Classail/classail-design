@@ -133,7 +133,7 @@ for (const file of ids) {
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=${b.w}">
-<title>${esc(b.title || r.title)} · Aquora Design</title>
+<title>${esc(b.title || r.title)} · Classail Design</title>
 ${css}
 ${r.headExtra.trim()}
 </head>
@@ -185,7 +185,7 @@ const pages = canvas.pages.map((pg) => ({
 })).filter((pg) => pg.frames.length);
 
 await writeFile(path.join(DIST, 'data.json'), JSON.stringify({
-  title: 'Aquora Design',
+  title: 'Classail Design',
   canvasVersion: meta.canvasVersion,
   exportedAt: meta.exportedAt,
   pages,

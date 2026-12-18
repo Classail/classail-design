@@ -2,7 +2,7 @@
   "name": "classail-design",
   "private": true,
   "type": "module",
-  "description": "Bản xem chỉ đọc các màn design của Aquora, xuất từ canvas Claude Design",
+  "description": "Bản xem chỉ đọc các màn design của Classail, xuất từ canvas Claude Design",
   "scripts": {
     "build": "node scripts/build.mjs",
     "serve": "npx --yes serve dist -l 4173"

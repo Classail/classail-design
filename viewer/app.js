@@ -56,7 +56,7 @@ function showPage(id, { frame } = {}) {
   if (page && page.id !== next.id) saved.set(page.id, { ...view });
   const changed = page?.id !== next.id;
   page = next;
-  document.title = `${page.name} · Aquora Design`;
+  document.title = `${page.name} · Classail Design`;
   $('crumb').textContent = page.name;
   for (const a of document.querySelectorAll('.page-link')) {
     if (a.dataset.page === page.id) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
