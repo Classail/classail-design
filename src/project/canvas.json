@@ -2638,6 +2638,30 @@
    "w": 360,
    "x": 4840,
    "y": 6220
+  },
+  "T06-ans-img.dc.html": {
+   "x": 0,
+   "y": 8960,
+   "w": 1280,
+   "h": 720,
+   "page": "khach-live",
+   "title": "T-06 Câu có ảnh · chữ sang trái, ảnh bên phải"
+  },
+  "G03-ans-img-desktop.dc.html": {
+   "x": 1360,
+   "y": 8960,
+   "w": 1280,
+   "h": 800,
+   "page": "khach-live",
+   "title": "G-03 Câu có ảnh · máy tính"
+  },
+  "G03-ans-img.dc.html": {
+   "x": 0,
+   "y": 4760,
+   "w": 360,
+   "h": 780,
+   "page": "khach-live-mobile",
+   "title": "G-03 Câu có ảnh"
   }
  },
  "order": [
@@ -2932,7 +2956,10 @@
   "C08-mobile.dc.html",
   "C07-mobile-loading.dc.html",
   "C07-mobile-error.dc.html",
-  "C07-mobile-org.dc.html"
+  "C07-mobile-org.dc.html",
+  "T06-ans-img.dc.html",
+  "G03-ans-img-desktop.dc.html",
+  "G03-ans-img.dc.html"
  ],
  "notes": {
   "lane15": {
@@ -3375,6 +3402,24 @@
    "fill": "blue",
    "size": "s",
    "text": "Chốt 14/12: đồng bộ mobile\n• Nút mobile cao 52, chữ 16 đậm 600; nút nhỏ 44; ô nhập 52, chữ 16 (iPhone không tự phóng to). Chữ thường 16/24.\n• Mọi thứ chạm được tối thiểu 44×44 (nút đóng hộp thoại, Thử kết nối lại, liên kết chân trang).\n• Tiêu đề màn trạng thái Phòng Live 26px, tiêu đề câu hỏi 22px.\n• Đầu trang mobile không còn ô tròn vai trò, kể cả người học và khách trong Phòng Live; vai trò xem ở ảnh đại diện trong drawer.\n• Trang đăng nhập, đăng ký, Vào phòng có chân trang Điều khoản · Quyền riêng tư · Trợ giúp như bản máy tính.\n• Hộp thoại trên điện thoại mở từ đáy màn (bottom sheet), có nút Đóng 44.\n• Sảnh chờ trên điện thoại: phần Lối chơi gọn thành chip + nút Đổi lối chơi; mã QR nằm dưới mã PIN."
+  },
+  "ans-2x2": {
+   "kind": "title1",
+   "maxW": 8000,
+   "page": "khach-live",
+   "text": "Câu có ảnh · chốt 18/12",
+   "w": 240,
+   "x": 0,
+   "y": 8720
+  },
+  "ans-2x2-m": {
+   "kind": "title1",
+   "maxW": 8000,
+   "page": "khach-live-mobile",
+   "text": "Câu có ảnh · chốt 18/12",
+   "w": 240,
+   "x": 0,
+   "y": 4520
   }
  },
  "noteOrder": [
@@ -3424,6 +3469,8 @@
   "lane-auth-season",
   "lane-m-1412-hoc",
   "lane-m-1412-chung",
-  "sticky-m-1412"
+  "sticky-m-1412",
+  "ans-2x2",
+  "ans-2x2-m"
  ]
 }
