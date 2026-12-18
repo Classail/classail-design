@@ -1,5 +1,5 @@
 /*
- * Aquora · thư viện style dùng chung cho các màn Web và Mobile trên canvas (dựng 09/12/2026).
+ * Classail · thư viện style dùng chung cho các màn Web và Mobile trên canvas (dựng 09/12/2026).
  * Mọi màu, chữ, bo góc lấy từ token ở :root. Đổi một token ở đây là mọi màn Web có
  * <link rel="stylesheet" href="./aquora.css"> đổi theo. Màn Phòng Live gắn thêm aquora-stage.css
  * (chỉ ghi đè token và các khối riêng của Sân khấu).
@@ -11,7 +11,7 @@
  *          secondary, soft, outline là nút phẳng; trạng thái theo artboard Buttons-0912.
  *   06 Tiêu đề Be Vietnam Pro (h1 28/36 700 −2%, h2 20/28 600 −1%); Bricolage chỉ cho số lớn, chữ A–D.
  *   07 Nền trắng, thanh bên cát #F7EFDF viền 1px #E8D9BC, bảng và danh sách không bọc thẻ, kẻ dòng #EFE8DC.
- *   09 Logo thuyền gấp phẳng trong ô #0B5471 bo 15, chữ Aquora Be Vietnam Pro 700 −0.02em.
+ *   09 Logo thuyền gấp phẳng trong ô #0B5471 bo 15, chữ Classail Be Vietnam Pro 700 −0.02em.
  *   10 Dải sóng hình học.  11 Thuyền gấp phẳng trong hình vẽ tay.
  *   12 Mobile: mọi mục điều hướng nằm trong drawer mở bằng nút ☰ (dùng lại thanh bên Web); không có thanh tab dưới.
  *      Màn mobile thêm class "mobile" ở khối gốc; luật khổ hẹp nằm ở mục "Mobile" cuối tệp.
@@ -152,7 +152,7 @@ h3 { margin: 0; font-size: 15px; line-height: 22px; font-weight: 600 }
 .crumb { font-size: 14px; color: var(--text-muted); display: flex; align-items: center; gap: 6px }
 .crumb a { color: var(--primary); text-decoration: none }
 
-/* ───────────── Logo và chữ Aquora ───────────── */
+/* ───────────── Logo và chữ Classail ───────────── */
 /* Ô + chữ: cỡ chữ đặt ở .lockup, ô cao 1.5 lần cỡ chữ, cách chữ 0.42em */
 .lockup { display: inline-flex; align-items: center; gap: 0.42em; font-size: 24px; flex-shrink: 0 }
 .lockup .logo { width: 1.5em; height: 1.5em }
