@@ -2,7 +2,7 @@
 
 Bản xem **chỉ đọc** các màn design Web và Mobile của [Aquora](https://github.com/namdin05/Aquora), xuất từ canvas Claude Design và đăng lên GitHub Pages.
 
-Xem tại: https://classail.github.io/aquora-design/
+Xem tại: https://classail.github.io/classail-design/
 
 ## Dùng trang xem
 
