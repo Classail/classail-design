@@ -891,7 +891,7 @@
   "P02.dc.html": {
    "h": 832,
    "page": "chung",
-   "title": "P-02 Luyện quiz công khai",
+   "title": "P-02 Luyện quiz công khai · bắt đầu, hoàn thành",
    "w": 1440,
    "x": 3040,
    "y": 7936
@@ -2564,7 +2564,7 @@
    "page": "chung-mobile",
    "title": "P-02 Tự chơi · đã chọn đáp án · điện thoại",
    "w": 360,
-   "x": 1320,
+   "x": 1760,
    "y": 6220
   },
   "P02-mobile-done.dc.html": {
@@ -2573,7 +2573,7 @@
    "page": "chung-mobile",
    "title": "P-02 Tự chơi · xong · điện thoại",
    "w": 360,
-   "x": 1760,
+   "x": 2200,
    "y": 6220
   },
   "T05-mobile.dc.html": {
@@ -2582,7 +2582,7 @@
    "page": "chung-mobile",
    "title": "T-05 Sảnh chờ · chơi quiz công khai trên điện thoại",
    "w": 360,
-   "x": 2200,
+   "x": 2640,
    "y": 6220
   },
   "H01-mobile.dc.html": {
@@ -2591,7 +2591,7 @@
    "page": "chung-mobile",
    "title": "H-01 Trợ giúp · điện thoại",
    "w": 360,
-   "x": 2640,
+   "x": 3080,
    "y": 6220
   },
   "H02-mobile.dc.html": {
@@ -2600,7 +2600,7 @@
    "page": "chung-mobile",
    "title": "H-02 Chính sách quyền riêng tư · điện thoại",
    "w": 360,
-   "x": 3080,
+   "x": 3520,
    "y": 6220
   },
   "C08-mobile.dc.html": {
@@ -2609,7 +2609,7 @@
    "page": "chung-mobile",
    "title": "C-08 Đặt lại mật khẩu · điện thoại",
    "w": 360,
-   "x": 3520,
+   "x": 3960,
    "y": 6220
   },
   "C07-mobile-loading.dc.html": {
@@ -2618,7 +2618,7 @@
    "page": "chung-mobile",
    "title": "C-07 Tài khoản · đang tải · điện thoại",
    "w": 360,
-   "x": 3960,
+   "x": 4400,
    "y": 6220
   },
   "C07-mobile-error.dc.html": {
@@ -2627,7 +2627,7 @@
    "page": "chung-mobile",
    "title": "C-07 Tài khoản · chưa lưu được · điện thoại",
    "w": 360,
-   "x": 4400,
+   "x": 4840,
    "y": 6220
   },
   "C07-mobile-org.dc.html": {
@@ -2636,7 +2636,7 @@
    "page": "chung-mobile",
    "title": "C-07 Tài khoản · chuyển tổ chức · điện thoại",
    "w": 360,
-   "x": 4840,
+   "x": 5280,
    "y": 6220
   },
   "T06-ans-img.dc.html": {
@@ -2662,6 +2662,38 @@
    "h": 780,
    "page": "khach-live-mobile",
    "title": "G-03 Câu có ảnh"
+  },
+  "P02-mobile-play.dc.html": {
+   "h": 780,
+   "page": "chung-mobile",
+   "title": "P-02 Tự chơi · đang trả lời · điện thoại",
+   "w": 360,
+   "x": 1320,
+   "y": 6220
+  },
+  "P02-play-desktop.dc.html": {
+   "h": 800,
+   "page": "chung",
+   "title": "P-02 Tự chơi · đang trả lời · máy tính",
+   "w": 1280,
+   "x": 0,
+   "y": 12250
+  },
+  "P02-wrong-desktop.dc.html": {
+   "h": 800,
+   "page": "chung",
+   "title": "P-02 Tự chơi · chọn sai · máy tính",
+   "w": 1280,
+   "x": 1360,
+   "y": 12250
+  },
+  "P02-right-desktop.dc.html": {
+   "h": 800,
+   "page": "chung",
+   "title": "P-02 Tự chơi · chọn đúng · máy tính",
+   "w": 1280,
+   "x": 2720,
+   "y": 12250
   }
  },
  "order": [
@@ -2922,6 +2954,9 @@
   "C08.dc.html",
   "P01.dc.html",
   "P02.dc.html",
+  "P02-play-desktop.dc.html",
+  "P02-wrong-desktop.dc.html",
+  "P02-right-desktop.dc.html",
   "H01.dc.html",
   "H02.dc.html",
   "S12.dc.html",
@@ -2948,6 +2983,7 @@
   "P01-mobile.dc.html",
   "P01-mobile-guest.dc.html",
   "P02-mobile-start.dc.html",
+  "P02-mobile-play.dc.html",
   "P02-mobile.dc.html",
   "P02-mobile-done.dc.html",
   "T05-mobile.dc.html",
@@ -3387,7 +3423,7 @@
   },
   "lane-m-1412-chung": {
    "kind": "title1",
-   "maxW": 5240,
+   "maxW": 5680,
    "page": "chung-mobile",
    "text": "Quiz công khai, sảnh chờ, trợ giúp, tài khoản: bổ sung (360) · 14/12",
    "w": 240,
@@ -3396,7 +3432,7 @@
   },
   "sticky-m-1412": {
    "page": "chung-mobile",
-   "x": 5320,
+   "x": 5760,
    "y": 6220,
    "w": 360,
    "fill": "blue",
@@ -3420,6 +3456,24 @@
    "w": 240,
    "x": 0,
    "y": 4520
+  },
+  "lane-p02-live": {
+   "kind": "title1",
+   "maxW": 5440,
+   "page": "chung",
+   "text": "Tự chơi theo bố cục Phòng Live (1280) · chốt 21/12",
+   "w": 240,
+   "x": 0,
+   "y": 11990
+  },
+  "sticky-p02-live": {
+   "page": "chung",
+   "x": 4080,
+   "y": 12250,
+   "w": 360,
+   "fill": "blue",
+   "size": "s",
+   "text": "Tự chơi · chốt 21/12\n• Màn câu hỏi dùng khung G-03 Phòng Live: nền sân khấu, câu hỏi phần trên, lưới 2×2 cao 40% màn.\n• Không tính giờ: thanh trên cùng là tiến độ câu (3/12), chip bên phải đếm số câu đúng.\n• Chạm là chấm ngay, không có nút Gửi. Ô đúng có nhãn ✓ Đúng, ô đã chọn sai có ✗ Bạn chọn, các ô còn lại mờ đi.\n• Chân trang: kết quả bằng chữ + nút Câu tiếp.\n• Màn Bắt đầu, Hoàn thành giữ như P-02 cũ.\n• Điện thoại: P02-mobile-play, P02-mobile ở trang Mobile · Chung."
   }
  },
  "noteOrder": [
@@ -3471,6 +3525,8 @@
   "lane-m-1412-chung",
   "sticky-m-1412",
   "ans-2x2",
-  "ans-2x2-m"
+  "ans-2x2-m",
+  "lane-p02-live",
+  "sticky-p02-live"
  ]
 }

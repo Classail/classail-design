@@ -130,3 +130,10 @@ tbody tr:hover td { background: transparent }
 .ans .tick.sq { border-radius: 10px }
 .ans.sm .tick.sq { border-radius: 8px }
 .ans-grid.narrow .ans { padding: 12px 60px; font-size: 24px; line-height: 31px }
+
+/* Tự chơi (P-02): nhãn đúng/bạn chọn trên ô lựa chọn, chốt chờ duyệt 21/12 */
+.ans .verdict { position: absolute; top: 14px; right: 14px; display: inline-flex; align-items: center; gap: 6px; height: 40px; padding: 0 14px; border-radius: 999px; background: #010F18; color: var(--ink); font-size: 17px; font-weight: 700; line-height: 1 }
+.ans .verdict.ok { color: #A8E87A }
+.ans .verdict.bad { color: #FFB8A6 }
+.ans.sm .verdict { top: 8px; right: 8px; height: 26px; padding: 0 9px; gap: 4px; font-size: 12px; white-space: nowrap }
+.ans[aria-disabled="true"] { cursor: default }
