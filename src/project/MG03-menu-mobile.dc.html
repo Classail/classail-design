@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>MG-03 Menu ☰ / khách</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="./aquora.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;family=Bricolage+Grotesque:opsz,wght@12..96,500..800&amp;display=swap">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div class="mobile" style="position: relative; width: 360px; font-family: 'Be Vietnam Pro', system-ui, sans-serif; color: var(--ink); background: var(--bg); height: 780px; overflow: hidden; display: flex; flex-direction: column">
+  <div class="mhead-slot"><dc-import name="MobileHeader" heading="" role="none" right="none" menu="{{ true }}" logo="{{ true }}" expanded="{{ true }}" hint-size="360px,52px"></dc-import></div>
+  <div style="flex-grow: 1; padding: 16px; display: flex; flex-direction: column; gap: 20px"><div class="field"><label>Mã PIN</label><div style="display: flex; gap: 8px" role="group" aria-label="Mã PIN 6 số"><span class="pinbox cur"></span><span class="pinbox"></span><span class="pinbox"></span><span class="pinbox"></span><span class="pinbox"></span><span class="pinbox"></span></div><span class="hint">Mã 6 số trên màn hình của giáo viên.</span></div><button class="btn primary lg" style="width: 100%">Vào phòng</button><p class="hint" style="text-align: center">Không cần tài khoản. Bước tiếp theo bạn đặt tên và chọn nhân vật.</p><section style="display: flex; flex-direction: column; gap: 12px"><h2>Từ Cộng đồng</h2><div class="card qcard" style="padding: 16px"><h3 style="font-size: 17px; line-height: 24px">Cấu trúc dữ liệu: cây và đồ thị</h3><span class="hint">18 câu, Nguyễn Thu Hà, 412 lượt chơi</span><div style="display: flex; gap: 10px; padding-top: 4px"><button class="btn secondary sm" style="flex: 1"><svg class="ic" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" style="width: 16px; height: 16px"><polygon points="6 3 20 12 6 21 6 3"></polygon></svg>Chơi</button><button class="btn secondary sm" style="flex: 1">Tự chơi</button></div></div><div class="card qcard" style="padding: 16px"><h3 style="font-size: 17px; line-height: 24px">Ôn tập C++ cơ bản</h3><span class="hint">12 câu, Lê Quốc Bảo, 268 lượt chơi</span><div style="display: flex; gap: 10px; padding-top: 4px"><button class="btn secondary sm" style="flex: 1"><svg class="ic" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" style="width: 16px; height: 16px"><polygon points="6 3 20 12 6 21 6 3"></polygon></svg>Chơi</button><button class="btn secondary sm" style="flex: 1">Tự chơi</button></div></div><a href="#" class="btn secondary">Xem tất cả 37 quiz</a></section></div>
+<div class="mscrim" aria-hidden="true"></div><div class="mdrawer" role="dialog" aria-modal="true" aria-label="Menu"><dc-import name="NavDrawer" active="Trang chủ" kind="guest" hint-size="296px,780px"></dc-import></div></div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview": {"width": 360, "height": 780}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

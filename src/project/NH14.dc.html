@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>NH-14 Trang nhóm / Chủ nhóm, Cài đặt</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="./aquora.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;family=Bricolage+Grotesque:opsz,wght@12..96,500..800&amp;display=swap">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div style="font-family: 'Be Vietnam Pro', system-ui, sans-serif; color: var(--ink); background: var(--bg); min-height: 100vh; display: flex; flex-direction: column">
+  <dc-import name="TopNav" bo="nhom" active="Nhóm" kind="user" hint-size="100%,69px"></dc-import>
+  <main class="topnav-page"><div style="display: flex; flex-direction: column; gap: 14px"><nav class="crumb" aria-label="Vị trí"><a href="#">Nhóm</a><svg class="ic" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" style="width: 14px; height: 14px"><path d="m9 18 6-6-6-6"></path></svg><span aria-current="page">CSC10001 · Ôn giữa kỳ</span></nav><div class="ghead"><svg class="gflag" viewBox="0 0 64 64" width="72" height="72" aria-hidden="true"><rect width="64" height="64" fill="#FFC94D"/><rect x="18" y="18" width="28" height="28" fill="#0B5471"/></svg><div class="ghead-main"><h1 class="page">CSC10001 · Ôn giữa kỳ</h1><div class="gmeta"><span><svg class="ic" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" style="width: 16px; height: 16px"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>Riêng tư</span><span>Lớp học</span><span>18 thành viên</span><span><span class="chip shallow">Chủ nhóm</span></span></div></div><div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px"></div></div></div><div class="gtabs" role="tablist" aria-label="Các mục của nhóm"><button class="gtab" role="tab" aria-selected="false">Bảng tin</button><button class="gtab" role="tab" aria-selected="false">Bài tập</button><button class="gtab" role="tab" aria-selected="false">Thành viên <span class="chip sand" style="height: 20px; padding: 0 7px; font-weight: 600">3</span></button><button class="gtab" role="tab" aria-selected="false">Bảng điểm <span class="chip foam" style="height: 22px; padding: 0 8px; font-weight: 600">Pro</span></button><button class="gtab gtab-on" role="tab" aria-selected="true">Cài đặt</button></div><div style="display: flex; flex-direction: column; gap: 28px; max-width: 760px"><div class="notice n-info" style="align-items: center"><svg class="ic" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" style="width: 20px; height: 20px"><circle cx="12" cy="12" r="10"></circle><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"></path><path d="M2 12h20"></path></svg><span style="flex-grow: 1">Nhóm tạo trước khi có Cộng đồng nên người ngoài chưa tìm thấy. Khi hiện, họ chỉ thấy tên, mô tả, chủ nhóm và số thành viên.</span><button class="btn secondary sm">Hiện trong Cộng đồng</button></div>
+<div style="display: flex; flex-direction: column; gap: 16px"><div class="field"><label for="st-n">Tên nhóm</label><input id="st-n" class="input" value="CSC10001 · Ôn giữa kỳ"></div><div class="field"><label for="st-d">Mô tả</label><textarea id="st-d" class="input" style="min-height: 72px">Ôn thi giữa kỳ môn Nhập môn lập trình.</textarea></div><div class="kv" style="border-bottom: 1px solid var(--rule)"><span style="font-weight: 500">Loại nhóm</span><span>Lớp học</span></div></div>
+<fieldset style="border: 0; margin: 0; padding: 0; min-width: 0; display: flex; flex-direction: column; gap: 10px"><legend style="padding: 0; margin-bottom: 10px; font-size: 16px; font-weight: 600">Ai vào được nhóm</legend><div role="radiogroup" style="display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr))"><div class="pick on" role="radio" aria-checked="true"><span class="dot"></span><span style="flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; gap: 3px"><span style="display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; font-size: 15px; font-weight: 600"><svg class="ic" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" style="width: 18px; height: 18px"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>Riêng tư</span><span class="hint">Người ngoài thấy tên, mô tả, chủ nhóm và số thành viên; không thấy quiz hay bài. Vào nhóm phải được duyệt hoặc có mã.</span></span></div><div class="pick " role="radio" aria-checked="false"><span class="dot"></span><span style="flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; gap: 3px"><span style="display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; font-size: 15px; font-weight: 600"><svg class="ic" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" style="width: 18px; height: 18px"><circle cx="12" cy="12" r="10"></circle><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"></path><path d="M2 12h20"></path></svg>Công khai</span><span class="hint">Ai cũng xem được bảng tin và danh sách bài, bấm Tham gia là vào ngay.</span></span></div></div></fieldset><div><button class="btn primary">Lưu thay đổi</button></div>
+<section style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px; padding-top: 20px; border-top: 1px solid var(--rule)"><div style="flex: 1 1 320px"><h3 style="font-size: 16px">Lưu trữ nhóm</h3><p class="hint">Không nhận người mới, không giao bài mới. Kết quả cũ vẫn xem được.</p></div><button class="btn flat-danger">Lưu trữ nhóm</button></section></div></main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview": {"width": 1280, "height": 1024}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

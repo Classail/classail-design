@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>MG-05 Cộng đồng</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="./aquora.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;family=Bricolage+Grotesque:opsz,wght@12..96,500..800&amp;display=swap">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div class="mobile" style="position: relative; width: 360px; font-family: 'Be Vietnam Pro', system-ui, sans-serif; color: var(--ink); background: var(--bg); min-height: 100vh; display: flex; flex-direction: column">
+  <div class="mhead-slot"><dc-import name="MobileHeader" heading="Cộng đồng" role="none" right="notif" menu="{{ true }}" hint-size="360px,52px"></dc-import></div>
+  <div style="flex-grow: 1; padding: 16px; display: flex; flex-direction: column; gap: 20px"><div style="position: relative"><span style="position: absolute; left: 14px; top: 17px; color: var(--text-muted)"><svg class="ic" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" style="width: 18px; height: 18px"><circle cx="11" cy="11" r="8"></circle><path d="m21 21-4.3-4.3"></path></svg></span><input class="input" aria-label="Tìm quiz" placeholder="Tên quiz hoặc tác giả" style="padding-left: 42px; width: 100%"></div><div style="display: flex; flex-direction: column; gap: 14px"><div class="card qcard" style="padding: 16px"><h3 style="font-size: 17px; line-height: 24px">Cấu trúc dữ liệu: cây và đồ thị</h3><span class="hint">18 câu, Nguyễn Thu Hà, 412 lượt chơi</span><div style="display: flex; gap: 10px; padding-top: 4px"><button class="btn secondary sm" style="flex: 1"><svg class="ic" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" style="width: 16px; height: 16px"><polygon points="6 3 20 12 6 21 6 3"></polygon></svg>Chơi</button><button class="btn secondary sm" style="flex: 1">Tự chơi</button></div></div><div class="card qcard" style="padding: 16px"><h3 style="font-size: 17px; line-height: 24px">Ôn tập C++ cơ bản</h3><span class="hint">12 câu, Lê Quốc Bảo, 268 lượt chơi</span><div style="display: flex; gap: 10px; padding-top: 4px"><button class="btn secondary sm" style="flex: 1"><svg class="ic" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" style="width: 16px; height: 16px"><polygon points="6 3 20 12 6 21 6 3"></polygon></svg>Chơi</button><button class="btn secondary sm" style="flex: 1">Tự chơi</button></div></div><div class="card qcard" style="padding: 16px"><h3 style="font-size: 17px; line-height: 24px">Cơ sở dữ liệu: SQL căn bản</h3><span class="hint">15 câu, Phạm Duy Khang, 199 lượt chơi</span><div style="display: flex; gap: 10px; padding-top: 4px"><button class="btn secondary sm" style="flex: 1"><svg class="ic" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" style="width: 16px; height: 16px"><polygon points="6 3 20 12 6 21 6 3"></polygon></svg>Chơi</button><button class="btn secondary sm" style="flex: 1">Tự chơi</button></div></div><div class="card qcard" style="padding: 16px"><h3 style="font-size: 17px; line-height: 24px">Nhập môn lập trình: vòng lặp</h3><span class="hint">10 câu, Nguyễn Thu Hà, 154 lượt chơi</span><div style="display: flex; gap: 10px; padding-top: 4px"><button class="btn secondary sm" style="flex: 1"><svg class="ic" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" style="width: 16px; height: 16px"><polygon points="6 3 20 12 6 21 6 3"></polygon></svg>Chơi</button><button class="btn secondary sm" style="flex: 1">Tự chơi</button></div></div></div><button class="btn secondary">Tải thêm (đã hiện 4/37)</button></div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview": {"width": 360, "height": 930}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

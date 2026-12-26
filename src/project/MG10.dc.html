@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>MG-10 Hoạt động / tôi tổ chức</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="./aquora.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;family=Bricolage+Grotesque:opsz,wght@12..96,500..800&amp;display=swap">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div style="font-family: 'Be Vietnam Pro', system-ui, sans-serif; color: var(--ink); background: var(--bg); min-height: 100vh; display: flex; flex-direction: column">
+  <dc-import name="TopNav" active="Hoạt động" kind="user" hint-size="100%,69px"></dc-import>
+  <main class="topnav-page"><div style="display: flex; flex-wrap: wrap; align-items: flex-end; gap: 16px"><div style="display: flex; flex-direction: column; gap: 6px; flex: 1 1 300px; min-width: 0"><h1 class="page">Hoạt động</h1><p class="lead">Phiên live và bài giao bạn tổ chức hoặc tham gia.</p></div><div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px"><button class="btn primary"><svg class="ic" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" style="width: 16px; height: 16px"><path d="M5 12h14"></path><path d="M12 5v14"></path></svg>Tổ chức quiz</button></div></div><div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px"><div class="tabs" role="tablist" aria-label="Hoạt động" style="align-self: flex-start"><button class="tab tab-on" role="tab" aria-selected="true" style="min-height: 36px">Tôi tổ chức</button><button class="tab" role="tab" aria-selected="false" style="min-height: 36px">Tôi tham gia</button></div><div style="display: flex; gap: 8px"><button class="chip shallow" aria-pressed="true" style="height: 32px; font-size: 13px; border: 0; cursor: pointer">Tất cả</button><button class="chip line" aria-pressed="false" style="height: 32px; font-size: 13px; background: transparent; cursor: pointer">Trực tiếp</button><button class="chip line" aria-pressed="false" style="height: 32px; font-size: 13px; background: transparent; cursor: pointer">Giao bài</button></div></div><div style="overflow-x: auto"><table><thead><tr><th scope="col">Quiz</th><th scope="col">Hình thức</th><th scope="col">Trạng thái</th><th scope="col">Tham gia</th><th scope="col">Bắt đầu</th><th scope="col"></th></tr></thead><tbody><tr><td><span style="font-weight: 500">Vòng lặp và mảng</span></td><td><span class="hint">Giao bài, CSC10001 · Ôn giữa kỳ</span></td><td><span class="chip shallow">Đang mở</span></td><td><span class="num">11/18 đã nộp</span></td><td><span class="hint">20/12 08:00</span></td><td><span style="display: flex; justify-content: flex-end"><button class="btn secondary sm">Mở</button></span></td></tr><tr><td><span style="font-weight: 500">Đệ quy và quay lui</span></td><td><span class="hint">Trực tiếp, phòng mở</span></td><td><span class="chip line">Đã kết thúc</span></td><td><span class="num">24 người</span></td><td><span class="hint">18/12 19:30</span></td><td><span style="display: flex; justify-content: flex-end"><button class="btn ghost sm">Xem báo cáo</button></span></td></tr><tr><td><span style="font-weight: 500">Hàm và tham chiếu</span></td><td><span class="hint">Giao bài, CSC10001 · Ôn giữa kỳ</span></td><td><span class="chip line">Đã đóng</span></td><td><span class="num">16/18 đã nộp</span></td><td><span class="hint">12/12 08:00</span></td><td><span style="display: flex; justify-content: flex-end"><button class="btn ghost sm">Xem báo cáo</button></span></td></tr></tbody></table></div></main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview": {"width": 1280, "height": 560}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

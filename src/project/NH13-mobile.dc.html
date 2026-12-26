@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>NH-13 Trang nhóm / Thành viên, Bài và điểm</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="./aquora.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;family=Bricolage+Grotesque:opsz,wght@12..96,500..800&amp;display=swap">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div class="mobile" style="position: relative; width: 360px; font-family: 'Be Vietnam Pro', system-ui, sans-serif; color: var(--ink); background: var(--bg); min-height: 100vh; display: flex; flex-direction: column">
+  <div class="mhead-slot"><dc-import name="MobileHeader" heading="Nhóm" role="none" right="notif" menu="{{ true }}" hint-size="360px,52px"></dc-import></div>
+  <div style="flex-grow: 1; padding: 16px; display: flex; flex-direction: column; gap: 20px"><div style="display: flex; gap: 14px; align-items: center"><svg class="gflag" viewBox="0 0 64 64" width="60" height="60" aria-hidden="true"><rect width="64" height="64" fill="#0B5471"/><rect x="25" width="14" height="64" fill="#40C2FB"/><rect y="25" width="64" height="14" fill="#40C2FB"/></svg><div style="min-width: 0; display: flex; flex-direction: column; gap: 4px"><h1 style="margin: 0; font-size: 22px; line-height: 28px; font-weight: 700; letter-spacing: -.02em">CSC10004 · Nhóm 2</h1><div class="gmeta"><span><svg class="ic" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" style="width: 16px; height: 16px"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>Riêng tư</span><span>30 thành viên</span><span><span class="chip line">Thành viên</span></span></div></div></div><div class="gtabs" role="tablist" aria-label="Các mục của nhóm"><button class="gtab" role="tab" aria-selected="false">Bảng tin</button><button class="gtab gtab-on" role="tab" aria-selected="true">Bài và điểm</button></div><div style="display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 10px"><span style="color: var(--text-muted)">Điểm trung bình</span><b class="disp num" style="font-size: 28px; line-height: 34px; font-weight: 600">7,8</b><span class="hint">từ 3 bài đã công bố</span></div><div class="alist"><a href="#" class="acard" style="text-decoration: none; color: inherit"><span style="display: flex; align-items: flex-start; gap: 10px"><span style="flex-grow: 1; font-weight: 600; font-size: 16px; line-height: 24px">Bảng băm và xử lý va chạm</span><span class="chip foam">Đang làm 3/10</span></span><span class="hint">Hạn 23:59 hôm nay</span></a><a href="#" class="acard" style="text-decoration: none; color: inherit"><span style="display: flex; align-items: flex-start; gap: 10px"><span style="flex-grow: 1; font-weight: 600; font-size: 16px; line-height: 24px">Đồ thị: BFS và DFS</span><span class="chip line">Chưa bắt đầu</span></span><span class="hint">Hạn 27/12</span></a><a href="#" class="acard" style="text-decoration: none; color: inherit"><span style="display: flex; align-items: flex-start; gap: 10px"><span style="flex-grow: 1; font-weight: 600; font-size: 16px; line-height: 24px">Cây AVL và cây đỏ-đen</span><span class="num" style="font-weight: 600">8,5</span></span><span class="hint">Đã công bố 28/11</span></a><a href="#" class="acard" style="text-decoration: none; color: inherit"><span style="display: flex; align-items: flex-start; gap: 10px"><span style="flex-grow: 1; font-weight: 600; font-size: 16px; line-height: 24px">Cấu trúc dữ liệu tổng hợp</span><span class="num" style="font-weight: 600">8,0</span></span><span class="hint">Trực tiếp, công bố 10/12</span></a><a href="#" class="acard" style="text-decoration: none; color: inherit"><span style="display: flex; align-items: flex-start; gap: 10px"><span style="flex-grow: 1; font-weight: 600; font-size: 16px; line-height: 24px">Ngăn xếp và hàng đợi</span><span class="num" style="font-weight: 600">7,0</span></span><span class="hint">Đã công bố 12/12</span></a></div></div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview": {"width": 360, "height": 728}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

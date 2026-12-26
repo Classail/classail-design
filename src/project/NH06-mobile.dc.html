@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>NH-06 Nhóm công khai / người ngoài</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="./aquora.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;family=Bricolage+Grotesque:opsz,wght@12..96,500..800&amp;display=swap">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div class="mobile" style="position: relative; width: 360px; font-family: 'Be Vietnam Pro', system-ui, sans-serif; color: var(--ink); background: var(--bg); min-height: 100vh; display: flex; flex-direction: column">
+  <div class="mhead-slot"><dc-import name="MobileHeader" heading="Cộng đồng" role="none" right="notif" menu="{{ true }}" hint-size="360px,52px"></dc-import></div>
+  <div style="flex-grow: 1; padding: 16px; display: flex; flex-direction: column; gap: 20px"><div style="display: flex; gap: 14px; align-items: center"><svg class="gflag" viewBox="0 0 64 64" width="60" height="60" aria-hidden="true"><rect width="64" height="64" fill="#0B5471"/><rect width="32" height="32" fill="#40C2FB"/><rect x="32" y="32" width="32" height="32" fill="#40C2FB"/></svg><div style="min-width: 0; display: flex; flex-direction: column; gap: 4px"><h1 style="margin: 0; font-size: 22px; line-height: 28px; font-weight: 700; letter-spacing: -.02em">Ôn thi Cấu trúc dữ liệu</h1><div class="gmeta"><span><svg class="ic" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" style="width: 16px; height: 16px"><circle cx="12" cy="12" r="10"></circle><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"></path><path d="M2 12h20"></path></svg>Công khai</span><span>214 thành viên</span></div></div></div><p>Mỗi tuần một bài về cây, đồ thị và bảng băm, có lời giải sau khi đóng.</p><button class="btn primary">Tham gia nhóm</button><div class="gtabs" role="tablist" aria-label="Các mục của nhóm"><button class="gtab gtab-on" role="tab" aria-selected="true">Bảng tin</button><button class="gtab" role="tab" aria-selected="false">Bài tập</button></div><div><article class="post" style="gap: 12px"><span class="avatar" style="width: 40px; height: 40px">TH</span><div class="post-main"><div class="post-who"><b style="font-weight: 600">Nguyễn Thu Hà</b><span class="chip shallow" style="height: 20px; padding: 0 8px">Chủ nhóm</span><span class="hint" style="flex-grow: 1">08:10</span></div><p class="post-text">Tuần này ôn bảng băm. Bài mở tới Chủ nhật.</p><div class="attach"><span style="flex: 1 1 200px; min-width: 0; display: flex; flex-direction: column; gap: 2px"><span style="font-weight: 600; font-size: 15px">Bảng băm: va chạm và băm lại</span><span class="hint">12 câu, 20 phút, đóng 27/12</span></span><button class="btn secondary sm">Vào nhóm để làm</button></div></div></article></div><div><button class="btn quiet sm" style="padding: 0"><svg class="ic" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" style="width: 16px; height: 16px"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"></path><path d="M4 22v-7"></path></svg>Báo cáo nhóm</button></div></div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview": {"width": 360, "height": 700}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

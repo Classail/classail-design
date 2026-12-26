@@ -137,3 +137,6 @@ tbody tr:hover td { background: transparent }
 .ans .verdict.bad { color: #FFB8A6 }
 .ans.sm .verdict { top: 8px; right: 8px; height: 26px; padding: 0 9px; gap: 4px; font-size: 12px; white-space: nowrap }
 .ans[aria-disabled="true"] { cursor: default }
+
+/* Bộ hình khối phẳng trên Sân khấu (23/12/2026). */
+:root { --fl-a: #FFFFFF; --fl-b: #7FE0F5; --fl-c: #16506C; --fl-s: #2D7FA6; --fl-d: #FFD27A; --fl-e: #FF8F7A; --fl-g: #A8E87A; --fl-cw: #0B5471; --fl-on-a: #16506C }

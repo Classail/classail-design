@@ -1,5 +1,5 @@
 // Dựng trang xem design tĩnh từ bản chép canvas trong src/.
-// 1. Ghép thành phần dùng chung (MobileHeader, Sidebar) vào từng màn, bỏ bộ chạy của canvas, ghi dist/frames/<id>.html.
+// 1. Ghép thành phần dùng chung (MobileHeader, Sidebar, TopNav, NavDrawer) vào từng màn, bỏ bộ chạy của canvas, ghi dist/frames/<id>.html.
 // 2. Chụp ảnh thu nhỏ từng màn vào dist/thumbs/<id>.jpg.
 // 3. Ghi dist/data.json cho trang xem và chép trang xem (viewer/) vào dist/.
 import { chromium } from 'playwright';
@@ -12,7 +12,7 @@ import { pathToFileURL } from 'node:url';
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const SRC = path.join(ROOT, 'src/project');
 const DIST = path.join(ROOT, 'dist');
-const COMPONENTS = ['MobileHeader', 'Sidebar'];
+const COMPONENTS = ['MobileHeader', 'Sidebar', 'TopNav', 'NavDrawer'];
 const THUMB_MAX_W = 720;
 const only = process.argv.slice(2); // dựng thử vài màn: node scripts/build.mjs G01 S14-mobile
 
@@ -150,16 +150,45 @@ await page.close();
 // Ảnh thu nhỏ: chiều rộng tối đa THUMB_MAX_W, giữ đúng kích thước bảng trên canvas.
 const shots = [...Object.values(frames)];
 let done = 0;
-const worker = async () => {
-  while (shots.length) {
-    const { id, b } = shots.shift();
-    const scale = Math.min(1, THUMB_MAX_W / b.w);
-    const c = await browser.newContext({ viewport: { width: b.w, height: b.h }, deviceScaleFactor: scale });
+// Font Google chỉ tải một lần rồi dùng lại cho mọi màn, để mạng chập chờn không làm hỏng lần dựng.
+const fontCache = new Map();
+const getFont = (url, headers) => {
+  if (!fontCache.has(url)) {
+    const load = async (left) => {
+      try {
+        const res = await fetch(url, { headers: { 'user-agent': headers['user-agent'] }, signal: AbortSignal.timeout(15000) });
+        if (!res.ok) throw new Error(`${res.status} ${url}`);
+        return { status: 200, contentType: res.headers.get('content-type') ?? undefined, headers: { 'access-control-allow-origin': '*' }, body: Buffer.from(await res.arrayBuffer()) };
+      } catch (err) {
+        if (left > 0) return load(left - 1);
+        throw err;
+      }
+    };
+    fontCache.set(url, load(3));
+  }
+  return fontCache.get(url);
+};
+const shoot = async ({ id, b }) => {
+  const scale = Math.min(1, THUMB_MAX_W / b.w);
+  const c = await browser.newContext({ viewport: { width: b.w, height: b.h }, deviceScaleFactor: scale });
+  try {
+    let fontError;
+    await c.route(/^https:\/\/fonts\.(googleapis|gstatic)\.com\//, async (route) => {
+      try { await route.fulfill(await getFont(route.request().url(), route.request().headers())); } catch (err) { fontError = err; await route.abort().catch(() => {}); }
+    });
     const p = await c.newPage();
     await p.goto(pathToFileURL(path.join(DIST, 'frames', `${id}.html`)).href, { waitUntil: 'load' });
     await p.evaluate(() => document.fonts.ready);
+    if (fontError) throw fontError;
     await p.screenshot({ path: path.join(DIST, 'thumbs', `${id}.jpg`), type: 'jpeg', quality: 82, clip: { x: 0, y: 0, width: b.w, height: b.h } });
+  } finally {
     await c.close();
+  }
+};
+const worker = async () => {
+  while (shots.length) {
+    const shot = shots.shift();
+    try { await shoot(shot); } catch (err) { console.warn(`  chụp lại ${shot.id}: ${err.message.split('\n')[0]}`); await shoot(shot); }
     done++;
     if (done % 25 === 0) console.log(`  đã chụp ${done}/${ids.length}`);
   }

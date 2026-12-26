@@ -44,6 +44,30 @@
   {
    "id": "quan-tri-to-chuc-mobile",
    "name": "Mobile · Quản trị tổ chức"
+  },
+  {
+   "id": "goi-lms",
+   "name": "Web · Gói và LMS"
+  },
+  {
+   "id": "goi-lms-mobile",
+   "name": "Mobile · Gói và LMS"
+  },
+  {
+   "id": "mot-giao-dien",
+   "name": "Web · Một giao diện"
+  },
+  {
+   "id": "mot-giao-dien-mobile",
+   "name": "Mobile · Một giao diện"
+  },
+  {
+   "id": "nhom",
+   "name": "Web · Nhóm"
+  },
+  {
+   "id": "nhom-mobile",
+   "name": "Mobile · Nhóm"
   }
  ],
  "boards": {
@@ -2694,6 +2718,798 @@
    "w": 1280,
    "x": 2720,
    "y": 12250
+  },
+  "GP01.dc.html": {
+   "expand": "fill",
+   "h": 900,
+   "page": "goi-lms",
+   "title": "GP-01 Trang Quiz, thanh bên có Lớp / gói Miễn phí",
+   "w": 1280,
+   "x": 0,
+   "y": 0
+  },
+  "GP02.dc.html": {
+   "expand": "fill",
+   "h": 800,
+   "page": "goi-lms",
+   "title": "GP-02 Lớp / tôi quản lý, gói Miễn phí",
+   "w": 1280,
+   "x": 1360,
+   "y": 0
+  },
+  "GP03.dc.html": {
+   "expand": "fill",
+   "h": 800,
+   "page": "goi-lms",
+   "title": "GP-03 Lớp / tôi học",
+   "w": 1280,
+   "x": 2720,
+   "y": 0
+  },
+  "GP04.dc.html": {
+   "expand": "fill",
+   "h": 900,
+   "page": "goi-lms",
+   "title": "GP-04 Tạo lớp hoặc nhóm",
+   "w": 1280,
+   "x": 4080,
+   "y": 0
+  },
+  "GP05.dc.html": {
+   "expand": "fill",
+   "h": 1186,
+   "page": "goi-lms",
+   "title": "GP-05 Trang lớp / gói Miễn phí",
+   "w": 1280,
+   "x": 0,
+   "y": 1020
+  },
+  "GP06.dc.html": {
+   "expand": "fill",
+   "h": 900,
+   "page": "goi-lms",
+   "title": "GP-06 Trang lớp / gói Cá nhân Pro",
+   "w": 1280,
+   "x": 1360,
+   "y": 1020
+  },
+  "GP07.dc.html": {
+   "expand": "fill",
+   "h": 900,
+   "page": "goi-lms",
+   "title": "GP-07 Giới thiệu gói / bấm Bảng điểm ở gói Miễn phí",
+   "w": 1280,
+   "x": 2720,
+   "y": 1020
+  },
+  "GP08.dc.html": {
+   "expand": "fill",
+   "h": 900,
+   "page": "goi-lms",
+   "title": "GP-08 Chạm hạn mức / tạo lớp thứ 4",
+   "w": 1280,
+   "x": 4080,
+   "y": 1020
+  },
+  "GP09.dc.html": {
+   "expand": "fill",
+   "h": 800,
+   "page": "goi-lms",
+   "title": "GP-09 Chạm hạn mức / nhóm đủ người học",
+   "w": 1280,
+   "x": 0,
+   "y": 2326
+  },
+  "GP10.dc.html": {
+   "expand": "fill",
+   "h": 920,
+   "page": "goi-lms",
+   "title": "GP-10 Cài đặt, Gói / Miễn phí",
+   "w": 1280,
+   "x": 1360,
+   "y": 2326
+  },
+  "GP11.dc.html": {
+   "expand": "fill",
+   "h": 900,
+   "page": "goi-lms",
+   "title": "GP-11 Cài đặt, Gói / Pro sắp hết hạn",
+   "w": 1280,
+   "x": 2720,
+   "y": 2326
+  },
+  "GP12.dc.html": {
+   "expand": "fill",
+   "h": 900,
+   "page": "goi-lms",
+   "title": "GP-12 Cài đặt, Gói / Pro đã hết hạn",
+   "w": 1280,
+   "x": 4080,
+   "y": 2326
+  },
+  "GP13.dc.html": {
+   "expand": "fill",
+   "h": 800,
+   "page": "goi-lms",
+   "title": "GP-13 Lớp / nhắc gói sắp hết hạn",
+   "w": 1280,
+   "x": 0,
+   "y": 3366
+  },
+  "GP14.dc.html": {
+   "expand": "fill",
+   "h": 960,
+   "page": "goi-lms",
+   "title": "GP-14 Trang lớp / gói đã hết hạn",
+   "w": 1280,
+   "x": 1360,
+   "y": 3366
+  },
+  "GP15.dc.html": {
+   "expand": "fill",
+   "h": 900,
+   "page": "goi-lms",
+   "title": "GP-15 Cài đặt, Tích hợp LMS / gói Miễn phí",
+   "w": 1280,
+   "x": 2720,
+   "y": 3366
+  },
+  "GP16.dc.html": {
+   "expand": "fill",
+   "h": 900,
+   "page": "goi-lms",
+   "title": "GP-16 Cài đặt, Tích hợp LMS / danh sách",
+   "w": 1280,
+   "x": 4080,
+   "y": 3366
+  },
+  "GP17.dc.html": {
+   "expand": "fill",
+   "h": 1310,
+   "page": "goi-lms",
+   "title": "GP-17 Cài đặt, Tích hợp LMS / thêm LMS kèm hướng dẫn",
+   "w": 1280,
+   "x": 0,
+   "y": 4446
+  },
+  "GP18.dc.html": {
+   "expand": "fill",
+   "h": 1350,
+   "page": "goi-lms",
+   "title": "GP-18 Cài đặt, Tích hợp LMS / thêm LMS, giá trị sai",
+   "w": 1280,
+   "x": 1360,
+   "y": 4446
+  },
+  "GP19.dc.html": {
+   "expand": "fill",
+   "h": 800,
+   "page": "goi-lms",
+   "title": "GP-19 Mở từ LMS / cần đăng nhập",
+   "w": 1280,
+   "x": 2720,
+   "y": 4446
+  },
+  "GP20.dc.html": {
+   "expand": "fill",
+   "h": 800,
+   "page": "goi-lms",
+   "title": "GP-20 Mở từ LMS / xác nhận nối tài khoản lần đầu",
+   "w": 1280,
+   "x": 4080,
+   "y": 4446
+  },
+  "GP21.dc.html": {
+   "expand": "fill",
+   "h": 800,
+   "page": "goi-lms",
+   "title": "GP-21 Mở từ LMS / sai tài khoản",
+   "w": 1280,
+   "x": 0,
+   "y": 5916
+  },
+  "GP02-mobile.dc.html": {
+   "expand": "fill",
+   "h": 780,
+   "page": "goi-lms-mobile",
+   "title": "GP-02 Lớp / tôi quản lý, gói Miễn phí",
+   "w": 360,
+   "x": 0,
+   "y": 0
+  },
+  "GP03-mobile.dc.html": {
+   "expand": "fill",
+   "h": 780,
+   "page": "goi-lms-mobile",
+   "title": "GP-03 Lớp / tôi học",
+   "w": 360,
+   "x": 440,
+   "y": 0
+  },
+  "GP04-mobile.dc.html": {
+   "expand": "fill",
+   "h": 780,
+   "page": "goi-lms-mobile",
+   "title": "GP-04 Tạo lớp hoặc nhóm",
+   "w": 360,
+   "x": 880,
+   "y": 0
+  },
+  "GP05-mobile.dc.html": {
+   "expand": "fill",
+   "h": 1570,
+   "page": "goi-lms-mobile",
+   "title": "GP-05 Trang lớp / gói Miễn phí",
+   "w": 360,
+   "x": 1320,
+   "y": 0
+  },
+  "GP06-mobile.dc.html": {
+   "expand": "fill",
+   "h": 1286,
+   "page": "goi-lms-mobile",
+   "title": "GP-06 Trang lớp / gói Cá nhân Pro",
+   "w": 360,
+   "x": 1760,
+   "y": 0
+  },
+  "GP07-mobile.dc.html": {
+   "expand": "fill",
+   "h": 780,
+   "page": "goi-lms-mobile",
+   "title": "GP-07 Giới thiệu gói / bấm Bảng điểm ở gói Miễn phí",
+   "w": 360,
+   "x": 2200,
+   "y": 0
+  },
+  "GP08-mobile.dc.html": {
+   "expand": "fill",
+   "h": 780,
+   "page": "goi-lms-mobile",
+   "title": "GP-08 Chạm hạn mức / tạo lớp thứ 4",
+   "w": 360,
+   "x": 2640,
+   "y": 0
+  },
+  "GP09-mobile.dc.html": {
+   "expand": "fill",
+   "h": 850,
+   "page": "goi-lms-mobile",
+   "title": "GP-09 Chạm hạn mức / nhóm đủ người học",
+   "w": 360,
+   "x": 0,
+   "y": 1690
+  },
+  "GP10-mobile.dc.html": {
+   "expand": "fill",
+   "h": 985,
+   "page": "goi-lms-mobile",
+   "title": "GP-10 Cài đặt, Gói / Miễn phí",
+   "w": 360,
+   "x": 440,
+   "y": 1690
+  },
+  "GP11-mobile.dc.html": {
+   "expand": "fill",
+   "h": 800,
+   "page": "goi-lms-mobile",
+   "title": "GP-11 Cài đặt, Gói / Pro sắp hết hạn",
+   "w": 360,
+   "x": 880,
+   "y": 1690
+  },
+  "GP12-mobile.dc.html": {
+   "expand": "fill",
+   "h": 882,
+   "page": "goi-lms-mobile",
+   "title": "GP-12 Cài đặt, Gói / Pro đã hết hạn",
+   "w": 360,
+   "x": 1320,
+   "y": 1690
+  },
+  "GP13-mobile.dc.html": {
+   "expand": "fill",
+   "h": 920,
+   "page": "goi-lms-mobile",
+   "title": "GP-13 Lớp / nhắc gói sắp hết hạn",
+   "w": 360,
+   "x": 1760,
+   "y": 1690
+  },
+  "GP14-mobile.dc.html": {
+   "expand": "fill",
+   "h": 1425,
+   "page": "goi-lms-mobile",
+   "title": "GP-14 Trang lớp / gói đã hết hạn",
+   "w": 360,
+   "x": 2200,
+   "y": 1690
+  },
+  "GP15-mobile.dc.html": {
+   "expand": "fill",
+   "h": 780,
+   "page": "goi-lms-mobile",
+   "title": "GP-15 Cài đặt, Tích hợp LMS / gói Miễn phí",
+   "w": 360,
+   "x": 2640,
+   "y": 1690
+  },
+  "GP16-mobile.dc.html": {
+   "expand": "fill",
+   "h": 783,
+   "page": "goi-lms-mobile",
+   "title": "GP-16 Cài đặt, Tích hợp LMS / danh sách",
+   "w": 360,
+   "x": 0,
+   "y": 3235
+  },
+  "GP17-mobile.dc.html": {
+   "expand": "fill",
+   "h": 1637,
+   "page": "goi-lms-mobile",
+   "title": "GP-17 Cài đặt, Tích hợp LMS / thêm LMS kèm hướng dẫn",
+   "w": 360,
+   "x": 440,
+   "y": 3235
+  },
+  "GP18-mobile.dc.html": {
+   "expand": "fill",
+   "h": 1706,
+   "page": "goi-lms-mobile",
+   "title": "GP-18 Cài đặt, Tích hợp LMS / thêm LMS, giá trị sai",
+   "w": 360,
+   "x": 880,
+   "y": 3235
+  },
+  "GP19-mobile.dc.html": {
+   "expand": "fill",
+   "h": 780,
+   "page": "goi-lms-mobile",
+   "title": "GP-19 Mở từ LMS / cần đăng nhập",
+   "w": 360,
+   "x": 1320,
+   "y": 3235
+  },
+  "GP20-mobile.dc.html": {
+   "expand": "fill",
+   "h": 780,
+   "page": "goi-lms-mobile",
+   "title": "GP-20 Mở từ LMS / xác nhận nối tài khoản lần đầu",
+   "w": 360,
+   "x": 1760,
+   "y": 3235
+  },
+  "GP21-mobile.dc.html": {
+   "expand": "fill",
+   "h": 780,
+   "page": "goi-lms-mobile",
+   "title": "GP-21 Mở từ LMS / sai tài khoản",
+   "w": 360,
+   "x": 2200,
+   "y": 3235
+  },
+  "GP01-mobile.dc.html": {
+   "expand": "fill",
+   "h": 780,
+   "page": "goi-lms-mobile",
+   "title": "GP-01 Menu có Lớp / gói Miễn phí",
+   "w": 360,
+   "x": 2640,
+   "y": 3235
+  },
+  "MG12.dc.html": {
+   "expand": "fill",
+   "h": 860,
+   "page": "mot-giao-dien",
+   "title": "MG-12 Bước 1 trước demo / hai tab và nút Vào làm việc",
+   "w": 1280,
+   "x": 0,
+   "y": 140
+  },
+  "MG03.dc.html": {
+   "expand": "fill",
+   "h": 905,
+   "page": "mot-giao-dien",
+   "title": "MG-03 Trang chủ / khách",
+   "w": 1280,
+   "x": 1360,
+   "y": 140
+  },
+  "MG01.dc.html": {
+   "expand": "fill",
+   "h": 1080,
+   "page": "mot-giao-dien",
+   "title": "MG-01 Trang chủ / đã đăng nhập",
+   "w": 1280,
+   "x": 0,
+   "y": 1285
+  },
+  "MG02.dc.html": {
+   "expand": "fill",
+   "h": 1050,
+   "page": "mot-giao-dien",
+   "title": "MG-02 Trang chủ / tài khoản mới",
+   "w": 1280,
+   "x": 1360,
+   "y": 1285
+  },
+  "MG04.dc.html": {
+   "expand": "fill",
+   "h": 741,
+   "page": "mot-giao-dien",
+   "title": "MG-04 Trang chủ / menu tài khoản đang mở",
+   "w": 1280,
+   "x": 2720,
+   "y": 1285
+  },
+  "MG05.dc.html": {
+   "expand": "fill",
+   "h": 830,
+   "page": "mot-giao-dien",
+   "title": "MG-05 Cộng đồng",
+   "w": 1280,
+   "x": 4080,
+   "y": 1285
+  },
+  "MG06.dc.html": {
+   "expand": "fill",
+   "h": 800,
+   "page": "mot-giao-dien",
+   "title": "MG-06 Lớp học / lớp bạn dạy và lớp bạn học",
+   "w": 1280,
+   "x": 0,
+   "y": 2605
+  },
+  "MG07.dc.html": {
+   "expand": "fill",
+   "h": 1291,
+   "page": "mot-giao-dien",
+   "title": "MG-07 Trang lớp bạn dạy",
+   "w": 1280,
+   "x": 1360,
+   "y": 2605
+  },
+  "MG08.dc.html": {
+   "expand": "fill",
+   "h": 716,
+   "page": "mot-giao-dien",
+   "title": "MG-08 Trang lớp bạn học / bài và điểm",
+   "w": 1280,
+   "x": 2720,
+   "y": 2605
+  },
+  "MG09.dc.html": {
+   "expand": "fill",
+   "h": 620,
+   "page": "mot-giao-dien",
+   "title": "MG-09 Quiz của tôi",
+   "w": 1280,
+   "x": 0,
+   "y": 4136
+  },
+  "MG10.dc.html": {
+   "expand": "fill",
+   "h": 560,
+   "page": "mot-giao-dien",
+   "title": "MG-10 Hoạt động / tôi tổ chức",
+   "w": 1280,
+   "x": 1360,
+   "y": 4136
+  },
+  "MG11.dc.html": {
+   "expand": "fill",
+   "h": 610,
+   "page": "mot-giao-dien",
+   "title": "MG-11 Hoạt động / tôi tham gia",
+   "w": 1280,
+   "x": 2720,
+   "y": 4136
+  },
+  "MG01-mobile.dc.html": {
+   "expand": "fill",
+   "h": 811,
+   "page": "mot-giao-dien-mobile",
+   "title": "MG-01 Trang chủ / đã đăng nhập",
+   "w": 360,
+   "x": 0,
+   "y": 140
+  },
+  "MG04-mobile.dc.html": {
+   "expand": "fill",
+   "h": 780,
+   "page": "mot-giao-dien-mobile",
+   "title": "MG-04 Menu ☰ năm mục",
+   "w": 360,
+   "x": 440,
+   "y": 140
+  },
+  "MG03-mobile.dc.html": {
+   "expand": "fill",
+   "h": 800,
+   "page": "mot-giao-dien-mobile",
+   "title": "MG-03 Trang chủ / khách",
+   "w": 360,
+   "x": 880,
+   "y": 140
+  },
+  "MG03-menu-mobile.dc.html": {
+   "expand": "fill",
+   "h": 780,
+   "page": "mot-giao-dien-mobile",
+   "title": "MG-03 Menu ☰ / khách",
+   "w": 360,
+   "x": 1320,
+   "y": 140
+  },
+  "MG05-mobile.dc.html": {
+   "expand": "fill",
+   "h": 930,
+   "page": "mot-giao-dien-mobile",
+   "title": "MG-05 Cộng đồng",
+   "w": 360,
+   "x": 1760,
+   "y": 140
+  },
+  "MG06-mobile.dc.html": {
+   "expand": "fill",
+   "h": 1097,
+   "page": "mot-giao-dien-mobile",
+   "title": "MG-06 Lớp học",
+   "w": 360,
+   "x": 2200,
+   "y": 140
+  },
+  "MG10-mobile.dc.html": {
+   "expand": "fill",
+   "h": 780,
+   "page": "mot-giao-dien-mobile",
+   "title": "MG-10 Hoạt động / tôi tổ chức",
+   "w": 360,
+   "x": 2640,
+   "y": 140
+  },
+  "NH01.dc.html": {
+   "expand": "fill",
+   "h": 1083,
+   "page": "nhom",
+   "title": "NH-01 Trang chủ / đã đăng nhập",
+   "w": 1280,
+   "x": 0,
+   "y": 140
+  },
+  "NH03.dc.html": {
+   "expand": "fill",
+   "h": 929,
+   "page": "nhom",
+   "title": "NH-03 Trang chủ / khách",
+   "w": 1280,
+   "x": 1360,
+   "y": 140
+  },
+  "NH02.dc.html": {
+   "expand": "fill",
+   "h": 786,
+   "page": "nhom",
+   "title": "NH-02 Cộng đồng / tìm nhóm",
+   "w": 1280,
+   "x": 2720,
+   "y": 140
+  },
+  "NH04.dc.html": {
+   "expand": "fill",
+   "h": 600,
+   "page": "nhom",
+   "title": "NH-04 Nhóm riêng tư / người ngoài",
+   "w": 1280,
+   "x": 0,
+   "y": 1463
+  },
+  "NH05.dc.html": {
+   "expand": "fill",
+   "h": 600,
+   "page": "nhom",
+   "title": "NH-05 Nhóm riêng tư / đã xin, chờ duyệt",
+   "w": 1280,
+   "x": 1360,
+   "y": 1463
+  },
+  "NH06.dc.html": {
+   "expand": "fill",
+   "h": 704,
+   "page": "nhom",
+   "title": "NH-06 Nhóm công khai / người ngoài",
+   "w": 1280,
+   "x": 2720,
+   "y": 1463
+  },
+  "NH07.dc.html": {
+   "expand": "fill",
+   "h": 608,
+   "page": "nhom",
+   "title": "NH-07 Nhóm / nhóm bạn quản lý và tham gia",
+   "w": 1280,
+   "x": 0,
+   "y": 2407
+  },
+  "NH08.dc.html": {
+   "expand": "fill",
+   "h": 1061,
+   "page": "nhom",
+   "title": "NH-08 Tạo nhóm",
+   "w": 1280,
+   "x": 1360,
+   "y": 2407
+  },
+  "NH09.dc.html": {
+   "expand": "fill",
+   "h": 851,
+   "page": "nhom",
+   "title": "NH-09 Trang nhóm / Chủ nhóm, Bảng tin",
+   "w": 1280,
+   "x": 0,
+   "y": 3708
+  },
+  "NH10.dc.html": {
+   "expand": "fill",
+   "h": 1133,
+   "page": "nhom",
+   "title": "NH-10 Trang nhóm / Chủ nhóm, Thành viên",
+   "w": 1280,
+   "x": 1360,
+   "y": 3708
+  },
+  "NH14.dc.html": {
+   "expand": "fill",
+   "h": 1024,
+   "page": "nhom",
+   "title": "NH-14 Trang nhóm / Chủ nhóm, Cài đặt",
+   "w": 1280,
+   "x": 2720,
+   "y": 3708
+  },
+  "NH11.dc.html": {
+   "expand": "fill",
+   "h": 676,
+   "page": "nhom",
+   "title": "NH-11 Trang nhóm / Admin, Bài tập",
+   "w": 1280,
+   "x": 0,
+   "y": 5081
+  },
+  "NH12.dc.html": {
+   "expand": "fill",
+   "h": 824,
+   "page": "nhom",
+   "title": "NH-12 Trang nhóm / Thành viên, Bảng tin",
+   "w": 1280,
+   "x": 0,
+   "y": 5997
+  },
+  "NH13.dc.html": {
+   "expand": "fill",
+   "h": 804,
+   "page": "nhom",
+   "title": "NH-13 Trang nhóm / Thành viên, Bài và điểm",
+   "w": 1280,
+   "x": 1360,
+   "y": 5997
+  },
+  "NH16.dc.html": {
+   "expand": "fill",
+   "h": 600,
+   "page": "nhom",
+   "title": "NH-16 Quiz / Của tôi",
+   "w": 1280,
+   "x": 0,
+   "y": 7061
+  },
+  "NH15.dc.html": {
+   "expand": "fill",
+   "h": 738,
+   "page": "nhom",
+   "title": "NH-15 Quiz / Thư viện quiz công khai",
+   "w": 1280,
+   "x": 1360,
+   "y": 7061
+  },
+  "NH01-mobile.dc.html": {
+   "expand": "fill",
+   "h": 746,
+   "page": "nhom-mobile",
+   "title": "NH-01 Trang chủ / đã đăng nhập",
+   "w": 360,
+   "x": 0,
+   "y": 140
+  },
+  "NH01-menu-mobile.dc.html": {
+   "expand": "fill",
+   "h": 780,
+   "page": "nhom-mobile",
+   "title": "NH-01 Menu ☰",
+   "w": 360,
+   "x": 440,
+   "y": 140
+  },
+  "NH02-mobile.dc.html": {
+   "expand": "fill",
+   "h": 1093,
+   "page": "nhom-mobile",
+   "title": "NH-02 Cộng đồng / tìm nhóm",
+   "w": 360,
+   "x": 880,
+   "y": 140
+  },
+  "NH06-mobile.dc.html": {
+   "expand": "fill",
+   "h": 700,
+   "page": "nhom-mobile",
+   "title": "NH-06 Nhóm công khai / người ngoài",
+   "w": 360,
+   "x": 1320,
+   "y": 140
+  },
+  "NH04-mobile.dc.html": {
+   "expand": "fill",
+   "h": 700,
+   "page": "nhom-mobile",
+   "title": "NH-04 Nhóm riêng tư / người ngoài",
+   "w": 360,
+   "x": 1760,
+   "y": 140
+  },
+  "NH07-mobile.dc.html": {
+   "expand": "fill",
+   "h": 762,
+   "page": "nhom-mobile",
+   "title": "NH-07 Nhóm",
+   "w": 360,
+   "x": 2200,
+   "y": 140
+  },
+  "NH08-mobile.dc.html": {
+   "expand": "fill",
+   "h": 1091,
+   "page": "nhom-mobile",
+   "title": "NH-08 Tạo nhóm",
+   "w": 360,
+   "x": 2640,
+   "y": 140
+  },
+  "NH09-mobile.dc.html": {
+   "expand": "fill",
+   "h": 732,
+   "page": "nhom-mobile",
+   "title": "NH-09 Trang nhóm / Chủ nhóm, Bảng tin",
+   "w": 360,
+   "x": 3080,
+   "y": 140
+  },
+  "NH10-mobile.dc.html": {
+   "expand": "fill",
+   "h": 957,
+   "page": "nhom-mobile",
+   "title": "NH-10 Trang nhóm / Chủ nhóm, Thành viên",
+   "w": 360,
+   "x": 3520,
+   "y": 140
+  },
+  "NH12-mobile.dc.html": {
+   "expand": "fill",
+   "h": 700,
+   "page": "nhom-mobile",
+   "title": "NH-12 Trang nhóm / Thành viên, Bảng tin",
+   "w": 360,
+   "x": 3960,
+   "y": 140
+  },
+  "NH13-mobile.dc.html": {
+   "expand": "fill",
+   "h": 728,
+   "page": "nhom-mobile",
+   "title": "NH-13 Trang nhóm / Thành viên, Bài và điểm",
+   "w": 360,
+   "x": 4400,
+   "y": 140
   }
  },
  "order": [
@@ -2995,7 +3811,95 @@
   "C07-mobile-org.dc.html",
   "T06-ans-img.dc.html",
   "G03-ans-img-desktop.dc.html",
-  "G03-ans-img.dc.html"
+  "G03-ans-img.dc.html",
+  "GP01.dc.html",
+  "GP02.dc.html",
+  "GP03.dc.html",
+  "GP04.dc.html",
+  "GP05.dc.html",
+  "GP06.dc.html",
+  "GP07.dc.html",
+  "GP08.dc.html",
+  "GP09.dc.html",
+  "GP10.dc.html",
+  "GP11.dc.html",
+  "GP12.dc.html",
+  "GP13.dc.html",
+  "GP14.dc.html",
+  "GP15.dc.html",
+  "GP16.dc.html",
+  "GP17.dc.html",
+  "GP18.dc.html",
+  "GP19.dc.html",
+  "GP20.dc.html",
+  "GP21.dc.html",
+  "GP02-mobile.dc.html",
+  "GP03-mobile.dc.html",
+  "GP04-mobile.dc.html",
+  "GP05-mobile.dc.html",
+  "GP06-mobile.dc.html",
+  "GP07-mobile.dc.html",
+  "GP08-mobile.dc.html",
+  "GP09-mobile.dc.html",
+  "GP10-mobile.dc.html",
+  "GP11-mobile.dc.html",
+  "GP12-mobile.dc.html",
+  "GP13-mobile.dc.html",
+  "GP14-mobile.dc.html",
+  "GP15-mobile.dc.html",
+  "GP16-mobile.dc.html",
+  "GP17-mobile.dc.html",
+  "GP18-mobile.dc.html",
+  "GP19-mobile.dc.html",
+  "GP20-mobile.dc.html",
+  "GP21-mobile.dc.html",
+  "GP01-mobile.dc.html",
+  "MG12.dc.html",
+  "MG03.dc.html",
+  "MG01.dc.html",
+  "MG02.dc.html",
+  "MG04.dc.html",
+  "MG05.dc.html",
+  "MG06.dc.html",
+  "MG07.dc.html",
+  "MG08.dc.html",
+  "MG09.dc.html",
+  "MG10.dc.html",
+  "MG11.dc.html",
+  "MG01-mobile.dc.html",
+  "MG04-mobile.dc.html",
+  "MG03-mobile.dc.html",
+  "MG03-menu-mobile.dc.html",
+  "MG05-mobile.dc.html",
+  "MG06-mobile.dc.html",
+  "MG10-mobile.dc.html",
+  "NH01.dc.html",
+  "NH03.dc.html",
+  "NH02.dc.html",
+  "NH04.dc.html",
+  "NH05.dc.html",
+  "NH06.dc.html",
+  "NH07.dc.html",
+  "NH08.dc.html",
+  "NH09.dc.html",
+  "NH10.dc.html",
+  "NH14.dc.html",
+  "NH11.dc.html",
+  "NH12.dc.html",
+  "NH13.dc.html",
+  "NH16.dc.html",
+  "NH15.dc.html",
+  "NH01-mobile.dc.html",
+  "NH01-menu-mobile.dc.html",
+  "NH02-mobile.dc.html",
+  "NH06-mobile.dc.html",
+  "NH04-mobile.dc.html",
+  "NH07-mobile.dc.html",
+  "NH08-mobile.dc.html",
+  "NH09-mobile.dc.html",
+  "NH10-mobile.dc.html",
+  "NH12-mobile.dc.html",
+  "NH13-mobile.dc.html"
  ],
  "notes": {
   "lane15": {
@@ -3474,6 +4378,141 @@
    "fill": "blue",
    "size": "s",
    "text": "Tự chơi · chốt 21/12\n• Màn câu hỏi dùng khung G-03 Phòng Live: nền sân khấu, câu hỏi phần trên, lưới 2×2 cao 40% màn.\n• Không tính giờ: thanh trên cùng là tiến độ câu (3/12), chip bên phải đếm số câu đúng.\n• Chạm là chấm ngay, không có nút Gửi. Ô đúng có nhãn ✓ Đúng, ô đã chọn sai có ✗ Bạn chọn, các ô còn lại mờ đi.\n• Chân trang: kết quả bằng chữ + nút Câu tiếp.\n• Màn Bắt đầu, Hoàn thành giữ như P-02 cũ.\n• Điện thoại: P02-mobile-play, P02-mobile ở trang Mobile · Chung."
+  },
+  "lane-mg-b1": {
+   "kind": "title1",
+   "maxW": 5360,
+   "page": "mot-giao-dien",
+   "text": "Bước 1, trước demo 26/12: bỏ hai nút Giảng viên và Người học",
+   "w": 240,
+   "x": 0,
+   "y": 30
+  },
+  "lane-mg-home": {
+   "kind": "title1",
+   "maxW": 5360,
+   "page": "mot-giao-dien",
+   "text": "Bước 2: Trang chủ và Cộng đồng",
+   "w": 240,
+   "x": 0,
+   "y": 1175
+  },
+  "lane-mg-lop": {
+   "kind": "title1",
+   "maxW": 5360,
+   "page": "mot-giao-dien",
+   "text": "Bước 2: Lớp học",
+   "w": 240,
+   "x": 0,
+   "y": 2495
+  },
+  "lane-mg-hd": {
+   "kind": "title1",
+   "maxW": 5360,
+   "page": "mot-giao-dien",
+   "text": "Bước 3: Quiz của tôi và Hoạt động",
+   "w": 240,
+   "x": 0,
+   "y": 4026
+  },
+  "lane-mg-mobile": {
+   "kind": "title1",
+   "maxW": 3000,
+   "page": "mot-giao-dien-mobile",
+   "text": "Điện thoại: năm mục nằm trong menu ☰",
+   "w": 240,
+   "x": 0,
+   "y": 30
+  },
+  "sticky-mg-rules": {
+   "page": "mot-giao-dien",
+   "x": 2800,
+   "y": 140,
+   "w": 480,
+   "fill": "blue",
+   "size": "s",
+   "text": "Một giao diện · chờ duyệt 24/12\n• Mỗi tài khoản thường có một giao diện, chuyển trang bằng tab trên đầu trang. Không còn thanh bên và menu Sang Giảng viên, Sang Người học.\n• Khách chỉ thấy Trang chủ và Cộng đồng.\n• Lớp học gồm lớp bạn dạy và lớp bạn học. Điểm nằm trong trang từng lớp.\n• Hoạt động gồm Tôi tổ chức (Hoạt động cũ) và Tôi tham gia (Lịch sử cũ).\n• Ảnh đại diện không còn màu và biểu tượng vai trò.\n• Phòng live, màn làm bài và màn chiếu giữ khung riêng, không có tab.\n• Quản trị tổ chức giữ khu riêng.\n• Component dùng chung: TopNav, NavDrawer."
+  },
+  "lane-nh-home": {
+   "kind": "title1",
+   "maxW": 4000,
+   "page": "nhom",
+   "text": "Trang chủ và Cộng đồng",
+   "w": 240,
+   "x": 0,
+   "y": 30
+  },
+  "lane-nh-ngoai": {
+   "kind": "title1",
+   "maxW": 4000,
+   "page": "nhom",
+   "text": "Người ngoài xem nhóm: Riêng tư và Công khai",
+   "w": 240,
+   "x": 0,
+   "y": 1353
+  },
+  "lane-nh-tao": {
+   "kind": "title1",
+   "maxW": 4000,
+   "page": "nhom",
+   "text": "Nhóm của bạn và tạo nhóm",
+   "w": 240,
+   "x": 0,
+   "y": 2297
+  },
+  "lane-nh-chu": {
+   "kind": "title1",
+   "maxW": 4000,
+   "page": "nhom",
+   "text": "Trang nhóm, bạn là Chủ nhóm",
+   "w": 240,
+   "x": 0,
+   "y": 3598
+  },
+  "lane-nh-admin": {
+   "kind": "title1",
+   "maxW": 4000,
+   "page": "nhom",
+   "text": "Trang nhóm, bạn là Admin",
+   "w": 240,
+   "x": 0,
+   "y": 4971
+  },
+  "lane-nh-tv": {
+   "kind": "title1",
+   "maxW": 4000,
+   "page": "nhom",
+   "text": "Trang nhóm, bạn là Thành viên",
+   "w": 240,
+   "x": 0,
+   "y": 5887
+  },
+  "lane-nh-quiz": {
+   "kind": "title1",
+   "maxW": 4000,
+   "page": "nhom",
+   "text": "Quiz: Của tôi và Thư viện",
+   "w": 240,
+   "x": 0,
+   "y": 6951
+  },
+  "lane-nh-mobile": {
+   "kind": "title1",
+   "maxW": 3000,
+   "page": "nhom-mobile",
+   "text": "Điện thoại: các màn Nhóm chính",
+   "w": 240,
+   "x": 0,
+   "y": 30
+  },
+  "sticky-nh-rules": {
+   "page": "nhom",
+   "x": 4080,
+   "y": 140,
+   "w": 480,
+   "fill": "blue",
+   "size": "s",
+   "text": "Nhóm · chờ duyệt 25/12\n• Mỗi nhóm có Chủ nhóm, Admin, Thành viên. Một trang nhóm cho mọi vai trò, tab và nút hiện theo vai trò.\n• Loại nhóm chọn lúc tạo, không đổi được. Hiện chỉ mở Lớp học.\n• Công khai: Tham gia là vào ngay. Riêng tư: xin vào và chờ duyệt, người ngoài chỉ thấy tên, mô tả, chủ nhóm, số thành viên.\n• Có mã hoặc link thì vào ngay ở cả hai loại.\n• Bảng tin chỉ Chủ nhóm và Admin viết, không có bình luận.\n• Tính năng Pro tính theo gói của Chủ nhóm.\n• Cộng đồng hiện nhóm. Quiz công khai nằm ở Quiz, mục Thư viện.\n• Duyệt xong thì thay MG-01, MG-03, MG-05 đến MG-09.\n• Component dùng chung: TopNav và NavDrawer có thêm thuộc tính bo=\"nhom\".\n• Đầu trang trải sát hai lề màn, lề 40px; nội dung trang vẫn tối đa 1280px căn giữa. Tên người dùng hiện cạnh ảnh đại diện (chốt 26/12)."
   }
  },
  "noteOrder": [
@@ -3527,6 +4566,21 @@
   "ans-2x2",
   "ans-2x2-m",
   "lane-p02-live",
-  "sticky-p02-live"
+  "sticky-p02-live",
+  "lane-mg-b1",
+  "lane-mg-home",
+  "lane-mg-lop",
+  "lane-mg-hd",
+  "lane-mg-mobile",
+  "sticky-mg-rules",
+  "lane-nh-home",
+  "lane-nh-ngoai",
+  "lane-nh-tao",
+  "lane-nh-chu",
+  "lane-nh-admin",
+  "lane-nh-tv",
+  "lane-nh-quiz",
+  "lane-nh-mobile",
+  "sticky-nh-rules"
  ]
 }

@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>MG-06 Lớp học</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="./aquora.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;family=Bricolage+Grotesque:opsz,wght@12..96,500..800&amp;display=swap">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div class="mobile" style="position: relative; width: 360px; font-family: 'Be Vietnam Pro', system-ui, sans-serif; color: var(--ink); background: var(--bg); min-height: 100vh; display: flex; flex-direction: column">
+  <div class="mhead-slot"><dc-import name="MobileHeader" heading="Lớp học" role="none" right="notif" menu="{{ true }}" hint-size="360px,52px"></dc-import></div>
+  <div style="flex-grow: 1; padding: 16px; display: flex; flex-direction: column; gap: 20px"><div style="display: flex; flex-direction: column; gap: 14px"><button class="btn primary"><svg class="ic" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" style="width: 18px; height: 18px"><path d="M5 12h14"></path><path d="M12 5v14"></path></svg>Tạo lớp hoặc nhóm</button><button class="btn secondary"><svg class="ic" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" style="width: 18px; height: 18px"><path d="m15.5 7.5 2.3 2.3a1 1 0 0 0 1.4 0l2.1-2.1a1 1 0 0 0 0-1.4L19 4"></path><path d="m21 2-9.6 9.6"></path><circle cx="7.5" cy="15.5" r="5.5"></circle></svg>Vào lớp bằng mã</button><button class="btn ghost"><svg class="ic" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" style="width: 18px; height: 18px"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20"></path></svg>Môn học <span class="chip foam" style="height: 22px; padding: 0 8px; font-weight: 600">Pro</span></button></div><section style="display: flex; flex-direction: column; gap: 14px"><div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 16px; flex-direction: column"><h2 style="flex-grow: 1">Lớp bạn dạy</h2><span style="display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 14px; color: var(--text-muted)"><span>Gói Miễn phí</span><span><b class="num" style="color: var(--ink); font-weight: 600">2/3</b> lớp</span><span><b class="num" style="color: var(--ink); font-weight: 600">34/50</b> người học</span><a href="#" style="color: var(--primary); font-weight: 500">Xem gói</a></span></div><div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 16px"><a href="#" class="card qcard" style="text-decoration: none; color: inherit"><h3 style="font-size: 17px">CSC10001 · Ôn giữa kỳ</h3><span><span class="chip line">Nhóm học</span></span><span class="hint">18 người học, 3 bài đã giao</span><span class="hint">Mã tham gia <b class="num" style="color: var(--ink); letter-spacing: .08em">T6WX3N</b></span></a><a href="#" class="card qcard" style="text-decoration: none; color: inherit"><h3 style="font-size: 17px">Câu lạc bộ Thuật toán</h3><span><span class="chip line">Nhóm học</span></span><span class="hint">16 người học, 1 bài đã giao</span><span class="hint">Mã tham gia <b class="num" style="color: var(--ink); letter-spacing: .08em">H2PK9R</b></span></a></div></section><section style="display: flex; flex-direction: column; gap: 14px"><h2>Lớp bạn học</h2><div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 16px"><a href="#" class="card qcard" style="text-decoration: none; color: inherit"><h3 style="font-size: 17px">CSC10004 · Nhóm 2</h3><span><span class="chip line">Lớp học</span></span><span class="hint">Nguyễn Thu Hà dạy, 30 người học</span><span style="font-size: 14px; color: var(--primary); font-weight: 600">2 bài cần làm</span></a><a href="#" class="card qcard" style="text-decoration: none; color: inherit"><h3 style="font-size: 17px">CSC10003 · Nhóm 1</h3><span><span class="chip line">Lớp học</span></span><span class="hint">Lê Quốc Bảo dạy, 42 người học</span><span class="hint">Không có bài mới</span></a></div></section></div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview": {"width": 360, "height": 1097}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

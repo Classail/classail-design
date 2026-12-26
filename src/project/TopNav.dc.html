@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Đầu trang có tab (dùng chung)</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="./aquora.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;family=Bricolage+Grotesque:opsz,wght@12..96,500..800&amp;display=swap">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<header class="topnav"><div class="topnav-in">
+  <a href="#" aria-label="Classail, về Trang chủ" class="topnav-logo"><span class="lockup" style="font-size: 21px"><svg class="logo" viewBox="0 0 64 64" aria-hidden="true"><rect class="logo-tile" x="0" y="0" width="64" height="64" rx="15"></rect><rect class="logo-edge" x="0.75" y="0.75" width="62.5" height="62.5" rx="14.25"></rect><g><path class="logo-sail" d="M20 23V10A28 28 0 0 1 33 13.2V23Z"></path><path class="logo-sail-shade" d="M35 23V14.36A28 28 0 0 1 43.64 23Z"></path><path class="logo-sail-shade" d="M20 25H33V38H20Z"></path><path class="logo-sail" d="M35 38V25H44.8A28 28 0 0 1 48 38Z"></path><polygon class="logo-hull" points="11,42 53,42 45,52 19,52"></polygon></g></svg><span class="wordmark">Classa<span style="position: relative">ı<span aria-hidden="true" style="position: absolute; left: .075em; top: .2105em; width: .1875em; height: .1875em; background: currentColor; border-top-right-radius: 100%"></span></span>l</span></span></a>
+  <nav class="topnav-tabs" aria-label="Điều hướng chính"><a href="#" class="{{ c.trangchu }}" aria-current="{{ a.trangchu }}">Trang chủ</a><a href="#" class="{{ c.congdong }}" aria-current="{{ a.congdong }}">Cộng đồng</a><sc-if value="{{ full }}" hint-placeholder-val="{{ true }}"><a href="#" class="{{ c.lophoc }}" aria-current="{{ a.lophoc }}">{{ l.lophoc }}</a><a href="#" class="{{ c.quiz }}" aria-current="{{ a.quiz }}">{{ l.quiz }}</a><a href="#" class="{{ c.hoatdong }}" aria-current="{{ a.hoatdong }}">Hoạt động</a></sc-if></nav>
+  <div class="topnav-end">
+    <sc-if value="{{ isGuest }}" hint-placeholder-val="{{ false }}"><a href="#" class="btn ghost sm">Đăng nhập</a><a href="#" class="btn secondary sm">Đăng ký</a></sc-if>
+    <sc-if value="{{ isStep1 }}" hint-placeholder-val="{{ false }}"><a href="#" class="btn secondary sm">Vào làm việc<svg class="ic" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" style="width: 16px; height: 16px"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></sc-if>
+    <sc-if value="{{ signedIn }}" hint-placeholder-val="{{ true }}"><button class="btn quiet topnav-bell" aria-label="Thông báo, 2 mới"><svg class="ic" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" style="width: 20px; height: 20px"><path d="M10.268 21a2 2 0 0 0 3.464 0"></path><path d="M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326"></path></svg><span class="mdot">2</span></button><button class="topnav-me" aria-label="Tài khoản: Trần Minh Anh" aria-haspopup="menu" aria-expanded="{{ expanded }}"><span class="avatar">MA</span><span class="topnav-name">Trần Minh Anh</span><svg class="ic" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" style="width: 16px; height: 16px"><path d="m6 9 6 6 6-6"></path></svg></button></sc-if>
+    <sc-if value="{{ menu }}" hint-placeholder-val="{{ false }}"><div class="menu topnav-menu" role="menu" aria-label="Tài khoản"><div class="topnav-who"><span style="font-weight: 600">Trần Minh Anh</span><span class="hint">anh.tm@hcmus.edu.vn</span></div><a href="#"><svg class="ic" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" style="width: 18px; height: 18px"><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"></path><circle cx="12" cy="12" r="3"></circle></svg>Cài đặt</a><a href="#"><svg class="ic" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" style="width: 18px; height: 18px"><circle cx="12" cy="12" r="10"></circle><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path><path d="M12 17h.01"></path></svg>Trợ giúp</a><hr><a href="#"><svg class="ic" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" style="width: 18px; height: 18px"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"></path><path d="m16 17 5-5-5-5"></path><path d="M21 12H9"></path></svg>Đăng xuất</a></div></sc-if>
+  </div>
+</div></header>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"bo": {"editor": "enum", "options": ["cu", "nhom"], "default": "nhom"}, "active": {"editor": "enum", "options": ["Trang chủ", "Cộng đồng", "Lớp học", "Quiz của tôi", "Hoạt động", "Nhóm", "Quiz"], "default": "Trang chủ"}, "kind": {"editor": "enum", "options": ["user", "guest", "step1"], "default": "user"}, "menu": {"editor": "boolean", "default": false}, "$preview": {"width": 1920, "height": 69}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const active = this.props.active ?? 'Trang chủ';
+    const kind = this.props.kind ?? 'user';
+    const menu = this.props.menu === true || this.props.menu === 'true';
+    const labels = this.props.bo === 'nhom' ? {"trangchu": "Trang chủ", "congdong": "Cộng đồng", "lophoc": "Nhóm", "quiz": "Quiz", "hoatdong": "Hoạt động"} : {"trangchu": "Trang chủ", "congdong": "Cộng đồng", "lophoc": "Lớp học", "quiz": "Quiz của tôi", "hoatdong": "Hoạt động"};
+    const c = {}, a = {};
+    for (const k in labels) {
+      const on = labels[k] === active;
+      c[k] = on ? 'topnav-tab topnav-on' : 'topnav-tab';
+      a[k] = on ? 'page' : null;
+    }
+    return {
+      c: c, a: a, l: labels, menu: menu, expanded: menu ? 'true' : 'false',
+      full: kind === 'user', isGuest: kind === 'guest', isStep1: kind === 'step1', signedIn: kind !== 'guest'
+    };
+  }
+}
+</script>
+</body>
+</html>

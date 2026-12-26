@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>GP-13 Lớp / nhắc gói sắp hết hạn</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="./aquora.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;family=Bricolage+Grotesque:opsz,wght@12..96,500..800&amp;display=swap">
+<style>
+body{margin:0}
+</style>
+</helmet>
+
+<div class="mobile" style="position: relative; width: 360px; font-family: 'Be Vietnam Pro', system-ui, sans-serif; color: var(--ink); background: var(--bg); min-height: 100vh; display: flex; flex-direction: column">
+  <div class="mhead-slot"><dc-import name="MobileHeader" heading="Lớp" role="none" right="notif" menu="{{ true }}" hint-size="360px,52px"></dc-import></div>
+  <div style="flex-grow: 1; padding: 16px; display: flex; flex-direction: column; gap: 18px"><div class="notice n-warn" role="status" style="align-items: center; flex-wrap: wrap"><svg class="ic" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" style="width: 20px; height: 20px"><circle cx="12" cy="12" r="10"></circle><path d="M12 6v6l4 2"></path></svg><span style="flex: 1 1 220px"><b style="font-weight: 600">Gói Cá nhân Pro còn 5 ngày.</b> Hết hạn 29/12/2026.</span><a href="#" style="color: inherit; font-weight: 600; min-height: 24px">Xem gói</a></div><div class="tabs" role="tablist" aria-label="Lớp"><button class="tab tab-on" role="tab" aria-selected="true" style="min-height: 36px">Tôi quản lý <span class="num">4</span></button><button class="tab" role="tab" aria-selected="false" style="min-height: 36px">Tôi học <span class="num">1</span></button></div><div style="display: grid; grid-template-columns: 1fr; gap: 16px"><a href="#" class="card qcard" style="text-decoration: none; color: inherit"><h3 style="font-size: 17px">CSC10004 · Nhóm 2</h3><span style="display: flex; gap: 6px"><span class="chip line">Lớp học</span></span><span class="hint">Mã tham gia <b class="num" style="color: var(--ink); letter-spacing: .08em">K7M2QX</b></span><span class="hint">30 người học, 5 bài đã giao</span></a><a href="#" class="card qcard" style="text-decoration: none; color: inherit"><h3 style="font-size: 17px">CSC10003 · Nhóm 1</h3><span style="display: flex; gap: 6px"><span class="chip line">Lớp học</span></span><span class="hint">Mã tham gia <b class="num" style="color: var(--ink); letter-spacing: .08em">M4R7TX</b></span><span class="hint">42 người học, 3 bài đã giao</span></a><a href="#" class="card qcard" style="text-decoration: none; color: inherit"><h3 style="font-size: 17px">CSC10004 · Nhóm 3</h3><span style="display: flex; gap: 6px"><span class="chip line">Lớp học</span></span><span class="hint">Mã tham gia <b class="num" style="color: var(--ink); letter-spacing: .08em">P3QW8N</b></span><span class="hint">41 người học, 2 bài đã giao</span></a><a href="#" class="card qcard" style="text-decoration: none; color: inherit"><h3 style="font-size: 17px">CSC10006 · Nhóm 1</h3><span style="display: flex; gap: 6px"><span class="chip line">Lớp học</span></span><span class="hint">Mã tham gia <b class="num" style="color: var(--ink); letter-spacing: .08em">Z8LK2D</b></span><span class="hint">36 người học, 0 bài đã giao</span></a></div></div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":360,"height":920}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>
