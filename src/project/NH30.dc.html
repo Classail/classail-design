@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>NH-30 Nhóm bị ẩn / người ngoài mở link</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="./aquora.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;family=Bricolage+Grotesque:opsz,wght@12..96,500..800&amp;display=swap">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div style="position: relative; font-family: 'Be Vietnam Pro', system-ui, sans-serif; color: var(--ink); background: var(--bg); min-height: 100vh; display: flex; flex-direction: column">
+  <dc-import name="TopNav" bo="nhom" active="Cộng đồng" kind="user" hint-size="100%,69px"></dc-import>
+  <main class="topnav-page"><div style="flex-grow: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; text-align: center; padding: 24px 0"><svg class="ill big fl" viewBox="0 0 100 100" width="150" height="150" aria-hidden="true"><path class="d" d="M50 26L90 14V38Z"/><path class="d" d="M50 26L10 14V38Z" opacity=".5"/><path class="a" d="M40 18A10 10 0 0 1 60 18Z"/><rect class="a" x="40" y="18" width="20" height="10" rx="2"/><path class="c" d="M40 32h20l6 50H34Z"/><path class="a" d="M38.6 44h22.8l1.2 10H37.4Z"/><path class="a" d="M36.2 64h27.6l1.2 10H35Z"/><rect class="a" x="24" y="82" width="52" height="7" rx="3.5"/></svg><h1 style="margin: 0; font-size: 24px; line-height: 32px; font-weight: 700">Không có nhóm này</h1><p class="lead" style="max-width: 40ch">Đường dẫn có thể sai, hoặc nhóm không còn mở cho người ngoài.</p><div style="padding-top: 6px"><button class="btn primary">Tìm nhóm khác</button></div></div></main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview": {"width": 1280, "height": 680}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

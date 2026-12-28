@@ -3768,6 +3768,267 @@
    "w": 360,
    "x": 880,
    "y": 8400
+  },
+  "NH25-mobile.dc.html": {
+   "expand": "fill",
+   "h": 1168,
+   "page": "nhom-mobile",
+   "title": "NH-25 Cài đặt / đã hiện trong Cộng đồng",
+   "w": 360,
+   "x": 440,
+   "y": 3876
+  },
+  "NH28.dc.html": {
+   "expand": "fill",
+   "h": 704,
+   "page": "nhom",
+   "title": "NH-28 Báo cáo nhóm / đã gửi",
+   "w": 1280,
+   "x": 1360,
+   "y": 11530
+  },
+  "NH22.dc.html": {
+   "expand": "fill",
+   "h": 970,
+   "page": "nhom",
+   "title": "NH-22 Bảng tin / thông báo đã đăng, menu ⋯",
+   "w": 1280,
+   "x": 1360,
+   "y": 9036
+  },
+  "NH27-mobile.dc.html": {
+   "expand": "fill",
+   "h": 780,
+   "page": "nhom-mobile",
+   "title": "NH-27 Báo cáo nhóm",
+   "w": 360,
+   "x": 0,
+   "y": 5351
+  },
+  "NH21.dc.html": {
+   "expand": "fill",
+   "h": 851,
+   "page": "nhom",
+   "title": "NH-21 Bảng tin / viết thông báo",
+   "w": 1280,
+   "x": 0,
+   "y": 9036
+  },
+  "X04.dc.html": {
+   "expand": "fill",
+   "h": 736,
+   "page": "quan-tri-nen-tang",
+   "title": "X-04 Xem nhóm bị báo cáo",
+   "w": 1440,
+   "x": 1520,
+   "y": 1185
+  },
+  "NH24.dc.html": {
+   "expand": "fill",
+   "h": 851,
+   "page": "nhom",
+   "title": "NH-24 Bảng tin / xoá thông báo",
+   "w": 1280,
+   "x": 4080,
+   "y": 9036
+  },
+  "NH21-mobile.dc.html": {
+   "expand": "fill",
+   "h": 780,
+   "page": "nhom-mobile",
+   "title": "NH-21 Bảng tin / viết thông báo",
+   "w": 360,
+   "x": 0,
+   "y": 2634
+  },
+  "NH30-mobile.dc.html": {
+   "expand": "fill",
+   "h": 780,
+   "page": "nhom-mobile",
+   "title": "NH-30 Nhóm bị ẩn / người ngoài mở link",
+   "w": 360,
+   "x": 880,
+   "y": 5351
+  },
+  "NH25.dc.html": {
+   "expand": "fill",
+   "h": 1020,
+   "page": "nhom",
+   "title": "NH-25 Cài đặt / đã hiện trong Cộng đồng",
+   "w": 1280,
+   "x": 0,
+   "y": 10256
+  },
+  "NH18.dc.html": {
+   "expand": "fill",
+   "h": 717,
+   "page": "nhom",
+   "title": "NH-18 Hoạt động / Tôi tham gia",
+   "w": 1280,
+   "x": 1360,
+   "y": 8069
+  },
+  "X06.dc.html": {
+   "expand": "fill",
+   "h": 813,
+   "page": "quan-tri-nen-tang",
+   "title": "X-06 Nhóm đang bị ẩn, bỏ ẩn",
+   "w": 1440,
+   "x": 4560,
+   "y": 1185
+  },
+  "NH29-mobile.dc.html": {
+   "expand": "fill",
+   "h": 998,
+   "page": "nhom-mobile",
+   "title": "NH-29 Nhóm bị ẩn / Chủ nhóm thấy",
+   "w": 360,
+   "x": 440,
+   "y": 5351
+  },
+  "NH27.dc.html": {
+   "expand": "fill",
+   "h": 800,
+   "page": "nhom",
+   "title": "NH-27 Báo cáo nhóm",
+   "w": 1280,
+   "x": 0,
+   "y": 11530
+  },
+  "NH20-mobile.dc.html": {
+   "expand": "fill",
+   "h": 700,
+   "page": "nhom-mobile",
+   "title": "NH-20 Hoạt động / Tôi tham gia, chưa có gì",
+   "w": 360,
+   "x": 880,
+   "y": 1503
+  },
+  "NH14-mobile.dc.html": {
+   "expand": "fill",
+   "h": 1225,
+   "page": "nhom-mobile",
+   "title": "NH-14 Trang nhóm / Chủ nhóm, Cài đặt",
+   "w": 360,
+   "x": 0,
+   "y": 3876
+  },
+  "NH26-mobile.dc.html": {
+   "expand": "fill",
+   "h": 780,
+   "page": "nhom-mobile",
+   "title": "NH-26 Cài đặt / xác nhận đổi sang Công khai",
+   "w": 360,
+   "x": 880,
+   "y": 3876
+  },
+  "NH19.dc.html": {
+   "expand": "fill",
+   "h": 666,
+   "page": "nhom",
+   "title": "NH-19 Hoạt động / Tôi tổ chức, chưa có gì",
+   "w": 1280,
+   "x": 2720,
+   "y": 8069
+  },
+  "X03.dc.html": {
+   "expand": "fill",
+   "h": 596,
+   "page": "quan-tri-nen-tang",
+   "title": "X-03 Hàng báo cáo nhóm",
+   "w": 1440,
+   "x": 0,
+   "y": 1185
+  },
+  "NH26.dc.html": {
+   "expand": "fill",
+   "h": 1024,
+   "page": "nhom",
+   "title": "NH-26 Cài đặt / xác nhận đổi sang Công khai",
+   "w": 1280,
+   "x": 1360,
+   "y": 10256
+  },
+  "NH17.dc.html": {
+   "expand": "fill",
+   "h": 654,
+   "page": "nhom",
+   "title": "NH-17 Hoạt động / Tôi tổ chức",
+   "w": 1280,
+   "x": 0,
+   "y": 8069
+  },
+  "NH22-mobile.dc.html": {
+   "expand": "fill",
+   "h": 992,
+   "page": "nhom-mobile",
+   "title": "NH-22 Bảng tin / thông báo đã đăng, menu ⋯",
+   "w": 360,
+   "x": 440,
+   "y": 2634
+  },
+  "NH29.dc.html": {
+   "expand": "fill",
+   "h": 1087,
+   "page": "nhom",
+   "title": "NH-29 Nhóm bị ẩn / Chủ nhóm thấy",
+   "w": 1280,
+   "x": 2720,
+   "y": 11530
+  },
+  "X05.dc.html": {
+   "expand": "fill",
+   "h": 736,
+   "page": "quan-tri-nen-tang",
+   "title": "X-05 Ẩn nhóm kèm lý do",
+   "w": 1440,
+   "x": 3040,
+   "y": 1185
+  },
+  "NH23.dc.html": {
+   "expand": "fill",
+   "h": 970,
+   "page": "nhom",
+   "title": "NH-23 Bảng tin / sửa thông báo",
+   "w": 1280,
+   "x": 2720,
+   "y": 9036
+  },
+  "NH17-mobile.dc.html": {
+   "expand": "fill",
+   "h": 775,
+   "page": "nhom-mobile",
+   "title": "NH-17 Hoạt động / Tôi tổ chức",
+   "w": 360,
+   "x": 0,
+   "y": 1503
+  },
+  "NH30.dc.html": {
+   "expand": "fill",
+   "h": 680,
+   "page": "nhom",
+   "title": "NH-30 Nhóm bị ẩn / người ngoài mở link",
+   "w": 1280,
+   "x": 4080,
+   "y": 11530
+  },
+  "NH18-mobile.dc.html": {
+   "expand": "fill",
+   "h": 881,
+   "page": "nhom-mobile",
+   "title": "NH-18 Hoạt động / Tôi tham gia",
+   "w": 360,
+   "x": 440,
+   "y": 1503
+  },
+  "NH20.dc.html": {
+   "expand": "fill",
+   "h": 666,
+   "page": "nhom",
+   "title": "NH-20 Hoạt động / Tôi tham gia, chưa có gì",
+   "w": 1280,
+   "x": 4080,
+   "y": 8069
   }
  },
  "order": [
@@ -4185,7 +4446,36 @@
   "N01-panel-mobile.dc.html",
   "C09-mobile.dc.html",
   "C09-web-end.dc.html",
-  "C09-mobile-end.dc.html"
+  "C09-mobile-end.dc.html",
+  "NH17.dc.html",
+  "NH18.dc.html",
+  "NH19.dc.html",
+  "NH20.dc.html",
+  "NH21.dc.html",
+  "NH22.dc.html",
+  "NH23.dc.html",
+  "NH24.dc.html",
+  "NH25.dc.html",
+  "NH26.dc.html",
+  "NH27.dc.html",
+  "NH28.dc.html",
+  "NH29.dc.html",
+  "NH30.dc.html",
+  "NH17-mobile.dc.html",
+  "NH18-mobile.dc.html",
+  "NH20-mobile.dc.html",
+  "NH21-mobile.dc.html",
+  "NH22-mobile.dc.html",
+  "NH14-mobile.dc.html",
+  "NH25-mobile.dc.html",
+  "NH26-mobile.dc.html",
+  "NH27-mobile.dc.html",
+  "NH29-mobile.dc.html",
+  "NH30-mobile.dc.html",
+  "X03.dc.html",
+  "X04.dc.html",
+  "X05.dc.html",
+  "X06.dc.html"
  ],
  "notes": {
   "lane15": {
@@ -4871,6 +5161,96 @@
    "w": 240,
    "x": 0,
    "y": 8140
+  },
+  "nhom-421-act": {
+   "kind": "title1",
+   "maxW": 4000,
+   "page": "nhom",
+   "text": "Hoạt động gộp với Lịch sử",
+   "w": 240,
+   "x": 0,
+   "y": 7959
+  },
+  "sticky-nh-421": {
+   "page": "nhom",
+   "x": 5440,
+   "y": 8069,
+   "w": 480,
+   "fill": "blue",
+   "size": "s",
+   "text": "Quy tắc các màn NH-17 đến NH-30 (SCRUM-421, chờ duyệt)\n• Hoạt động: một trang, hai phần Tôi tổ chức và Tôi tham gia. Trang Lịch sử cũ chuyển sang phần Tôi tham gia.\n• Bài chưa công bố thì cột Kết quả ghi \"Chờ công bố\", không lộ số câu đúng.\n• Bảng tin: người viết sửa và xoá bài của mình. Chủ nhóm xoá được bài của người khác nhưng không sửa.\n• Sửa bài: thêm nhãn \"đã sửa\", không gửi thông báo lần nữa.\n• Đổi sang Công khai: chọn rồi bấm Lưu thay đổi thì hộp xác nhận mới hiện.\n• Công tắc \"Hiện trong Cộng đồng\" áp dụng ngay, không chờ Lưu. Nhóm Công khai luôn hiện nên không có công tắc.\n• Báo cáo: mỗi người một lần mỗi nhóm. Gửi xong nút đổi thành \"Đã báo cáo nhóm này\".\n• Nhóm bị ẩn: Chủ nhóm thấy lý do, người ngoài thấy \"Không có nhóm này\", mã tham gia bị khoá."
+  },
+  "nhom-421-feed": {
+   "kind": "title1",
+   "maxW": 4000,
+   "page": "nhom",
+   "text": "Bảng tin: viết, sửa, xoá thông báo",
+   "w": 240,
+   "x": 0,
+   "y": 8926
+  },
+  "nhom-421-set": {
+   "kind": "title1",
+   "maxW": 4000,
+   "page": "nhom",
+   "text": "Cài đặt nhóm và đổi sang Công khai",
+   "w": 240,
+   "x": 0,
+   "y": 10146
+  },
+  "nhom-421-rep": {
+   "kind": "title1",
+   "maxW": 4000,
+   "page": "nhom",
+   "text": "Báo cáo nhóm và nhóm bị ẩn",
+   "w": 240,
+   "x": 0,
+   "y": 11420
+  },
+  "nhom-mobile-421-act": {
+   "kind": "title1",
+   "maxW": 4000,
+   "page": "nhom-mobile",
+   "text": "Hoạt động gộp với Lịch sử",
+   "w": 240,
+   "x": 0,
+   "y": 1393
+  },
+  "nhom-mobile-421-feed": {
+   "kind": "title1",
+   "maxW": 4000,
+   "page": "nhom-mobile",
+   "text": "Bảng tin: viết, sửa, xoá thông báo",
+   "w": 240,
+   "x": 0,
+   "y": 2524
+  },
+  "nhom-mobile-421-set": {
+   "kind": "title1",
+   "maxW": 4000,
+   "page": "nhom-mobile",
+   "text": "Cài đặt nhóm và đổi sang Công khai",
+   "w": 240,
+   "x": 0,
+   "y": 3766
+  },
+  "nhom-mobile-421-rep": {
+   "kind": "title1",
+   "maxW": 4000,
+   "page": "nhom-mobile",
+   "text": "Báo cáo nhóm và nhóm bị ẩn",
+   "w": 240,
+   "x": 0,
+   "y": 5241
+  },
+  "qtnt-421": {
+   "kind": "title1",
+   "maxW": 4000,
+   "page": "quan-tri-nen-tang",
+   "text": "Nhóm bị báo cáo (SCRUM-421, trang quản trị riêng)",
+   "w": 240,
+   "x": 0,
+   "y": 1075
   }
  },
  "noteOrder": [
@@ -4947,6 +5327,16 @@
   "av-m",
   "av-rules",
   "lane-2812",
-  "lane-2812-m"
+  "lane-2812-m",
+  "nhom-421-act",
+  "sticky-nh-421",
+  "nhom-421-feed",
+  "nhom-421-set",
+  "nhom-421-rep",
+  "nhom-mobile-421-act",
+  "nhom-mobile-421-feed",
+  "nhom-mobile-421-set",
+  "nhom-mobile-421-rep",
+  "qtnt-421"
  ]
 }
