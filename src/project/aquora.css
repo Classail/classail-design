@@ -522,3 +522,35 @@ tbody tr:hover td { background: var(--row-hover) }
 .mobile .gtabs { gap: 22px; margin: 0 -16px; padding: 0 16px }
 .mobile .gtab { font-size: 15px }
 .mobile .attach { flex-wrap: wrap }
+
+/* ───────────── Ảnh đại diện (28/12/2026) ─────────────
+   .avatar giữ nguyên là chữ cái đầu. Có ảnh thì thêm has-img và đặt img hoặc svg vuông bên trong. */
+.avatar.has-img { position: relative; overflow: hidden; background: var(--muted) }
+.avatar.has-img > svg, .avatar.has-img > img { display: block; width: 100%; height: 100%; object-fit: cover }
+.avatar.has-img::after { content: ""; position: absolute; inset: 0; border-radius: inherit; box-shadow: inset 0 0 0 1px rgba(4, 48, 66, .14) }
+.avpick { display: grid; gap: 16px }
+.avpick-item { position: relative; aspect-ratio: 1; width: 100%; padding: 0; border: 0; border-radius: 999px; background: transparent; cursor: pointer }
+.avpick-item .avatar { width: 100%; height: 100% }
+.avpick-item:hover { box-shadow: 0 0 0 3px var(--surface), 0 0 0 5px var(--border-strong) }
+.avpick-item:focus-visible { outline: 3px solid var(--focus); outline-offset: 4px }
+.avpick-item[aria-checked="true"] { box-shadow: 0 0 0 3px var(--surface), 0 0 0 6px var(--primary) }
+.avpick-tick { position: absolute; right: -4px; bottom: -4px; width: 24px; height: 24px; border-radius: 999px; background: var(--primary); color: var(--surface); box-shadow: 0 0 0 2px var(--surface); display: flex; align-items: center; justify-content: center }
+.avpick-tick .ic { stroke-width: 3 }
+.avcrop { border-radius: 14px; overflow: hidden; cursor: grab; touch-action: none }
+.avcrop svg { display: block; width: 100%; height: auto }
+.avcrop.avcrop-flush { border-radius: 0 }
+.avcrop:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px }
+.avzoom { flex: 1 1 auto; min-width: 0; height: 24px; margin: 0; accent-color: var(--primary) }
+
+/* Giao diện Tối cho màn mẫu: thêm class theme-dark ở khối gốc. Màu chép từ :root[data-theme='dark'] trong code. */
+.theme-dark {
+  --bg: #061822; --surface: #0C2533; --muted: #12303F; --subtle-bg: #081F2B; --border: #23465A; --border-strong: #2F5970; --rule: #23465A;
+  --row-hover: #12303F; --card-drop: transparent; --skeleton: #12303F; --ink: #F6F0E7; --text-muted: #A9C6D8; --text-subtle: #8CA3B2; --th: #A9C6D8;
+  --primary: #7FD3FB; --focus: #7FD3FB; --side-bg: #12303F; --side-border: #2F5970; --side-hover: #12303F; --side-active-bg: #12303F; --side-active-line: #2F5970; --side-active-bar: #40C2FB; --side-active-ink: #F6F0E7;
+  --scrim: rgba(0, 0, 0, .6); --role-bg: rgba(64, 194, 251, .16); --role-ink: #8FD8FB; --btn-edge: #010F18;
+  --flat-bg: #0C2533; --flat-border: #2F5970; --flat-hover: #12303F; --c-disabled: #1A3442; --on-disabled: #8AA6B6; --disabled-edge: #2F5970; --disabled-shade: #23465A;
+  --success: #86EFAC; --success-bg: rgba(134, 239, 172, .14); --warning: #FCD34D; --warning-bg: rgba(252, 211, 77, .14); --danger: #FF9F8A; --danger-bg: rgba(255, 159, 138, .15); --danger-ink: #FF9F8A;
+  --logo-edge: #2F5970; --wordmark: #F6F0E7; color-scheme: dark;
+}
+.theme-dark .avatar.has-img::after { box-shadow: inset 0 0 0 1px rgba(246, 240, 231, .28) }
+.theme-dark[style*="background: var(--bg)"] { background-image: none !important }

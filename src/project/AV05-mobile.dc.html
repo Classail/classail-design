@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>AV-05 Tải ảnh lên / chỉnh khung ảnh</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="./aquora.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;family=Bricolage+Grotesque:opsz,wght@12..96,500..800&amp;display=swap">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div class="mobile" role="dialog" aria-modal="true" aria-label="Chỉnh khung ảnh" style="position: relative; width: 360px; font-family: 'Be Vietnam Pro', system-ui, sans-serif; color: var(--ink); background: var(--surface); height: 780px; display: flex; flex-direction: column; overflow: hidden"><div style="display: flex; align-items: center; padding: 10px 8px 6px 16px"><h2 style="flex-grow: 1">Chỉnh khung ảnh</h2><button class="btn quiet" aria-label="Đóng" style="padding: 0; width: 44px; height: 44px; min-height: 44px"><svg class="ic" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" style="width: 20px; height: 20px"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg></button></div><div style="flex: 1 1 auto; padding: 8px 16px 20px; display: flex; flex-direction: column; gap: 18px"><div style="margin: 0 -16px"><div class="avcrop avcrop-flush" tabindex="0" role="group" aria-label="Vùng chỉnh ảnh"><svg viewBox="0 0 360 400" aria-hidden="true"><rect width="360" height="400" fill="#043042"/><g transform="translate(-197 -101) scale(1.25)"><rect width="640" height="420" fill="#BFE3F2"/><circle cx="520" cy="86" r="34" fill="#FFF3D0"/><path d="M380 214L470 150L540 196L590 170L640 204V230H380Z" fill="#8FB9A5"/><rect y="214" width="640" height="96" fill="#5BA9C9"/><rect y="244" width="640" height="5" fill="#79BDD8"/><rect x="60" y="272" width="300" height="5" fill="#79BDD8"/><rect y="304" width="640" height="116" fill="#EAD7B0"/><path d="M470 214V150A52 52 0 0 1 512 204H470Z" fill="#FFFFFF"/><path d="M448 212H524L512 226H460Z" fill="#B3543F"/><g transform="translate(150 118) scale(4.75)"><path d="M17 48C14 18 20 9 32 9C44 9 50 18 47 48Z" fill="#2B2320"/><path d="M6 64C7 51 18 47 32 47C46 47 57 51 58 64Z" fill="#FFFFFF"/><path d="M27 37H37V46C37 52 27 52 27 46Z" fill="#DFAE88"/><ellipse cx="32" cy="28.5" rx="11.2" ry="13" fill="#F0C5A2"/><path d="M20 30C19 15 26 11.5 32 11.5C38 11.5 45 15 44 30C42 25 38 22 36 17.5C32 23 25 25 20 30Z" fill="#2B2320"/><circle cx="27.8" cy="29.5" r="1.35" fill="#043042"/><circle cx="36.2" cy="29.5" r="1.35" fill="#043042"/><path d="M28.6 35Q32 38 35.4 35" fill="none" stroke="#043042" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></g></g><path d="M0 0H360V400H0ZM24 200A156 156 0 1 0 336 200A156 156 0 1 0 24 200Z" fill="#043042" fill-opacity=".6" fill-rule="evenodd"/><rect x="24" y="44" width="312" height="312" fill="none" stroke="#FFFFFF" stroke-opacity=".55" stroke-width="1.5"/><circle cx="180" cy="200" r="156" fill="none" stroke="#FFFFFF" stroke-width="2.5"/></svg></div></div><div style="display: flex; align-items: center; gap: 8px"><button class="btn quiet" aria-label="Thu nhỏ" style="width: 44px; height: 44px; padding: 0"><svg class="ic" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" style="width: 20px; height: 20px"><path d="M5 12h14"></path></svg></button><input class="avzoom" type="range" min="100" max="300" value="150" aria-label="Phóng to"><button class="btn quiet" aria-label="Phóng to" style="width: 44px; height: 44px; padding: 0"><svg class="ic" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" style="width: 20px; height: 20px"><path d="M5 12h14"></path><path d="M12 5v14"></path></svg></button></div><p class="hint">Kéo ảnh để chỉnh, chụm hai ngón để phóng to. Phần trong vòng tròn sẽ hiện cạnh tên bạn.</p></div><div style="display: flex; flex-direction: column; gap: 8px; padding: 14px 16px 18px; border-top: 1px solid var(--rule); background: var(--surface)"><button class="btn primary" style="width: 100%">Lưu ảnh</button><span style="height: 2px"></span><button class="btn ghost" style="width: 100%">Chọn ảnh khác</button></div></div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview": {"width": 360, "height": 780}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

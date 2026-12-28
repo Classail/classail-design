@@ -66,8 +66,16 @@
    "name": "Web · Nhóm"
   },
   {
+   "id": "anh-dai-dien",
+   "name": "Web · Ảnh đại diện"
+  },
+  {
    "id": "nhom-mobile",
    "name": "Mobile · Nhóm"
+  },
+  {
+   "id": "anh-dai-dien-mobile",
+   "name": "Mobile · Ảnh đại diện"
   }
  ],
  "boards": {
@@ -3510,6 +3518,177 @@
    "w": 360,
    "x": 4400,
    "y": 140
+  },
+  "AV01.dc.html": {
+   "expand": "fill",
+   "h": 800,
+   "page": "anh-dai-dien",
+   "title": "AV-01 Cài đặt, Tài khoản / đang dùng ảnh Google",
+   "w": 1280,
+   "x": 0,
+   "y": 140
+  },
+  "AV02.dc.html": {
+   "expand": "fill",
+   "h": 800,
+   "page": "anh-dai-dien",
+   "title": "AV-02 Đổi ảnh / đang dùng ảnh Google",
+   "w": 1280,
+   "x": 1360,
+   "y": 140
+  },
+  "AV03.dc.html": {
+   "expand": "fill",
+   "h": 800,
+   "page": "anh-dai-dien",
+   "title": "AV-03 Đổi ảnh / vừa chọn ảnh có sẵn, chưa lưu",
+   "w": 1280,
+   "x": 2720,
+   "y": 140
+  },
+  "AV04.dc.html": {
+   "expand": "fill",
+   "h": 800,
+   "page": "anh-dai-dien",
+   "title": "AV-04 Đổi ảnh / tài khoản email, chưa có ảnh",
+   "w": 1280,
+   "x": 4080,
+   "y": 140
+  },
+  "AV05.dc.html": {
+   "expand": "fill",
+   "h": 800,
+   "page": "anh-dai-dien",
+   "title": "AV-05 Tải ảnh lên / chỉnh khung ảnh",
+   "w": 1280,
+   "x": 0,
+   "y": 1190
+  },
+  "AV06.dc.html": {
+   "expand": "fill",
+   "h": 800,
+   "page": "anh-dai-dien",
+   "title": "AV-06 Tải ảnh lên / ảnh quá 2 MB",
+   "w": 1280,
+   "x": 1360,
+   "y": 1190
+  },
+  "AV07.dc.html": {
+   "expand": "fill",
+   "h": 640,
+   "page": "anh-dai-dien",
+   "title": "AV-07 Đầu trang / nút tài khoản có ảnh",
+   "w": 1280,
+   "x": 0,
+   "y": 2240
+  },
+  "AV08.dc.html": {
+   "expand": "fill",
+   "h": 1133,
+   "page": "anh-dai-dien",
+   "title": "AV-08 Nhóm, Thành viên / ảnh, ảnh có sẵn và chữ cái đầu",
+   "w": 1280,
+   "x": 1360,
+   "y": 2240
+  },
+  "AV09.dc.html": {
+   "expand": "fill",
+   "h": 900,
+   "page": "anh-dai-dien",
+   "title": "AV-09 Nhóm, Bảng điểm / ảnh 28 cạnh họ tên",
+   "w": 1280,
+   "x": 2720,
+   "y": 2240
+  },
+  "AV10.dc.html": {
+   "expand": "fill",
+   "h": 800,
+   "page": "anh-dai-dien",
+   "title": "AV-10 Quiz, Thư viện / chỉ tên tác giả",
+   "w": 1280,
+   "x": 4080,
+   "y": 2240
+  },
+  "AV11.dc.html": {
+   "expand": "fill",
+   "h": 1140,
+   "page": "anh-dai-dien",
+   "title": "AV-11 Bộ ảnh có sẵn (tạm), các cỡ và nơi dùng",
+   "w": 1280,
+   "x": 0,
+   "y": 3623
+  },
+  "AV12.dc.html": {
+   "expand": "fill",
+   "h": 800,
+   "page": "anh-dai-dien",
+   "title": "AV-12 Đổi ảnh / giao diện Tối",
+   "w": 1280,
+   "x": 1360,
+   "y": 3623
+  },
+  "AV13.dc.html": {
+   "expand": "fill",
+   "h": 800,
+   "page": "anh-dai-dien",
+   "title": "AV-13 Đổi ảnh / tiếng Anh",
+   "w": 1280,
+   "x": 2720,
+   "y": 3623
+  },
+  "AV01-mobile.dc.html": {
+   "expand": "fill",
+   "h": 868,
+   "page": "anh-dai-dien-mobile",
+   "title": "AV-01 Cài đặt, Tài khoản",
+   "w": 360,
+   "x": 0,
+   "y": 140
+  },
+  "AV03-mobile.dc.html": {
+   "expand": "fill",
+   "h": 810,
+   "page": "anh-dai-dien-mobile",
+   "title": "AV-03 Đổi ảnh / vừa chọn ảnh có sẵn, tài khoản Microsoft",
+   "w": 360,
+   "x": 440,
+   "y": 140
+  },
+  "AV06-mobile.dc.html": {
+   "expand": "fill",
+   "h": 800,
+   "page": "anh-dai-dien-mobile",
+   "title": "AV-06 Tải ảnh lên / sai loại tệp",
+   "w": 360,
+   "x": 1320,
+   "y": 140
+  },
+  "AV05-mobile.dc.html": {
+   "expand": "fill",
+   "h": 780,
+   "page": "anh-dai-dien-mobile",
+   "title": "AV-05 Tải ảnh lên / chỉnh khung ảnh",
+   "w": 360,
+   "x": 880,
+   "y": 140
+  },
+  "AV07-mobile.dc.html": {
+   "expand": "fill",
+   "h": 780,
+   "page": "anh-dai-dien-mobile",
+   "title": "AV-07 Menu ☰ / ảnh ở chân menu",
+   "w": 360,
+   "x": 1760,
+   "y": 140
+  },
+  "AV08-mobile.dc.html": {
+   "expand": "fill",
+   "h": 957,
+   "page": "anh-dai-dien-mobile",
+   "title": "AV-08 Nhóm, Thành viên",
+   "w": 360,
+   "x": 2200,
+   "y": 140
   }
  },
  "order": [
@@ -3899,7 +4078,26 @@
   "NH09-mobile.dc.html",
   "NH10-mobile.dc.html",
   "NH12-mobile.dc.html",
-  "NH13-mobile.dc.html"
+  "NH13-mobile.dc.html",
+  "AV01.dc.html",
+  "AV02.dc.html",
+  "AV03.dc.html",
+  "AV04.dc.html",
+  "AV05.dc.html",
+  "AV06.dc.html",
+  "AV07.dc.html",
+  "AV08.dc.html",
+  "AV09.dc.html",
+  "AV10.dc.html",
+  "AV11.dc.html",
+  "AV12.dc.html",
+  "AV13.dc.html",
+  "AV01-mobile.dc.html",
+  "AV03-mobile.dc.html",
+  "AV06-mobile.dc.html",
+  "AV05-mobile.dc.html",
+  "AV07-mobile.dc.html",
+  "AV08-mobile.dc.html"
  ],
  "notes": {
   "lane15": {
@@ -4513,6 +4711,60 @@
    "fill": "blue",
    "size": "s",
    "text": "Nhóm · chờ duyệt 25/12\n• Mỗi nhóm có Chủ nhóm, Admin, Thành viên. Một trang nhóm cho mọi vai trò, tab và nút hiện theo vai trò.\n• Loại nhóm chọn lúc tạo, không đổi được. Hiện chỉ mở Lớp học.\n• Công khai: Tham gia là vào ngay. Riêng tư: xin vào và chờ duyệt, người ngoài chỉ thấy tên, mô tả, chủ nhóm, số thành viên.\n• Có mã hoặc link thì vào ngay ở cả hai loại.\n• Bảng tin chỉ Chủ nhóm và Admin viết, không có bình luận.\n• Tính năng Pro tính theo gói của Chủ nhóm.\n• Cộng đồng hiện nhóm. Quiz công khai nằm ở Quiz, mục Thư viện.\n• Duyệt xong thì thay MG-01, MG-03, MG-05 đến MG-09.\n• Component dùng chung: TopNav và NavDrawer có thêm thuộc tính bo=\"nhom\".\n• Đầu trang trải sát hai lề màn, lề 40px; nội dung trang vẫn tối đa 1280px căn giữa. Tên người dùng hiện cạnh ảnh đại diện (chốt 26/12)."
+  },
+  "av-row0": {
+   "kind": "title1",
+   "maxW": 4000,
+   "page": "anh-dai-dien",
+   "text": "Cài đặt và hộp Đổi ảnh",
+   "w": 240,
+   "x": 0,
+   "y": 30
+  },
+  "av-row1": {
+   "kind": "title1",
+   "maxW": 4000,
+   "page": "anh-dai-dien",
+   "text": "Tải ảnh lên",
+   "w": 240,
+   "x": 0,
+   "y": 1080
+  },
+  "av-row2": {
+   "kind": "title1",
+   "maxW": 4000,
+   "page": "anh-dai-dien",
+   "text": "Nơi hiện ảnh",
+   "w": 240,
+   "x": 0,
+   "y": 2130
+  },
+  "av-row3": {
+   "kind": "title1",
+   "maxW": 4000,
+   "page": "anh-dai-dien",
+   "text": "Bộ ảnh tạm, giao diện Tối, tiếng Anh",
+   "w": 240,
+   "x": 0,
+   "y": 3513
+  },
+  "av-m": {
+   "kind": "title1",
+   "maxW": 4000,
+   "page": "anh-dai-dien-mobile",
+   "text": "Ảnh đại diện trên điện thoại",
+   "w": 240,
+   "x": 0,
+   "y": 30
+  },
+  "av-rules": {
+   "page": "anh-dai-dien",
+   "x": 2720,
+   "y": 1190,
+   "w": 480,
+   "fill": "blue",
+   "size": "s",
+   "text": "Quy tắc (SCRUM-443, duyệt 28/12)\n• Chọn ảnh có sẵn, dùng lại ảnh Google hoặc Microsoft, gỡ ảnh: xem trước ở trên, bấm Lưu thay đổi mới áp dụng.\n• Tải ảnh lên: chọn tệp xong mở ngay màn chỉnh khung, bấm Lưu ảnh là xong.\n• Sai loại hoặc quá 2 MB: báo ngay trong hộp, ảnh cũ giữ nguyên.\n• Nút Dùng ảnh Google hoặc Microsoft chỉ hiện khi tài khoản có ảnh đó và đang không dùng.\n• Chưa có ảnh hoặc ảnh tải lỗi: hiện chữ cái đầu của tên như hiện nay.\n• Quiz chỉ hiện tên tác giả, không kèm ảnh (chốt 28/12).\n• Phòng Live vẫn dùng nhân vật người chơi tự chọn."
   }
  },
  "noteOrder": [
@@ -4581,6 +4833,12 @@
   "lane-nh-tv",
   "lane-nh-quiz",
   "lane-nh-mobile",
-  "sticky-nh-rules"
+  "sticky-nh-rules",
+  "av-row0",
+  "av-row1",
+  "av-row2",
+  "av-row3",
+  "av-m",
+  "av-rules"
  ]
 }

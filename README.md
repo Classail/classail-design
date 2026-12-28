@@ -14,7 +14,7 @@ Xem tại: https://design.classail.live/
 ## Nguồn và cách cập nhật
 
 - Canvas Claude Design là nơi vẽ duy nhất. **Không sửa design trong repo này**; sửa trên canvas rồi xuất lại, nếu không hai bên sẽ lệch nhau.
-- `src/project/` là bản chép các màn của 17 trang Web và Mobile (`*.dc.html`), bốn thành phần dùng chung `MobileHeader`, `Sidebar`, `TopNav`, `NavDrawer`, `aquora.css`, `aquora-stage.css` và `canvas.json` (vị trí bảng, tên trang, ghi chú). Các trang Thương hiệu và Thử nghiệm không đưa lên.
+- `src/project/` là bản chép các màn của 19 trang Web và Mobile (`*.dc.html`), bốn thành phần dùng chung `MobileHeader`, `Sidebar`, `TopNav`, `NavDrawer`, `aquora.css`, `aquora-stage.css` và `canvas.json` (vị trí bảng, tên trang, ghi chú). Các trang Thương hiệu và Thử nghiệm không đưa lên.
 - `src/meta.json` ghi phiên bản canvas đã xuất và ngày xuất; trang xem hiện thông tin này ở thanh trên.
 - `src/assets/` chứa ảnh mà CSS của canvas trỏ tới (`/_blob/<id>` được đổi sang tệp ở đây theo `meta.json`).
 

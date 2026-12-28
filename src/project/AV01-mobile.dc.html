@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>AV-01 Cài đặt, Tài khoản</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="./aquora.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;family=Bricolage+Grotesque:opsz,wght@12..96,500..800&amp;display=swap">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div class="mobile" role="dialog" aria-modal="true" aria-label="Cài đặt" style="position: relative; width: 360px; font-family: 'Be Vietnam Pro', system-ui, sans-serif; color: var(--ink); background: var(--surface); height: 868px; display: flex; flex-direction: column; overflow: hidden"><div style="display: flex; align-items: center; padding: 10px 8px 6px 16px"><h2 style="flex-grow: 1">Cài đặt</h2><button class="btn quiet" aria-label="Đóng" style="padding: 0; width: 44px; height: 44px; min-height: 44px"><svg class="ic" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" style="width: 20px; height: 20px"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg></button></div><nav aria-label="Mục cài đặt" style="flex: none; overflow: hidden; padding: 0 0 12px 16px"><div class="tabs" style="width: max-content"><button class="tab tab-on" aria-current="true" style="height: 44px; font-size: 14px">Tài khoản</button><button class="tab" style="height: 44px; font-size: 14px">Gói</button><button class="tab" style="height: 44px; font-size: 14px">Tích hợp LMS</button><button class="tab" style="height: 44px; font-size: 14px">Giao diện</button><button class="tab" style="height: 44px; font-size: 14px">Ngôn ngữ</button><button class="tab" style="height: 44px; font-size: 14px">Quyền riêng tư</button></div></nav><div style="padding: 4px 16px 28px; display: flex; flex-direction: column; gap: 20px"><div class="card" style="padding: 16px; display: flex; flex-direction: column; gap: 16px"><h3 style="font-size: 17px">Hồ sơ</h3><div style="display: flex; align-items: center; gap: 16px"><span class="avatar has-img" style="width: 72px; height: 72px"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" fill="#BFE3F2"/><rect y="34" width="64" height="14" fill="#5BA9C9"/><rect y="46" width="64" height="18" fill="#EAD7B0"/><path d="M17 48C14 18 20 9 32 9C44 9 50 18 47 48Z" fill="#2B2320"/><path d="M6 64C7 51 18 47 32 47C46 47 57 51 58 64Z" fill="#FFFFFF"/><path d="M27 37H37V46C37 52 27 52 27 46Z" fill="#DFAE88"/><ellipse cx="32" cy="28.5" rx="11.2" ry="13" fill="#F0C5A2"/><path d="M20 30C19 15 26 11.5 32 11.5C38 11.5 45 15 44 30C42 25 38 22 36 17.5C32 23 25 25 20 30Z" fill="#2B2320"/><circle cx="27.8" cy="29.5" r="1.35" fill="#043042"/><circle cx="36.2" cy="29.5" r="1.35" fill="#043042"/><path d="M28.6 35Q32 38 35.4 35" fill="none" stroke="#043042" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div style="flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; gap: 2px"><span style="font-size: 16px; font-weight: 500">Ảnh đại diện</span><span class="hint">Đang dùng ảnh Google</span></div><button class="btn secondary sm">Đổi ảnh</button></div><div class="field"><label for="av-name">Tên hiển thị</label><input id="av-name" class="input" type="text" value="Trần Minh Anh"><span class="hint">Tên hiện với lớp và trên bảng xếp hạng.</span></div><div class="field"><label for="av-email">Email</label><input id="av-email" class="input" type="text" value="anh.tm@hcmus.edu.vn" readonly style="background: var(--subtle-bg); color: var(--text-muted)"><span class="hint">Email đăng nhập không đổi ở đây.</span></div><div style="display: flex; justify-content: flex-start; padding-bottom: 6px"><button class="btn primary">Lưu thay đổi</button></div></div><div class="card" style="padding: 16px; display: flex; flex-direction: column; gap: 12px"><h3 style="font-size: 17px">Đăng nhập</h3><div style="display: flex; flex-wrap: wrap; gap: 12px"><button class="btn secondary"><svg class="ic" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" style="width: 16px; height: 16px"><path d="m15.5 7.5 2.3 2.3a1 1 0 0 0 1.4 0l2.1-2.1a1 1 0 0 0 0-1.4L19 4"></path><path d="m21 2-9.6 9.6"></path><circle cx="7.5" cy="15.5" r="5.5"></circle></svg>Đổi mật khẩu</button><button class="btn secondary"><svg class="ic" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" style="width: 16px; height: 16px"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"></path><path d="m16 17 5-5-5-5"></path><path d="M21 12H9"></path></svg>Đăng xuất</button></div><p class="hint">Chỉ đăng xuất trên thiết bị này.</p></div></div></div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview": {"width": 360, "height": 868}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>
