@@ -14,7 +14,7 @@ Xem tại: https://design.classail.live/
 ## Nguồn và cách cập nhật
 
 - Canvas Claude Design là nơi vẽ duy nhất. **Không sửa design trong repo này**; sửa trên canvas rồi xuất lại, nếu không hai bên sẽ lệch nhau.
-- `src/project/` là bản chép các màn của 19 trang Web và Mobile (`*.dc.html`), bốn thành phần dùng chung `MobileHeader`, `Sidebar`, `TopNav`, `NavDrawer`, `aquora.css`, `aquora-stage.css` và `canvas.json` (vị trí bảng, tên trang, ghi chú). Các trang Thương hiệu và Thử nghiệm không đưa lên.
+- `src/project/` là bản chép các màn của 19 trang Web và Mobile (`*.dc.html`), năm thành phần dùng chung `MobileHeader`, `Sidebar`, `TopNav`, `NavDrawer`, `NotifPanel`, `aquora.css`, `aquora-stage.css` và `canvas.json` (vị trí bảng, tên trang, ghi chú). Các trang Thương hiệu và Thử nghiệm không đưa lên.
 - `src/meta.json` ghi phiên bản canvas đã xuất và ngày xuất; trang xem hiện thông tin này ở thanh trên.
 - `src/assets/` chứa ảnh mà CSS của canvas trỏ tới (`/_blob/<id>` được đổi sang tệp ở đây theo `meta.json`).
 
@@ -27,7 +27,7 @@ Mỗi lần chốt design, phiên design của Classail:
 
 ## Bước dựng (`scripts/build.mjs`)
 
-1. Ghép `MobileHeader`, `Sidebar`, `TopNav`, `NavDrawer` vào từng màn theo thuộc tính của `<dc-import>`, xử lý `{{ … }}` và `<sc-if>`, bỏ bộ chạy của canvas. Kết quả là HTML tĩnh ở `dist/frames/<mã>.html`, chỉ cần `aquora.css` và font Google.
+1. Ghép `MobileHeader`, `Sidebar`, `TopNav`, `NavDrawer`, `NotifPanel` vào từng màn theo thuộc tính của `<dc-import>`, xử lý `{{ … }}` và `<sc-if>`, bỏ bộ chạy của canvas. Kết quả là HTML tĩnh ở `dist/frames/<mã>.html`, chỉ cần `aquora.css` và font Google.
 2. Chụp ảnh thu nhỏ từng màn bằng Playwright (`dist/thumbs/<mã>.jpg`, rộng tối đa 720px).
 3. Ghi `dist/data.json` và chép trang xem trong `viewer/` sang `dist/`.
 

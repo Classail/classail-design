@@ -1,5 +1,5 @@
 // Dựng trang xem design tĩnh từ bản chép canvas trong src/.
-// 1. Ghép thành phần dùng chung (MobileHeader, Sidebar, TopNav, NavDrawer) vào từng màn, bỏ bộ chạy của canvas, ghi dist/frames/<id>.html.
+// 1. Ghép thành phần dùng chung (MobileHeader, Sidebar, TopNav, NavDrawer, NotifPanel) vào từng màn, bỏ bộ chạy của canvas, ghi dist/frames/<id>.html.
 // 2. Chụp ảnh thu nhỏ từng màn vào dist/thumbs/<id>.jpg.
 // 3. Ghi dist/data.json cho trang xem và chép trang xem (viewer/) vào dist/.
 import { chromium } from 'playwright';
@@ -12,7 +12,7 @@ import { pathToFileURL } from 'node:url';
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const SRC = path.join(ROOT, 'src/project');
 const DIST = path.join(ROOT, 'dist');
-const COMPONENTS = ['MobileHeader', 'Sidebar', 'TopNav', 'NavDrawer'];
+const COMPONENTS = ['MobileHeader', 'Sidebar', 'TopNav', 'NavDrawer', 'NotifPanel'];
 const THUMB_MAX_W = 720;
 const only = process.argv.slice(2); // dựng thử vài màn: node scripts/build.mjs G01 S14-mobile
 
@@ -71,7 +71,7 @@ function renderInBrowser({ source, components }) {
         const m = a.value.match(/^\s*\{\{(.*)\}\}\s*$/);
         if (m) {
           const v = evalExpr(m[1], vals);
-          if (v == null || v === false) child.removeAttribute(a.name); else child.setAttribute(a.name, String(v));
+          if (v == null || v === false || typeof v === 'function') child.removeAttribute(a.name); else child.setAttribute(a.name, String(v));
         } else child.setAttribute(a.name, interp(a.value, vals));
       }
       proc(child, vals);

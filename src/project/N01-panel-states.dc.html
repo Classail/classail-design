@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>N-01 Danh sách xổ xuống: đang tải, rỗng, lỗi</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="./aquora.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;family=Bricolage+Grotesque:opsz,wght@12..96,500..800&amp;display=swap">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div style="font-family: 'Be Vietnam Pro', system-ui, sans-serif; color: var(--ink); background: var(--bg); min-height: 100vh; box-sizing: border-box; padding: 32px 20px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 400px)); justify-content: center; align-items: start; gap: 20px"><div style="display: flex; flex-direction: column; gap: 12px"><span class="hint">Đang tải</span><dc-import name="NotifPanel" state="loading" hint-size="400px,320px"></dc-import></div><div style="display: flex; flex-direction: column; gap: 12px"><span class="hint">Chưa có thông báo</span><dc-import name="NotifPanel" state="empty" hint-size="400px,320px"></dc-import></div><div style="display: flex; flex-direction: column; gap: 12px"><span class="hint">Không tải được</span><dc-import name="NotifPanel" state="error" hint-size="400px,320px"></dc-import></div></div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":460}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

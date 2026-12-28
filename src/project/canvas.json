@@ -864,7 +864,7 @@
    "h": 800,
    "is_interactive": true,
    "page": "chung",
-   "title": "N-01 Thông báo · desktop",
+   "title": "N-01 Trang thông báo · không thanh bên",
    "w": 1280,
    "x": 2720,
    "y": 3480
@@ -890,7 +890,7 @@
    "h": 800,
    "is_interactive": true,
    "page": "chung",
-   "title": "N-01 Thông báo · desktop người học",
+   "title": "N-01 Trang thông báo · không thanh bên, tài khoản học",
    "w": 1280,
    "x": 0,
    "y": 5118
@@ -3689,6 +3689,85 @@
    "w": 360,
    "x": 2200,
    "y": 140
+  },
+  "N01-panel.dc.html": {
+   "expand": "fill",
+   "h": 1083,
+   "page": "chung",
+   "title": "N-01 Bấm chuông: danh sách xổ xuống",
+   "w": 1280,
+   "x": 0,
+   "y": 13490
+  },
+  "N01-panel-side.dc.html": {
+   "expand": "fill",
+   "h": 800,
+   "page": "chung",
+   "title": "N-01 Bấm chuông ở trang còn thanh bên",
+   "w": 1280,
+   "x": 1360,
+   "y": 13490
+  },
+  "N01-panel-states.dc.html": {
+   "expand": "fill",
+   "h": 460,
+   "page": "chung",
+   "title": "N-01 Danh sách xổ xuống / đang tải, rỗng, lỗi",
+   "w": 1280,
+   "x": 2720,
+   "y": 13490
+  },
+  "NotifPanel.dc.html": {
+   "h": 596,
+   "page": "chung",
+   "title": "Danh sách thông báo (thành phần dùng chung)",
+   "w": 400,
+   "x": 4080,
+   "y": 13490
+  },
+  "C09-web.dc.html": {
+   "expand": "fill",
+   "h": 800,
+   "page": "chung",
+   "title": "C-09 Đồng ý điều khoản, chưa cuộn hết",
+   "w": 1280,
+   "x": 4560,
+   "y": 13490,
+   "is_interactive": true
+  },
+  "N01-panel-mobile.dc.html": {
+   "h": 780,
+   "page": "chung-mobile",
+   "title": "N-01 Bấm chuông: danh sách xổ xuống · điện thoại",
+   "w": 360,
+   "x": 0,
+   "y": 8400
+  },
+  "C09-mobile.dc.html": {
+   "h": 780,
+   "page": "chung-mobile",
+   "title": "C-09 Đồng ý điều khoản, chưa cuộn hết · điện thoại",
+   "w": 360,
+   "x": 440,
+   "y": 8400,
+   "is_interactive": true
+  },
+  "C09-web-end.dc.html": {
+   "expand": "fill",
+   "h": 800,
+   "page": "chung",
+   "title": "C-09 Đồng ý điều khoản, đã cuộn hết",
+   "w": 1280,
+   "x": 5920,
+   "y": 13490
+  },
+  "C09-mobile-end.dc.html": {
+   "h": 780,
+   "page": "chung-mobile",
+   "title": "C-09 Đồng ý điều khoản, đã cuộn hết · điện thoại",
+   "w": 360,
+   "x": 880,
+   "y": 8400
   }
  },
  "order": [
@@ -4097,7 +4176,16 @@
   "AV06-mobile.dc.html",
   "AV05-mobile.dc.html",
   "AV07-mobile.dc.html",
-  "AV08-mobile.dc.html"
+  "AV08-mobile.dc.html",
+  "N01-panel.dc.html",
+  "N01-panel-side.dc.html",
+  "N01-panel-states.dc.html",
+  "NotifPanel.dc.html",
+  "C09-web.dc.html",
+  "N01-panel-mobile.dc.html",
+  "C09-mobile.dc.html",
+  "C09-web-end.dc.html",
+  "C09-mobile-end.dc.html"
  ],
  "notes": {
   "lane15": {
@@ -4765,6 +4853,24 @@
    "fill": "blue",
    "size": "s",
    "text": "Quy tắc (SCRUM-443, duyệt 28/12)\n• Chọn ảnh có sẵn, dùng lại ảnh Google hoặc Microsoft, gỡ ảnh: xem trước ở trên, bấm Lưu thay đổi mới áp dụng.\n• Tải ảnh lên: chọn tệp xong mở ngay màn chỉnh khung, bấm Lưu ảnh là xong.\n• Sai loại hoặc quá 2 MB: báo ngay trong hộp, ảnh cũ giữ nguyên.\n• Nút Dùng ảnh Google hoặc Microsoft chỉ hiện khi tài khoản có ảnh đó và đang không dùng.\n• Chưa có ảnh hoặc ảnh tải lỗi: hiện chữ cái đầu của tên như hiện nay.\n• Quiz chỉ hiện tên tác giả, không kèm ảnh (chốt 28/12).\n• Phòng Live vẫn dùng nhân vật người chơi tự chọn."
+  },
+  "lane-2812": {
+   "kind": "title1",
+   "maxW": 7200,
+   "page": "chung",
+   "text": "Chuông xổ danh sách, đồng ý điều khoản tại trang (1280) · chốt 28/12",
+   "w": 240,
+   "x": 0,
+   "y": 13230
+  },
+  "lane-2812-m": {
+   "kind": "title1",
+   "maxW": 2400,
+   "page": "chung-mobile",
+   "text": "Chuông xổ danh sách, đồng ý điều khoản (360) · chốt 28/12",
+   "w": 240,
+   "x": 0,
+   "y": 8140
   }
  },
  "noteOrder": [
@@ -4839,6 +4945,8 @@
   "av-row2",
   "av-row3",
   "av-m",
-  "av-rules"
+  "av-rules",
+  "lane-2812",
+  "lane-2812-m"
  ]
 }

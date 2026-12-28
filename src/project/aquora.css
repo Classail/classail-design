@@ -44,7 +44,8 @@
   --side-bg: #F7EFDF;
   --side-border: #E8D9BC;
   --side-hover: #EFE3CB;
-  --side-active-bg: #CDEFF8;
+  --side-active-bg: #FFFFFF;
+  --side-active-line: #E8D9BC;
   --side-active-bar: #1D9BCD;
   --side-active-ink: #043042;
 
@@ -176,12 +177,19 @@ h3 { margin: 0; font-size: 15px; line-height: 22px; font-weight: 600 }
 /* ───────────── Thanh bên ───────────── */
 .side { flex: 0 0 256px; max-width: 256px; box-sizing: border-box; padding: 12px 10px; display: flex; flex-direction: column; gap: 2px; background: var(--side-bg); border-right: 1px solid var(--side-border); min-height: 100vh }
 .side.rail { flex-basis: 76px; max-width: 76px }
-.nav-item { display: flex; align-items: center; gap: 10px; height: 40px; padding: 0 10px; border-radius: 10px; color: var(--text-muted); text-decoration: none; font-size: 14px; white-space: nowrap; overflow: hidden }
+.nav-item { display: flex; align-items: center; gap: 10px; height: 40px; padding: 0 10px; border-radius: 10px; color: var(--text-muted); text-decoration: none; font-size: 14px; white-space: nowrap; overflow: hidden; transition: background-color .14s ease-out, color .14s ease-out, box-shadow .14s ease-out }
+.nav-item:focus-visible { outline: 2px solid var(--focus); outline-offset: -2px }
 .nav-item:hover { background: var(--side-hover); color: var(--ink) }
-.nav-on, .nav-on:hover { background: var(--side-active-bg); color: var(--side-active-ink); font-weight: 600; box-shadow: inset 3px 0 0 var(--side-active-bar) }
+/* Mục đang chọn (27/12/2026): viên trắng viền cát, chữ mực, biểu tượng xanh biển; không vạch trái, không nền xanh.
+   Trên nền trắng (cột mục của hộp Cài đặt) viên lấy nền cát, hover nhạt hơn, để không giống ô nhập. */
+.nav-on, .nav-on:hover { background: var(--side-active-bg); color: var(--side-active-ink); font-weight: 600; box-shadow: inset 0 0 0 1.5px var(--side-active-line) }
 .nav-on .ic { color: var(--primary) }
+/* !important: các nút này đặt background: transparent ngay trong style. */
+button.nav-item:not(.nav-on):hover { background: var(--row-hover) !important }
+button.nav-on, button.nav-on:hover { background: var(--side-bg) }
 .nav-label { height: 32px; display: flex; align-items: flex-end; padding: 0 10px 6px; font-size: 12px; color: var(--text-muted) }
 .mark { width: 22px; height: 22px; border-radius: 7px; background: var(--role-bg); color: var(--role-ink); font-size: 12px; font-weight: 600; display: flex; align-items: center; justify-content: center; flex-shrink: 0 }
+@media (prefers-reduced-motion: reduce) { .nav-item { transition: none } }
 .is-rail .txt { display: none !important }
 .is-rail .nav-item { justify-content: center; padding: 0 }
 .is-rail .nav-label { height: 1px; padding: 0; margin: 10px 8px; background: var(--side-border); overflow: hidden; color: transparent }
@@ -523,7 +531,7 @@ tbody tr:hover td { background: var(--row-hover) }
 .mobile .gtab { font-size: 15px }
 .mobile .attach { flex-wrap: wrap }
 
-/* ───────────── Ảnh đại diện (28/12/2026) ─────────────
+/* ───────────── Ảnh đại diện (28/12/2026, chờ duyệt) ─────────────
    .avatar giữ nguyên là chữ cái đầu. Có ảnh thì thêm has-img và đặt img hoặc svg vuông bên trong. */
 .avatar.has-img { position: relative; overflow: hidden; background: var(--muted) }
 .avatar.has-img > svg, .avatar.has-img > img { display: block; width: 100%; height: 100%; object-fit: cover }
@@ -554,3 +562,51 @@ tbody tr:hover td { background: var(--row-hover) }
 }
 .theme-dark .avatar.has-img::after { box-shadow: inset 0 0 0 1px rgba(246, 240, 231, .28) }
 .theme-dark[style*="background: var(--bg)"] { background-image: none !important }
+
+/* ───────────── Danh sách thông báo xổ từ chuông (28/12/2026) ─────────────
+   Bấm chuông mở danh sách tại chỗ, không chuyển trang; chỉ "Xem tất cả thông báo" mới sang /notifications.
+   Mỗi dòng là một nút: bấm thì đánh dấu đã đọc và mở đúng nơi. Chưa đọc: chữ đậm và chấm tròn bên phải. */
+.topnav-bell[aria-expanded="true"] { background: var(--muted) }
+.npanel { box-sizing: border-box; width: 400px; max-width: 100%; max-height: min(600px, calc(100vh - 88px)); display: flex; flex-direction: column; background: var(--surface); color: var(--ink); border-radius: 14px; box-shadow: 0 0 0 1px var(--border), 0 18px 40px -16px rgba(4, 48, 66, .35); overflow: hidden; font-family: var(--font) }
+.npanel-head { display: flex; align-items: center; gap: 12px; min-height: 52px; padding: 4px 8px 4px 16px }
+.npanel-head h2 { flex: 1 1 auto; margin: 0; font-size: 16px; line-height: 24px }
+.npanel-list { flex: 1 1 auto; min-height: 0; overflow-y: auto; margin: 0; padding: 0 8px 8px; list-style: none }
+.nitem { box-sizing: border-box; width: 100%; display: grid; grid-template-columns: 36px minmax(0, 1fr) 8px; gap: 12px; align-items: start; padding: 10px 8px; border: 0; border-radius: 10px; background: transparent; color: inherit; font: inherit; text-align: left; cursor: pointer; transition: background-color 140ms ease }
+.nitem:hover { background: var(--row-hover) }
+.nitem:focus-visible { outline: 3px solid var(--focus); outline-offset: -3px }
+.nitem-ic { width: 36px; height: 36px; border-radius: 10px; background: var(--muted); color: var(--text-muted); display: flex; align-items: center; justify-content: center }
+.nitem-new .nitem-ic { background: var(--role-bg); color: var(--primary) }
+.nitem-main { display: flex; flex-direction: column; gap: 2px; min-width: 0 }
+.nitem-title { font-size: 14px; line-height: 20px; font-weight: 500 }
+.nitem-new .nitem-title { font-weight: 600 }
+.nitem-dot { width: 8px; height: 8px; margin-top: 6px; border-radius: 999px; background: var(--side-active-bar) }
+.npanel-foot { flex: 0 0 auto; padding: 8px; border-top: 1px solid var(--rule) }
+.npanel-foot .btn { width: 100% }
+.npanel-state { display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 20px 24px 28px; text-align: center }
+.npanel-skel { display: grid; grid-template-columns: 36px minmax(0, 1fr); gap: 12px; padding: 10px 8px }
+.npanel-skel span { display: block; border-radius: 999px; background: var(--skeleton) }
+.mobile .npanel { width: 100%; max-height: calc(100vh - 68px) }
+.mobile .nitem { padding: 12px 8px }
+.mobile .nitem-title { font-size: 15px; line-height: 22px }
+@media (prefers-reduced-motion: reduce) { .nitem { transition: none } }
+
+/* ───────────── Đồng ý điều khoản: đọc và đồng ý ở cùng một màn (28/12/2026) ─────────────
+   Văn bản cuộn trong khung giữa màn, thanh đồng ý luôn thấy ở đáy; không phải mở trang khác rồi quay lại.
+   Nút đồng ý bị khoá tới khi cuộn hết văn bản, câu bên cạnh nói rõ vì sao; đã mở thì cuộn ngược lên vẫn bấm được. */
+.consent { box-sizing: border-box; height: 100vh; min-height: 560px; display: flex; flex-direction: column; font-family: var(--font); color: var(--ink); background: var(--bg) }
+.consent-in { box-sizing: border-box; width: 100%; max-width: 840px; margin: 0 auto; padding: 0 40px }
+.consent-doc { flex: 1 1 auto; min-height: 0; overflow-y: auto; border: solid var(--border); border-width: 1px 0; background: var(--subtle-bg) }
+.consent-doc:focus-visible { outline: 3px solid var(--focus); outline-offset: -3px }
+.consent-doc article { padding: 28px 0 32px; display: flex; flex-direction: column; gap: 20px }
+.consent-doc article + article { border-top: 1px solid var(--border) }
+.consent-doc h2 { margin: 0; font-size: 22px; line-height: 30px; font-weight: 700; letter-spacing: -0.01em }
+.consent-doc h3 { margin: 0 0 4px; font-size: 16px; line-height: 24px; font-weight: 600 }
+.consent-doc p { margin: 0; max-width: 68ch; font-size: 16px; line-height: 27px }
+.consent-bar { display: flex; align-items: center; gap: 24px; padding-top: 16px; padding-bottom: 16px }
+.consent-bar p { flex: 1 1 auto; margin: 0; font-size: 14px; line-height: 21px; color: var(--text-muted) }
+.mobile.consent .consent-in { padding-left: 16px; padding-right: 16px }
+.mobile.consent .consent-bar { flex-direction: column; align-items: stretch; gap: 10px; padding-top: 12px; padding-bottom: 18px }
+.mobile .consent-doc article { padding: 20px 0 24px; gap: 18px }
+.mobile .consent-doc h2 { font-size: 20px; line-height: 28px }
+/* Bản vẽ tĩnh lúc đã cuộn hết: khung bắt đầu từ cuối văn bản. */
+.consent-doc-end { display: flex; flex-direction: column-reverse }

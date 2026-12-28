@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>N-01 Bấm chuông: danh sách xổ xuống (điện thoại)</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="./aquora.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;family=Bricolage+Grotesque:opsz,wght@12..96,500..800&amp;display=swap">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div class="mobile" style="position: relative; width: 360px; font-family: 'Be Vietnam Pro', system-ui, sans-serif; color: var(--ink); background: var(--bg); min-height: 100vh; display: flex; flex-direction: column">
+  <div aria-hidden="true" style="position: absolute; z-index: 4; inset: 52px 0 0; background: var(--scrim)"></div>
+  <div style="position: absolute; z-index: 5; top: 60px; left: 8px; right: 8px"><dc-import name="NotifPanel" state="list" hint-size="400px,596px"></dc-import></div>
+  <div class="mhead-slot"><dc-import name="MobileHeader" heading="" role="none" right="notif" menu="{{ true }}" logo="{{ true }}" hint-size="360px,52px"></dc-import></div>
+  <div style="flex-grow: 1; padding: 16px; display: flex; flex-direction: column; gap: 20px"><a href="#" class="btn primary lg" style="width: 100%; box-sizing: border-box"><svg class="ic" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" style="width: 18px; height: 18px"><path d="m15.5 7.5 2.3 2.3a1 1 0 0 0 1.4 0l2.1-2.1a1 1 0 0 0 0-1.4L19 4"></path><path d="m21 2-9.6 9.6"></path><circle cx="7.5" cy="15.5" r="5.5"></circle></svg>Nhập mã PIN</a><section style="display: flex; flex-direction: column; gap: 6px"><h2>Bài cần làm</h2><div><div style="display: flex; align-items: center; gap: 12px; padding: 14px 0; border-top: 1px solid var(--rule)"><span style="flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; gap: 2px"><span style="font-weight: 600; font-size: 16px; line-height: 24px">Bảng băm và xử lý va chạm</span><span class="hint">Hạn 23:59 hôm nay</span></span><button class="btn secondary sm">Làm tiếp</button></div><div style="display: flex; align-items: center; gap: 12px; padding: 14px 0; border-top: 1px solid var(--rule)"><span style="flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; gap: 2px"><span style="font-weight: 600; font-size: 16px; line-height: 24px">Đồ thị: BFS và DFS</span><span class="hint">Hạn 27/12</span></span><button class="btn secondary sm">Làm bài</button></div></div></section><section style="display: flex; flex-direction: column; gap: 6px"><h2>Việc bạn quản lý</h2><div><div style="display: flex; align-items: center; gap: 12px; padding: 14px 0; border-top: 1px solid var(--rule)"><span style="flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; gap: 2px"><span style="font-weight: 600; font-size: 16px; line-height: 24px">3 người xin vào nhóm</span><span class="hint">CSC10001 · Ôn giữa kỳ</span></span><button class="btn secondary sm">Duyệt</button></div><div style="display: flex; align-items: center; gap: 12px; padding: 14px 0; border-top: 1px solid var(--rule)"><span style="flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; gap: 2px"><span style="font-weight: 600; font-size: 16px; line-height: 24px">Vòng lặp và mảng</span><span class="hint">11/18 đã nộp</span></span><button class="btn secondary sm">Theo dõi</button></div></div></section><section style="display: flex; flex-direction: column; gap: 6px"><h2>Nhóm của bạn</h2><div><a href="#" style="display: flex; align-items: center; gap: 12px; padding: 14px 0; border-top: 1px solid var(--rule); text-decoration: none; color: inherit"><svg class="gflag" viewBox="0 0 64 64" width="44" height="44" aria-hidden="true"><rect width="64" height="64" fill="#FFC94D"/><rect x="18" y="18" width="28" height="28" fill="#0B5471"/></svg><span style="flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; gap: 2px"><span style="font-weight: 600; font-size: 16px; line-height: 24px">CSC10001 · Ôn giữa kỳ</span><span class="hint">Chủ nhóm, 3 người chờ duyệt</span></span><svg class="ic" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" style="width: 18px; height: 18px; color: var(--text-muted)"><path d="m9 18 6-6-6-6"></path></svg></a><a href="#" style="display: flex; align-items: center; gap: 12px; padding: 14px 0; border-top: 1px solid var(--rule); text-decoration: none; color: inherit"><svg class="gflag" viewBox="0 0 64 64" width="44" height="44" aria-hidden="true"><rect width="64" height="64" fill="#0B5471"/><rect x="25" width="14" height="64" fill="#40C2FB"/><rect y="25" width="64" height="14" fill="#40C2FB"/></svg><span style="flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; gap: 2px"><span style="font-weight: 600; font-size: 16px; line-height: 24px">CSC10004 · Nhóm 2</span><span class="hint">Thành viên, 2 bài cần làm</span></span><svg class="ic" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" style="width: 18px; height: 18px; color: var(--text-muted)"><path d="m9 18 6-6-6-6"></path></svg></a></div></section></div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview": {"width": 360, "height": 780}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>
