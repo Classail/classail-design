@@ -66,12 +66,12 @@
    "name": "Web · Nhóm"
   },
   {
-   "id": "anh-dai-dien",
-   "name": "Web · Ảnh đại diện"
-  },
-  {
    "id": "nhom-mobile",
    "name": "Mobile · Nhóm"
+  },
+  {
+   "id": "anh-dai-dien",
+   "name": "Web · Ảnh đại diện"
   },
   {
    "id": "anh-dai-dien-mobile",
@@ -3769,95 +3769,14 @@
    "x": 880,
    "y": 8400
   },
-  "NH25-mobile.dc.html": {
+  "NH17.dc.html": {
    "expand": "fill",
-   "h": 1168,
-   "page": "nhom-mobile",
-   "title": "NH-25 Cài đặt / đã hiện trong Cộng đồng",
-   "w": 360,
-   "x": 440,
-   "y": 3876
-  },
-  "NH28.dc.html": {
-   "expand": "fill",
-   "h": 704,
+   "h": 654,
    "page": "nhom",
-   "title": "NH-28 Báo cáo nhóm / đã gửi",
-   "w": 1280,
-   "x": 1360,
-   "y": 11530
-  },
-  "NH22.dc.html": {
-   "expand": "fill",
-   "h": 970,
-   "page": "nhom",
-   "title": "NH-22 Bảng tin / thông báo đã đăng, menu ⋯",
-   "w": 1280,
-   "x": 1360,
-   "y": 9036
-  },
-  "NH27-mobile.dc.html": {
-   "expand": "fill",
-   "h": 780,
-   "page": "nhom-mobile",
-   "title": "NH-27 Báo cáo nhóm",
-   "w": 360,
-   "x": 0,
-   "y": 5351
-  },
-  "NH21.dc.html": {
-   "expand": "fill",
-   "h": 851,
-   "page": "nhom",
-   "title": "NH-21 Bảng tin / viết thông báo",
+   "title": "NH-17 Hoạt động / Tôi tổ chức",
    "w": 1280,
    "x": 0,
-   "y": 9036
-  },
-  "X04.dc.html": {
-   "expand": "fill",
-   "h": 736,
-   "page": "quan-tri-nen-tang",
-   "title": "X-04 Xem nhóm bị báo cáo",
-   "w": 1440,
-   "x": 1520,
-   "y": 1185
-  },
-  "NH24.dc.html": {
-   "expand": "fill",
-   "h": 851,
-   "page": "nhom",
-   "title": "NH-24 Bảng tin / xoá thông báo",
-   "w": 1280,
-   "x": 4080,
-   "y": 9036
-  },
-  "NH21-mobile.dc.html": {
-   "expand": "fill",
-   "h": 780,
-   "page": "nhom-mobile",
-   "title": "NH-21 Bảng tin / viết thông báo",
-   "w": 360,
-   "x": 0,
-   "y": 2634
-  },
-  "NH30-mobile.dc.html": {
-   "expand": "fill",
-   "h": 780,
-   "page": "nhom-mobile",
-   "title": "NH-30 Nhóm bị ẩn / người ngoài mở link",
-   "w": 360,
-   "x": 880,
-   "y": 5351
-  },
-  "NH25.dc.html": {
-   "expand": "fill",
-   "h": 1020,
-   "page": "nhom",
-   "title": "NH-25 Cài đặt / đã hiện trong Cộng đồng",
-   "w": 1280,
-   "x": 0,
-   "y": 10256
+   "y": 8069
   },
   "NH18.dc.html": {
    "expand": "fill",
@@ -3868,23 +3787,77 @@
    "x": 1360,
    "y": 8069
   },
-  "X06.dc.html": {
+  "NH19.dc.html": {
    "expand": "fill",
-   "h": 813,
-   "page": "quan-tri-nen-tang",
-   "title": "X-06 Nhóm đang bị ẩn, bỏ ẩn",
-   "w": 1440,
-   "x": 4560,
-   "y": 1185
+   "h": 666,
+   "page": "nhom",
+   "title": "NH-19 Hoạt động / Tôi tổ chức, chưa có gì",
+   "w": 1280,
+   "x": 2720,
+   "y": 8069
   },
-  "NH29-mobile.dc.html": {
+  "NH20.dc.html": {
    "expand": "fill",
-   "h": 998,
-   "page": "nhom-mobile",
-   "title": "NH-29 Nhóm bị ẩn / Chủ nhóm thấy",
-   "w": 360,
-   "x": 440,
-   "y": 5351
+   "h": 666,
+   "page": "nhom",
+   "title": "NH-20 Hoạt động / Tôi tham gia, chưa có gì",
+   "w": 1280,
+   "x": 4080,
+   "y": 8069
+  },
+  "NH21.dc.html": {
+   "expand": "fill",
+   "h": 851,
+   "page": "nhom",
+   "title": "NH-21 Bảng tin / viết thông báo",
+   "w": 1280,
+   "x": 0,
+   "y": 9036
+  },
+  "NH22.dc.html": {
+   "expand": "fill",
+   "h": 970,
+   "page": "nhom",
+   "title": "NH-22 Bảng tin / thông báo đã đăng, menu ⋯",
+   "w": 1280,
+   "x": 1360,
+   "y": 9036
+  },
+  "NH23.dc.html": {
+   "expand": "fill",
+   "h": 970,
+   "page": "nhom",
+   "title": "NH-23 Bảng tin / sửa thông báo",
+   "w": 1280,
+   "x": 2720,
+   "y": 9036
+  },
+  "NH24.dc.html": {
+   "expand": "fill",
+   "h": 851,
+   "page": "nhom",
+   "title": "NH-24 Bảng tin / xoá thông báo",
+   "w": 1280,
+   "x": 4080,
+   "y": 9036
+  },
+  "NH25.dc.html": {
+   "expand": "fill",
+   "h": 1020,
+   "page": "nhom",
+   "title": "NH-25 Cài đặt / đã hiện trong Cộng đồng",
+   "w": 1280,
+   "x": 0,
+   "y": 10256
+  },
+  "NH26.dc.html": {
+   "expand": "fill",
+   "h": 1024,
+   "page": "nhom",
+   "title": "NH-26 Cài đặt / xác nhận đổi sang Công khai",
+   "w": 1280,
+   "x": 1360,
+   "y": 10256
   },
   "NH27.dc.html": {
    "expand": "fill",
@@ -3895,6 +3868,51 @@
    "x": 0,
    "y": 11530
   },
+  "NH28.dc.html": {
+   "expand": "fill",
+   "h": 704,
+   "page": "nhom",
+   "title": "NH-28 Báo cáo nhóm / đã gửi",
+   "w": 1280,
+   "x": 1360,
+   "y": 11530
+  },
+  "NH29.dc.html": {
+   "expand": "fill",
+   "h": 1087,
+   "page": "nhom",
+   "title": "NH-29 Nhóm bị ẩn / Chủ nhóm thấy",
+   "w": 1280,
+   "x": 2720,
+   "y": 11530
+  },
+  "NH30.dc.html": {
+   "expand": "fill",
+   "h": 680,
+   "page": "nhom",
+   "title": "NH-30 Nhóm bị ẩn / người ngoài mở link",
+   "w": 1280,
+   "x": 4080,
+   "y": 11530
+  },
+  "NH17-mobile.dc.html": {
+   "expand": "fill",
+   "h": 775,
+   "page": "nhom-mobile",
+   "title": "NH-17 Hoạt động / Tôi tổ chức",
+   "w": 360,
+   "x": 0,
+   "y": 1503
+  },
+  "NH18-mobile.dc.html": {
+   "expand": "fill",
+   "h": 881,
+   "page": "nhom-mobile",
+   "title": "NH-18 Hoạt động / Tôi tham gia",
+   "w": 360,
+   "x": 440,
+   "y": 1503
+  },
   "NH20-mobile.dc.html": {
    "expand": "fill",
    "h": 700,
@@ -3904,6 +3922,24 @@
    "x": 880,
    "y": 1503
   },
+  "NH21-mobile.dc.html": {
+   "expand": "fill",
+   "h": 780,
+   "page": "nhom-mobile",
+   "title": "NH-21 Bảng tin / viết thông báo",
+   "w": 360,
+   "x": 0,
+   "y": 2634
+  },
+  "NH22-mobile.dc.html": {
+   "expand": "fill",
+   "h": 992,
+   "page": "nhom-mobile",
+   "title": "NH-22 Bảng tin / thông báo đã đăng, menu ⋯",
+   "w": 360,
+   "x": 440,
+   "y": 2634
+  },
   "NH14-mobile.dc.html": {
    "expand": "fill",
    "h": 1225,
@@ -3911,6 +3947,15 @@
    "title": "NH-14 Trang nhóm / Chủ nhóm, Cài đặt",
    "w": 360,
    "x": 0,
+   "y": 3876
+  },
+  "NH25-mobile.dc.html": {
+   "expand": "fill",
+   "h": 1168,
+   "page": "nhom-mobile",
+   "title": "NH-25 Cài đặt / đã hiện trong Cộng đồng",
+   "w": 360,
+   "x": 440,
    "y": 3876
   },
   "NH26-mobile.dc.html": {
@@ -3922,14 +3967,32 @@
    "x": 880,
    "y": 3876
   },
-  "NH19.dc.html": {
+  "NH27-mobile.dc.html": {
    "expand": "fill",
-   "h": 666,
-   "page": "nhom",
-   "title": "NH-19 Hoạt động / Tôi tổ chức, chưa có gì",
-   "w": 1280,
-   "x": 2720,
-   "y": 8069
+   "h": 780,
+   "page": "nhom-mobile",
+   "title": "NH-27 Báo cáo nhóm",
+   "w": 360,
+   "x": 0,
+   "y": 5351
+  },
+  "NH29-mobile.dc.html": {
+   "expand": "fill",
+   "h": 998,
+   "page": "nhom-mobile",
+   "title": "NH-29 Nhóm bị ẩn / Chủ nhóm thấy",
+   "w": 360,
+   "x": 440,
+   "y": 5351
+  },
+  "NH30-mobile.dc.html": {
+   "expand": "fill",
+   "h": 780,
+   "page": "nhom-mobile",
+   "title": "NH-30 Nhóm bị ẩn / người ngoài mở link",
+   "w": 360,
+   "x": 880,
+   "y": 5351
   },
   "X03.dc.html": {
    "expand": "fill",
@@ -3940,41 +4003,14 @@
    "x": 0,
    "y": 1185
   },
-  "NH26.dc.html": {
+  "X04.dc.html": {
    "expand": "fill",
-   "h": 1024,
-   "page": "nhom",
-   "title": "NH-26 Cài đặt / xác nhận đổi sang Công khai",
-   "w": 1280,
-   "x": 1360,
-   "y": 10256
-  },
-  "NH17.dc.html": {
-   "expand": "fill",
-   "h": 654,
-   "page": "nhom",
-   "title": "NH-17 Hoạt động / Tôi tổ chức",
-   "w": 1280,
-   "x": 0,
-   "y": 8069
-  },
-  "NH22-mobile.dc.html": {
-   "expand": "fill",
-   "h": 992,
-   "page": "nhom-mobile",
-   "title": "NH-22 Bảng tin / thông báo đã đăng, menu ⋯",
-   "w": 360,
-   "x": 440,
-   "y": 2634
-  },
-  "NH29.dc.html": {
-   "expand": "fill",
-   "h": 1087,
-   "page": "nhom",
-   "title": "NH-29 Nhóm bị ẩn / Chủ nhóm thấy",
-   "w": 1280,
-   "x": 2720,
-   "y": 11530
+   "h": 736,
+   "page": "quan-tri-nen-tang",
+   "title": "X-04 Xem nhóm bị báo cáo",
+   "w": 1440,
+   "x": 1520,
+   "y": 1185
   },
   "X05.dc.html": {
    "expand": "fill",
@@ -3985,50 +4021,14 @@
    "x": 3040,
    "y": 1185
   },
-  "NH23.dc.html": {
+  "X06.dc.html": {
    "expand": "fill",
-   "h": 970,
-   "page": "nhom",
-   "title": "NH-23 Bảng tin / sửa thông báo",
-   "w": 1280,
-   "x": 2720,
-   "y": 9036
-  },
-  "NH17-mobile.dc.html": {
-   "expand": "fill",
-   "h": 775,
-   "page": "nhom-mobile",
-   "title": "NH-17 Hoạt động / Tôi tổ chức",
-   "w": 360,
-   "x": 0,
-   "y": 1503
-  },
-  "NH30.dc.html": {
-   "expand": "fill",
-   "h": 680,
-   "page": "nhom",
-   "title": "NH-30 Nhóm bị ẩn / người ngoài mở link",
-   "w": 1280,
-   "x": 4080,
-   "y": 11530
-  },
-  "NH18-mobile.dc.html": {
-   "expand": "fill",
-   "h": 881,
-   "page": "nhom-mobile",
-   "title": "NH-18 Hoạt động / Tôi tham gia",
-   "w": 360,
-   "x": 440,
-   "y": 1503
-  },
-  "NH20.dc.html": {
-   "expand": "fill",
-   "h": 666,
-   "page": "nhom",
-   "title": "NH-20 Hoạt động / Tôi tham gia, chưa có gì",
-   "w": 1280,
-   "x": 4080,
-   "y": 8069
+   "h": 813,
+   "page": "quan-tri-nen-tang",
+   "title": "X-06 Nhóm đang bị ẩn, bỏ ẩn",
+   "w": 1440,
+   "x": 4560,
+   "y": 1185
   },
   "GY01.dc.html": {
    "expand": "fill",
@@ -4191,6 +4191,105 @@
    "w": 360,
    "x": 3080,
    "y": 9480
+  },
+  "HN-giao-bai.dc.html": {
+   "expand": "fill",
+   "h": 1033,
+   "page": "nhom",
+   "title": "HN-01 đến HN-04 · Giao bài có hạn nộp, theo dõi",
+   "w": 5360,
+   "x": 0,
+   "y": 12917
+  },
+  "HN-doi-han.dc.html": {
+   "expand": "fill",
+   "h": 852,
+   "page": "nhom",
+   "title": "HN-05 đến HN-08 · Đổi hạn, mở lại bài, cột Hạn nộp trong nhóm",
+   "w": 5360,
+   "x": 0,
+   "y": 14090
+  },
+  "HN-lam-bai.dc.html": {
+   "expand": "fill",
+   "h": 848,
+   "page": "nhom",
+   "title": "HN-09 đến HN-12 · Trước khi làm, đang làm, tới hạn",
+   "w": 5360,
+   "x": 0,
+   "y": 15082
+  },
+  "HN-toi-en.dc.html": {
+   "expand": "fill",
+   "h": 848,
+   "page": "nhom",
+   "title": "HN-13, HN-14 · Giao diện Tối, tiếng Anh",
+   "w": 2640,
+   "x": 0,
+   "y": 16070
+  },
+  "HN-mobile.dc.html": {
+   "expand": "fill",
+   "h": 1217,
+   "page": "nhom-mobile",
+   "title": "HN · Hạn nộp trên điện thoại",
+   "w": 3880,
+   "x": 0,
+   "y": 6649
+  },
+  "HA-soan.dc.html": {
+   "expand": "fill",
+   "h": 908,
+   "page": "dang-cau-hoi",
+   "title": "HA-01 đến HA-05 · Soạn câu có ảnh",
+   "w": 6720,
+   "x": 0,
+   "y": 3500
+  },
+  "HA-live.dc.html": {
+   "expand": "fill",
+   "h": 848,
+   "page": "dang-cau-hoi",
+   "title": "HA-06 đến HA-09 · Phòng Live, phóng to, ảnh lỗi",
+   "w": 5360,
+   "x": 0,
+   "y": 4548
+  },
+  "HA-lam-bai.dc.html": {
+   "expand": "fill",
+   "h": 942,
+   "page": "dang-cau-hoi",
+   "title": "HA-12 đến HA-15 · Bài tự làm, kết quả, báo cáo",
+   "w": 5360,
+   "x": 0,
+   "y": 5536
+  },
+  "HA-toi-en.dc.html": {
+   "expand": "fill",
+   "h": 942,
+   "page": "dang-cau-hoi",
+   "title": "HA-16, HA-17 · Giao diện Tối, tiếng Anh",
+   "w": 2640,
+   "x": 0,
+   "y": 6618
+  },
+  "HA-mobile.dc.html": {
+   "expand": "fill",
+   "h": 1418,
+   "page": "chung-mobile",
+   "title": "HA · Soạn, làm bài, kết quả trên điện thoại",
+   "w": 3000,
+   "x": 0,
+   "y": 10560
+  },
+  "HA-live-mobile.dc.html": {
+   "expand": "fill",
+   "h": 828,
+   "page": "chung-mobile",
+   "title": "HA · Phòng Live và tự chơi trên điện thoại",
+   "w": 2120,
+   "x": 0,
+   "y": 12118
   }
  },
  "order": [
@@ -4655,7 +4754,18 @@
   "GY04-mobile.dc.html",
   "GY05-mobile.dc.html",
   "GY06-mobile.dc.html",
-  "GY07-mobile.dc.html"
+  "GY07-mobile.dc.html",
+  "HN-giao-bai.dc.html",
+  "HN-doi-han.dc.html",
+  "HN-lam-bai.dc.html",
+  "HN-toi-en.dc.html",
+  "HN-mobile.dc.html",
+  "HA-soan.dc.html",
+  "HA-live.dc.html",
+  "HA-lam-bai.dc.html",
+  "HA-toi-en.dc.html",
+  "HA-mobile.dc.html",
+  "HA-live-mobile.dc.html"
  ],
  "notes": {
   "lane15": {
@@ -5458,6 +5568,60 @@
    "w": 240,
    "x": 0,
    "y": 9250
+  },
+  "nhom-hannop": {
+   "kind": "title1",
+   "maxW": 3480,
+   "page": "nhom",
+   "text": "Hạn nộp bài giao",
+   "w": 240,
+   "x": 0,
+   "y": 12687
+  },
+  "sticky-hannop": {
+   "page": "nhom",
+   "x": 5440,
+   "y": 12917,
+   "w": 640,
+   "fill": "blue",
+   "size": "s",
+   "text": "Quy tắc màn HN-01 đến HN-14 (SCRUM-434, chờ duyệt)\n• Để trống ngày là không hạn. Chọn ngày mà chưa chọn giờ thì điền sẵn 23:59.\n• Hạn phải sau thời điểm hiện tại ít nhất 5 phút, theo giờ máy chủ.\n• Tới hạn bài tự đóng như khi bấm Đóng bài: chốt lượt đang làm, công bố kết quả. Chủ bài vẫn đóng sớm được.\n• Đổi hoặc bỏ hạn trong Sửa bài khi bài đang mở. Mở lại bài đã đóng thì đặt hạn mới hoặc để trống.\n• Còn dưới 24 giờ thì hạn đổi màu và có thêm \"còn … giờ\". Từ 24 giờ trở lên chỉ ghi ngày giờ.\n• Có cả hạn và giới hạn thời gian thì đồng hồ đếm theo mốc đến trước. Chỉ có hạn thì hiện giờ nộp, còn dưới 60 phút mới đếm ngược; dưới 5 phút chuyển đỏ.\n• Người vào nhóm sau vẫn theo hạn chung của bài.\n• Nhắc người chưa làm trước hạn nằm trong Thông báo, dùng màn thông báo đang có."
+  },
+  "nhom-mobile-hannop": {
+   "kind": "title1",
+   "maxW": 3480,
+   "page": "nhom-mobile",
+   "text": "Hạn nộp bài giao",
+   "w": 240,
+   "x": 0,
+   "y": 6419
+  },
+  "dang-cau-hoi-anhcau": {
+   "kind": "title1",
+   "maxW": 3480,
+   "page": "dang-cau-hoi",
+   "text": "Ảnh trong câu hỏi",
+   "w": 240,
+   "x": 0,
+   "y": 3270
+  },
+  "sticky-anhcau": {
+   "page": "dang-cau-hoi",
+   "x": 6800,
+   "y": 3500,
+   "w": 640,
+   "fill": "blue",
+   "size": "s",
+   "text": "Quy tắc màn HA-01 đến HA-17 (SCRUM-435, chờ duyệt)\n• Mỗi câu hỏi một ảnh, mỗi lựa chọn A đến D một ảnh. Các dạng câu khác chỉ có ảnh ở câu hỏi.\n• Nhận JPEG, PNG, WebP, HEIC tới 15 MB; web tự thu nhỏ trước khi gửi, như ảnh bìa.\n• Lựa chọn có ảnh thì chữ để trống được. Không có ảnh thì chữ bắt buộc như cũ.\n• Mô tả ảnh không bắt buộc. Thiếu mô tả thì Kiểm tra và xuất bản nhắc, không chặn.\n• Ảnh nằm trên nền giấy sáng ở cả Sáng, Tối và phòng live để nét đen vẫn rõ. Ảnh hiện trọn, không cắt.\n• Khung ảnh giữ sẵn chỗ nên ảnh tới chậm không đẩy đáp án.\n• Ảnh lỗi thì hiện mô tả và nút Tải lại ảnh; vẫn chọn và gửi đáp án được.\n• Bấm vào lựa chọn là chọn đáp án; muốn phóng to thì bấm biểu tượng phóng to. Khi phóng to vẫn thấy đồng hồ, hết giờ thì ảnh tự đóng.\n• Câu hỏi có ảnh trong phòng live: dùng lại G-03 và T-06 \"Câu có ảnh\" đã duyệt."
+  },
+  "chung-mobile-anhcau": {
+   "kind": "title1",
+   "maxW": 3480,
+   "page": "chung-mobile",
+   "text": "Ảnh trong câu hỏi",
+   "w": 240,
+   "x": 0,
+   "y": 10330
   }
  },
  "noteOrder": [
@@ -5547,6 +5711,12 @@
   "qtnt-421",
   "chung-gopy",
   "sticky-gopy",
-  "chung-mobile-gopy"
+  "chung-mobile-gopy",
+  "nhom-hannop",
+  "sticky-hannop",
+  "nhom-mobile-hannop",
+  "dang-cau-hoi-anhcau",
+  "sticky-anhcau",
+  "chung-mobile-anhcau"
  ]
 }
