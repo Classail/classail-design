@@ -4029,6 +4029,168 @@
    "w": 1280,
    "x": 4080,
    "y": 8069
+  },
+  "GY01.dc.html": {
+   "expand": "fill",
+   "h": 800,
+   "page": "chung",
+   "title": "GY-01 Menu tài khoản / mục Góp ý, báo lỗi",
+   "w": 1280,
+   "x": 0,
+   "y": 14873
+  },
+  "GY02.dc.html": {
+   "expand": "fill",
+   "h": 800,
+   "page": "chung",
+   "title": "GY-02 Báo lỗi / đã viết",
+   "w": 1280,
+   "x": 1360,
+   "y": 14873
+  },
+  "GY03.dc.html": {
+   "expand": "fill",
+   "h": 800,
+   "page": "chung",
+   "title": "GY-03 Góp ý / vừa mở",
+   "w": 1280,
+   "x": 2720,
+   "y": 14873
+  },
+  "GY04.dc.html": {
+   "expand": "fill",
+   "h": 800,
+   "page": "chung",
+   "title": "GY-04 Bấm gửi khi thiếu nội dung, email sai",
+   "w": 1280,
+   "x": 4080,
+   "y": 14873
+  },
+  "GY05.dc.html": {
+   "expand": "fill",
+   "h": 800,
+   "page": "chung",
+   "title": "GY-05 Gửi không được / giữ nội dung",
+   "w": 1280,
+   "x": 0,
+   "y": 15813
+  },
+  "GY06.dc.html": {
+   "expand": "fill",
+   "h": 800,
+   "page": "chung",
+   "title": "GY-06 Đã gửi",
+   "w": 1280,
+   "x": 1360,
+   "y": 15813
+  },
+  "GY07.dc.html": {
+   "expand": "fill",
+   "h": 800,
+   "page": "chung",
+   "title": "GY-07 Trợ giúp / khách mở hộp gửi từ đây",
+   "w": 1280,
+   "x": 2720,
+   "y": 15813
+  },
+  "GY08.dc.html": {
+   "expand": "fill",
+   "h": 800,
+   "page": "chung",
+   "title": "GY-08 Mở từ nhóm bị ẩn / kèm tên nhóm",
+   "w": 1280,
+   "x": 4080,
+   "y": 15813
+  },
+  "GY09.dc.html": {
+   "expand": "fill",
+   "h": 800,
+   "page": "chung",
+   "title": "GY-09 Báo lỗi / giao diện Tối",
+   "w": 1280,
+   "x": 0,
+   "y": 16753
+  },
+  "GY10.dc.html": {
+   "expand": "fill",
+   "h": 800,
+   "page": "chung",
+   "title": "GY-10 Báo lỗi / tiếng Anh",
+   "w": 1280,
+   "x": 1360,
+   "y": 16753
+  },
+  "GY01-mobile.dc.html": {
+   "expand": "fill",
+   "h": 780,
+   "page": "chung-mobile",
+   "title": "GY-01 Menu ☰ / mục Góp ý, báo lỗi",
+   "w": 360,
+   "x": 0,
+   "y": 9480
+  },
+  "GY01-mobile-guest.dc.html": {
+   "expand": "fill",
+   "h": 780,
+   "page": "chung-mobile",
+   "title": "GY-01 Menu ☰ / khách chưa đăng nhập",
+   "w": 360,
+   "x": 440,
+   "y": 9480
+  },
+  "GY02-mobile.dc.html": {
+   "expand": "fill",
+   "h": 780,
+   "page": "chung-mobile",
+   "title": "GY-02 Báo lỗi / đã viết",
+   "w": 360,
+   "x": 880,
+   "y": 9480
+  },
+  "GY03-mobile.dc.html": {
+   "expand": "fill",
+   "h": 780,
+   "page": "chung-mobile",
+   "title": "GY-03 Góp ý / vừa mở",
+   "w": 360,
+   "x": 1320,
+   "y": 9480
+  },
+  "GY04-mobile.dc.html": {
+   "expand": "fill",
+   "h": 780,
+   "page": "chung-mobile",
+   "title": "GY-04 Bấm gửi khi thiếu nội dung, email sai",
+   "w": 360,
+   "x": 1760,
+   "y": 9480
+  },
+  "GY05-mobile.dc.html": {
+   "expand": "fill",
+   "h": 780,
+   "page": "chung-mobile",
+   "title": "GY-05 Gửi không được / giữ nội dung",
+   "w": 360,
+   "x": 2200,
+   "y": 9480
+  },
+  "GY06-mobile.dc.html": {
+   "expand": "fill",
+   "h": 780,
+   "page": "chung-mobile",
+   "title": "GY-06 Đã gửi",
+   "w": 360,
+   "x": 2640,
+   "y": 9480
+  },
+  "GY07-mobile.dc.html": {
+   "expand": "fill",
+   "h": 780,
+   "page": "chung-mobile",
+   "title": "GY-07 Trợ giúp / khách mở hộp gửi từ đây",
+   "w": 360,
+   "x": 3080,
+   "y": 9480
   }
  },
  "order": [
@@ -4475,7 +4637,25 @@
   "X03.dc.html",
   "X04.dc.html",
   "X05.dc.html",
-  "X06.dc.html"
+  "X06.dc.html",
+  "GY01.dc.html",
+  "GY02.dc.html",
+  "GY03.dc.html",
+  "GY04.dc.html",
+  "GY05.dc.html",
+  "GY06.dc.html",
+  "GY07.dc.html",
+  "GY08.dc.html",
+  "GY09.dc.html",
+  "GY10.dc.html",
+  "GY01-mobile.dc.html",
+  "GY01-mobile-guest.dc.html",
+  "GY02-mobile.dc.html",
+  "GY03-mobile.dc.html",
+  "GY04-mobile.dc.html",
+  "GY05-mobile.dc.html",
+  "GY06-mobile.dc.html",
+  "GY07-mobile.dc.html"
  ],
  "notes": {
   "lane15": {
@@ -5251,6 +5431,33 @@
    "w": 240,
    "x": 0,
    "y": 1075
+  },
+  "chung-gopy": {
+   "kind": "title1",
+   "maxW": 5360,
+   "page": "chung",
+   "text": "Góp ý, báo lỗi",
+   "w": 240,
+   "x": 0,
+   "y": 14643
+  },
+  "sticky-gopy": {
+   "page": "chung",
+   "x": 2720,
+   "y": 16753,
+   "w": 640,
+   "fill": "blue",
+   "size": "s",
+   "text": "Quy tắc màn GY-01 đến GY-10 (SCRUM-444, duyệt 29/12/2026)\n• Mục \"Góp ý, báo lỗi\" có ở menu tài khoản, menu ☰ và trang Trợ giúp. Khách gửi được. Ẩn khi đang chơi live hoặc đang làm bài.\n• Mở từ menu thì chọn sẵn Báo lỗi; mở từ nhóm bị ẩn thì chọn sẵn Góp ý.\n• Nội dung bắt buộc, tối đa 1000 ký tự. Email không bắt buộc, không điền sẵn email tài khoản.\n• Hộp ghi đúng những gì gửi kèm. Đường dẫn bỏ mã và tham số. Riêng nhóm bị ẩn kèm tên nhóm, vì đường dẫn đã bỏ mã thì quản trị không biết nhóm nào.\n• Chỉ báo \"Đã gửi\" khi máy chủ đã nhận. Gửi không được thì giữ nội dung và cho gửi lại.\n• Dòng \"gửi qua email\" chỉ hiện khi môi trường có email hỗ trợ.\n• Chưa cài Sentry thì mục này mở email hỗ trợ; không có cả hai thì ẩn.\n• Điện thoại: hộp mở từ đáy, nút gửi ghim ở đáy, đóng bằng nút X."
+  },
+  "chung-mobile-gopy": {
+   "kind": "title1",
+   "maxW": 3480,
+   "page": "chung-mobile",
+   "text": "Góp ý, báo lỗi",
+   "w": 240,
+   "x": 0,
+   "y": 9250
   }
  },
  "noteOrder": [
@@ -5337,6 +5544,9 @@
   "nhom-mobile-421-feed",
   "nhom-mobile-421-set",
   "nhom-mobile-421-rep",
-  "qtnt-421"
+  "qtnt-421",
+  "chung-gopy",
+  "sticky-gopy",
+  "chung-mobile-gopy"
  ]
 }
